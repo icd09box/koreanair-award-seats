@@ -1,5 +1,5 @@
 // 변태발권 survey: data/stayover.json from STAYOVER (cities[] same city both trips, pairs[] first trip code → second trip cityB).
-import {el,won,koreanAirLink} from './ui.js?v=20261209a';
+import {el,won,koreanAirLink} from './ui.js?v=20261211a';
 
 const NAMES={NRT:'도쿄 나리타',HND:'도쿄 하네다',KIX:'오사카',NGO:'나고야',FUK:'후쿠오카',CTS:'삿포로',OKA:'오키나와',KOJ:'가고시마',KMQ:'고마쓰',OKJ:'오카야마',KIJ:'니가타',AOJ:'아오모리',
   PEK:'베이징',PVG:'상하이',CAN:'광저우',SZX:'선전',TAO:'칭다오',SHE:'선양',DLC:'다롄',XMN:'샤먼',TSN:'톈진',XIY:'시안',WEH:'웨이하이',YNJ:'옌지',CKG:'충칭',NKG:'난징',TPE:'타이베이',KHH:'가오슝',HKG:'홍콩',MFM:'마카오',UBN:'울란바토르',
@@ -15,6 +15,19 @@ const name=c=>NAMES[c]||c;
 const md=s=>Number(s.slice(5,7))+'/'+Number(s.slice(8,10));
 const kd=s=>`${Number(s.slice(5,7))}월 ${Number(s.slice(8,10))}일(${'일월화수목금토'[new Date(s+'T00:00:00Z').getUTCDay()]})`;
 const when=s=>s?new Date(s).toLocaleString('ko-KR',{timeZone:'Asia/Seoul'}):'-';
+const nights=(a,b)=>Math.round((Date.parse(b)-Date.parse(a))/86400000);
+const nl=(a,b)=>{const n=nights(a,b);return n===0?'당일':n+'박';};
+const longest=b=>Math.max(nights(b.dates[0],b.dates[1]),nights(b.dates[2],b.dates[3]));
+// Data made with flexible trip lengths (plan.trips) carries a result per night cap (byNights[n]; missing n = same as n+1).
+const flexible=data=>Array.isArray(data.plan?.trips)&&data.plan.trips.length>1;
+function capped(c,cap){
+  if(cap==null||!c.best)return c.best;
+  if(!c.byNights)return longest(c.best)<=cap?c.best:null;
+  for(let n=cap;n<40;n++)if(n in c.byNights)return c.byNights[n];
+  return c.best;
+}
+// "Ordinary" is the cheapest two round trips under the same rules (other dates allowed) when baselineDates is present.
+const baseText=b=>b.baselineDates?`같은 조건에서 가장 싼 일반 왕복 두 번 ${won(b.baseline)} (${md(b.baselineDates[0])}~${md(b.baselineDates[1])} ${nl(b.baselineDates[0],b.baselineDates[1])}, ${md(b.baselineDates[2])}~${md(b.baselineDates[3])} ${nl(b.baselineDates[2],b.baselineDates[3])})`:`같은 날짜 일반 왕복 두 번 ${won(b.baseline)}`;
 
 // Korean Air has no pre-filled booking links, so each card spells out what to enter.
 function guideText(c,people){
@@ -29,10 +42,10 @@ function guideText(c,people){
     same?`  출발지: ${a} → 도착지: 서울/인천 (ICN)`:`  여정1: ${a} → 서울/인천 (ICN)`,
     same?`  가는 날: ${kd(b.dates[1])} / 오는 날: ${kd(b.dates[2])}`:`  여정1 날짜: ${kd(b.dates[1])}\n  여정2: 서울/인천 (ICN) → ${bb}, 날짜: ${kd(b.dates[2])}`,
     '  확인: 해외 출발이라 현지 통화로 보이면 통화를 KRW로 바꿔 비교 (원화 결제는 한국 발행 카드만 가능)','',
-    '■ 실제 탑승 순서',`  1) ${kd(b.dates[0])} 인천→${name(A)} — 표① 첫 구간`,`  2) ${kd(b.dates[1])} ${name(A)}→인천 — 표② 첫 구간`,`     (한국 ${b.stay}일 체류)`,
-    `  3) ${kd(b.dates[2])} 인천→${name(B)} — 표② 둘째 구간`,`  4) ${kd(b.dates[3])} ${name(B)}→인천 — 표① 둘째 구간`,'',
+    '■ 실제 탑승 순서',`  1) ${kd(b.dates[0])} 인천→${name(A)} — 표① 첫 구간`,`     (${name(A)} ${nl(b.dates[0],b.dates[1])})`,`  2) ${kd(b.dates[1])} ${name(A)}→인천 — 표② 첫 구간`,`     (한국 ${b.stay}일 체류)`,
+    `  3) ${kd(b.dates[2])} 인천→${name(B)} — 표② 둘째 구간`,`     (${name(B)} ${nl(b.dates[2],b.dates[3])})`,`  4) ${kd(b.dates[3])} ${name(B)}→인천 — 표① 둘째 구간`,'',
     '■ 주의','  · 두 표는 각각 따로 예약합니다 (예약번호 2개).','  · 각 표는 순서대로 모두 타야 합니다. 앞 구간을 안 타면 뒤 구간이 자동 취소됩니다.',
-    `  · 일반 왕복 두 번 ${won(b.baseline)} 대비 ${b.saving>0?won(b.saving)+' 절약':won(-b.saving)+' 더 비쌈'} (조회 ${when(c.observedAt)} 기준, 결제 전 재확인)`].join('\n');
+    `  · ${baseText(b)} 대비 ${b.saving>0?won(b.saving)+' 절약':won(-b.saving)+' 더 비쌈'} (조회 ${when(c.observedAt)} 기준, 결제 전 재확인)`].join('\n');
 }
 
 // Explorer-style row; clicking it opens the tickets, booking guide and link underneath.
@@ -40,7 +53,7 @@ function row(c,people,open,toggle){
   const b=c.best,t=b.parts,A=c.code,B=c.cityB||A,same=A===B;
   const tr=el('tr',{className:'item'+(open?' open':''),tabIndex:0},
     el('td',{className:'name'},el('span',{className:'icon'+(same?'':' pair')},same?'●':'⇄'),el('span',{},same?name(A):`${name(A)} → ${name(B)}`),el('small',{},same?' 같은 도시':' 다른 도시')),
-    el('td',{},`${md(b.dates[0])} 출국 · ${md(b.dates[3])} 귀국`),
+    el('td',{},`${md(b.dates[0])}~${md(b.dates[1])} ${nl(b.dates[0],b.dates[1])} · ${md(b.dates[2])}~${md(b.dates[3])} ${nl(b.dates[2],b.dates[3])}`),
     el('td',{className:'num'},b.stay+'일'),
     el('td',{className:'num strong'},won(b.hack)),
     el('td',{className:'num muted'},won(b.baseline)),
@@ -53,7 +66,7 @@ function row(c,people,open,toggle){
     el('ul',{className:'tickets'},
       el('li',{},`① 인천→${name(A)} ${md(b.dates[0])} / ${name(B)}→인천 ${md(b.dates[3])} (인천 출발 장기 왕복) · ${won(t.outer)}`),
       el('li',{},`② ${name(A)}→인천 ${md(b.dates[1])} / 인천→${name(B)} ${md(b.dates[2])} (${name(A)} 출발 왕복) · ${won(t.inner)}`),
-      el('li',{className:'muted'},`일반: ${name(A)} 왕복 ${won(t.rtA)} + ${name(B)} 왕복 ${won(t.rtB)} · 조회 ${when(c.observedAt)}`)),
+      el('li',{className:'muted'},`일반: ${name(A)} 왕복 ${won(t.rtA)} + ${name(B)} 왕복 ${won(t.rtB)} — ${baseText(b)} · 조회 ${when(c.observedAt)}`)),
     el('details',{className:'guide'},el('summary',{},'예매 방법 보기'),pre,copy),
     same?el('div',{className:'links'},
       el('a',{className:'cta',href:koreanAirLink({trip:'RT',from:'ICN',to:A,date:b.dates[0],ret:b.dates[3],adults:people}),target:'_blank',rel:'noopener'},'표① 예매 열기 (입력 완료)'),
@@ -88,19 +101,26 @@ export function mount(root,index,extra){
 
 function show(root,data){
   const p=data.state?.progress||{},people=data.job?.settings?.people||1,regions=Object.keys(GROUPS).concat('기타');
-  const ui={view:'results',cheaper:true,regions:new Set(regions),term:'',kind:'all',max:Infinity,stay:'all'};
+  const flex=flexible(data),maxN=flex?Math.max(...data.plan.trips,...data.plan.trips2)-1:5,minN=flex?Math.min(...data.plan.trips,...data.plan.trips2)-1:5;
+  const raw=localStorage.getItem('stayover.maxNights'),saved=raw===null||raw==='all'?NaN:Number(raw);
+  const ui={view:'results',cheaper:true,regions:new Set(regions),term:'',kind:'all',max:Infinity,stay:'all',cap:flex&&saved>=minN&&saved<maxN?saved:null};
   root.append(el('div',{className:'head'},el('h1',{},`변태발권 조사 · ${data.job?.month||''} 출국`),
-    el('p',{},`도시 ${p.citiesDone??0}/${p.cities??0}곳 조사 · 같은 도시 싸지는 곳 ${p.cheaper??0}곳 · 다른 도시 조합 ${p.pairsChecked??0}건 중 ${p.pairsCheaper??0}건 · ${when(data.generatedAt)} 갱신 (새벽 자동 수집)`)));
+    el('p',{},`도시 ${p.citiesDone??0}/${p.cities??0}곳 조사 · 같은 도시 싸지는 곳 ${p.cheaper??0}곳 · 다른 도시 조합 ${p.pairsChecked??0}건 중 ${p.pairsCheaper??0}건 · ${when(data.generatedAt)} 갱신 (밤·새벽 자동 수집)`),
+    el('p',{className:'note'},flex?`현지 여행은 ${minN===0?'당일':minN+'박'}~${maxN}박 중 표 두 장 합계가 가장 싼 날짜를 보여 줍니다. '일반 왕복 두 번'은 같은 조건(이 달 출국·같은 여행 길이·한국 체류 기간)에서 가장 싼 일반 왕복 두 번이라 날짜가 다를 수 있습니다. 짧은 일정은 일부 출발일만 비교됩니다.`
+      :'이 달은 현지 여행 5박 고정으로 조사했습니다. \'일반 왕복 두 번\'은 같은 날짜의 일반 왕복 두 번입니다.')));
 
   const viewSel=el('select',{},el('option',{value:'results'},'변태발권 결과'),el('option',{value:'cities'},'전체 도시 표'));
   const kinds=[['all','전체'],['same','같은 도시'],['pair','다른 도시']],kindSeg=el('div',{className:'segmented',role:'radiogroup'});
   const priceSel=el('select',{},...[['','제한 없음'],[1000000,'100만 원 이하'],[2000000,'200만 원 이하'],[3000000,'300만 원 이하'],[4000000,'400만 원 이하'],[5000000,'500만 원 이하']].map(([v,t])=>el('option',{value:v},t)));
   const staySel=el('select',{},...[['all','전체'],['90-100','90~100일'],['101-110','101~110일'],['111-120','111~120일']].map(([v,t])=>el('option',{value:v},t)));
+  const capSel=el('select',{},...Array.from({length:maxN-minN+1},(_,i)=>minN+i).map(n=>el('option',{value:n===maxN?'all':String(n)},n===maxN?`전체 (최대 ${maxN}박)`:n===0?'당일만':`${n}박 이하`)));
+  capSel.value=ui.cap==null?'all':String(ui.cap);capSel.disabled=!flex;
   const cheaper=el('input',{type:'checkbox',checked:true}),search=el('input',{type:'search',placeholder:'도시 검색'}),chips=el('div',{className:'chips'});
   root.append(el('div',{className:'bar grouped'},
     el('div',{className:'group'},el('span',{className:'group-label'},'보기'),viewSel),
     el('div',{className:'group'},el('span',{className:'group-label'},'종류'),kindSeg),
     el('div',{className:'group'},el('span',{className:'group-label'},'변태발권 가격대'),priceSel),
+    el('div',{className:'group'},el('span',{className:'group-label'},'현지 여행 길이'),capSel),
     el('div',{className:'group'},el('span',{className:'group-label'},'한국 체류'),staySel),
     el('div',{className:'group'},el('span',{className:'group-label'},'조건'),el('label',{},cheaper,'싸지는 것만')),
     el('div',{className:'group'},el('span',{className:'group-label'},'지역'),chips),
@@ -111,10 +131,11 @@ function show(root,data){
 
   const match=c=>(ui.regions.has(region(c.code))||(c.cityB&&ui.regions.has(region(c.cityB))))&&(!ui.term||[c.code,c.cityB||'',name(c.code),name(c.cityB||c.code)].join(' ').toLowerCase().includes(ui.term));
   function render(){
+    const view=c=>({...c,best:capped(c,ui.cap)});
     kindSeg.replaceChildren(...kinds.map(([v,t])=>{const b=el('button',{type:'button',role:'radio'},t);b.setAttribute('aria-checked',ui.kind===v);b.onclick=()=>{ui.kind=v;render();};return b;}));
     chips.replaceChildren(...regions.map(r=>{const b=el('button',{type:'button',className:'chip'},r);b.setAttribute('aria-pressed',ui.regions.has(r));b.onclick=()=>{ui.regions.has(r)?ui.regions.delete(r):ui.regions.add(r);render();};return b;}));
     if(ui.view==='cities'){
-      const rows=(data.cities||[]).filter(match).sort((a,b)=>(b.best?.saving??-Infinity)-(a.best?.saving??-Infinity));
+      const rows=(data.cities||[]).map(view).filter(match).sort((a,b)=>(b.best?.saving??-Infinity)-(a.best?.saving??-Infinity));
       count.textContent=`도시 ${rows.length}곳`;
       list.replaceChildren(el('div',{className:'table-wrap'},el('table',{className:'table'},
         el('tr',{},...['도시','지역',`${Number((data.job?.month||'-01').slice(-2))}월 최저 왕복`,'변태발권','일반 왕복 두 번','차이','상태'].map(h=>el('th',{},h))),
@@ -127,7 +148,7 @@ function show(root,data){
     const val={name:c=>name(c.code)+(c.cityB||''),date:c=>c.best.dates[0],stay:c=>c.best.stay,hack:c=>c.best.hack,baseline:c=>c.best.baseline,saving:c=>c.best.saving};
     const k=ui.sort.key,dir=ui.sort.desc?-1:1,cmp=(a,b)=>{const x=val[k](a),y=val[k](b);return (x<y?-1:x>y?1:0)*dir;};
     const [s0,s1]=ui.stay==='all'?[0,999]:ui.stay.split('-').map(Number);
-    const rows=[...(data.cities||[]),...(data.pairs||[])].filter(c=>c.best&&(!ui.cheaper||c.best.saving>0)&&match(c)
+    const rows=[...(data.cities||[]),...(data.pairs||[])].map(view).filter(c=>c.best&&(!ui.cheaper||c.best.saving>0)&&match(c)
       &&(ui.kind==='all'||(ui.kind==='pair')===!!c.cityB)&&c.best.hack<=ui.max&&c.best.stay>=s0&&c.best.stay<=s1).sort(cmp);
     count.textContent=`${rows.length}건 (같은 도시 ${rows.filter(c=>!c.cityB).length} · 다른 도시 조합 ${rows.filter(c=>c.cityB).length}) · 행을 누르면 표 2장과 예매 방법이 펼쳐집니다`;
     if(!rows.length){list.replaceChildren(el('p',{className:'empty'},'조건에 맞는 결과가 아직 없습니다.'));return;}
@@ -146,6 +167,7 @@ function show(root,data){
     list.replaceChildren(el('div',{className:'table-wrap'},el('table',{className:'files'},el('thead',{},head),el('tbody',{},...body))));
   }
   viewSel.onchange=()=>{ui.view=viewSel.value;render();};
+  capSel.onchange=()=>{ui.cap=capSel.value==='all'?null:Number(capSel.value);localStorage.setItem('stayover.maxNights',capSel.value);ui.open=null;render();};
   priceSel.onchange=()=>{ui.max=priceSel.value?Number(priceSel.value):Infinity;render();};staySel.onchange=()=>{ui.stay=staySel.value;render();};
   cheaper.onchange=()=>{ui.cheaper=cheaper.checked;render();};search.oninput=()=>{ui.term=search.value.trim().toLowerCase();render();};
   render();
