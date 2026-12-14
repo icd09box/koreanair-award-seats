@@ -1,6 +1,6 @@
 // Mileage award seats: data/award.json (koreanair-award-alert) + data/fares.json (STAYOVER weekly approximate fares).
 // Won per mile = (one-way cash fare without taxes) ÷ required miles; taxes and fuel surcharge are paid on award tickets too.
-import {el,won,koreanAirLink} from './ui.js?v=20261214b';
+import {el,won,koreanAirLink} from './ui.js?v=20261214c';
 
 const CABIN={F:'일등석',P:'프레스티지',E:'일반석'};
 const AREA={AME:'미주',EUR:'유럽',OCN:'대양주',EAA:'일본·중국',SEA:'동남아',CIS:'몽골'};
@@ -51,8 +51,11 @@ export function mount(root,data,fares){
   const hasExact=data.routes.some(r=>Object.keys(r.fares||{}).length),peakTable=data.peak??fares?.peak;
 
   const updated=new Date(data.updatedAt).toLocaleString('ko-KR',{timeZone:'Asia/Seoul'});
+  // Routes are looked up a few a night since 2026-12-14; checkedFrom is the oldest route's lookup.
+  const day=s=>new Date(s).toLocaleDateString('ko-KR',{timeZone:'Asia/Seoul'}),from=data.checkedFrom&&day(data.checkedFrom);
+  const seen=from&&from!==day(data.updatedAt)?`좌석 ${from}~${updated} 조회(노선을 사흘에 나눠 조회)`:`좌석 ${updated} 조회`;
   root.append(el('div',{className:'head'},el('h1',{},'대한항공 마일리지 빈자리'),
-    el('p',{},`장거리 보너스 좌석(편도) · 날짜를 누르면 그 날짜로 마일리지 예매 화면이 열립니다(로그인 필요) · 좌석 ${updated} 조회 · `+(hasExact?'현금가는 그 좌석 날짜의 대한항공 운임(7일마다 다시 조회) · 날짜 옆 금액은 1마일당 가치, 마일 원가보다 낮으면 흐리게 · 날짜에 마우스를 올리면 계산 근거':fares?`현금가 ${new Date(fares.updatedAt).toLocaleDateString('ko-KR')} 기준(대략, 매주 갱신) · 날짜에 마우스를 올리면 계산 근거`:'현금가 수집 전이라 1마일당 가치는 아직 표시되지 않습니다'))));
+    el('p',{},`장거리 보너스 좌석(편도) · 날짜를 누르면 그 날짜로 마일리지 예매 화면이 열립니다(로그인 필요) · ${seen} · `+(hasExact?'현금가는 그 좌석 날짜의 대한항공 운임(7일마다 다시 조회) · 날짜 옆 금액은 1마일당 가치, 마일 원가보다 낮으면 흐리게 · 날짜에 마우스를 올리면 계산 근거':fares?`현금가 ${new Date(fares.updatedAt).toLocaleDateString('ko-KR')} 기준(대략, 매주 갱신) · 날짜에 마우스를 올리면 계산 근거`:'현금가 수집 전이라 1마일당 가치는 아직 표시되지 않습니다'))));
 
   const cabinSeg=el('div',{className:'segmented',role:'radiogroup'}),modeSeg=el('div',{className:'segmented',role:'radiogroup'}),areaChips=el('div',{className:'chips'});
   const minSel=el('select',{disabled:!fares&&!hasExact},...[[0,'전체'],['cost','마일 원가보다 높은 것만'],[20,'20원 이상'],[30,'30원 이상'],[40,'40원 이상'],[50,'50원 이상'],[60,'60원 이상'],[80,'80원 이상']].map(([v,t])=>el('option',{value:v},t)));
