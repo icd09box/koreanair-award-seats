@@ -1,5 +1,5 @@
 // 변태발권 survey: data/stayover.json from STAYOVER (cities[] same city both trips, pairs[] first trip code → second trip cityB).
-import {el,won,koreanAirLink} from './ui.js?v=20261211a';
+import {el,won,koreanAirLink} from './ui.js?v=20261214a';
 
 const NAMES={NRT:'도쿄 나리타',HND:'도쿄 하네다',KIX:'오사카',NGO:'나고야',FUK:'후쿠오카',CTS:'삿포로',OKA:'오키나와',KOJ:'가고시마',KMQ:'고마쓰',OKJ:'오카야마',KIJ:'니가타',AOJ:'아오모리',
   PEK:'베이징',PVG:'상하이',CAN:'광저우',SZX:'선전',TAO:'칭다오',SHE:'선양',DLC:'다롄',XMN:'샤먼',TSN:'톈진',XIY:'시안',WEH:'웨이하이',YNJ:'옌지',CKG:'충칭',NKG:'난징',TPE:'타이베이',KHH:'가오슝',HKG:'홍콩',MFM:'마카오',UBN:'울란바토르',
@@ -26,13 +26,17 @@ function capped(c,cap){
   for(let n=cap;n<40;n++)if(n in c.byNights)return c.byNights[n];
   return c.best;
 }
+// Flight time per direction (data.flightTimes['ICN-AKL']={minutes,stops}), read off the flight list of a search.
+const hm=m=>`${Math.floor(m/60)}시간${m%60?` ${m%60}분`:''}`;
+const fly=(times,from,to)=>{const t=times?.[from+'-'+to];return t?(t.stops?`${t.stops}회 경유 `:'직항 ')+hm(t.minutes):null;};
 // "Ordinary" is the cheapest two round trips under the same rules (other dates allowed) when baselineDates is present.
 const baseText=b=>b.baselineDates?`같은 조건에서 가장 싼 일반 왕복 두 번 ${won(b.baseline)} (${md(b.baselineDates[0])}~${md(b.baselineDates[1])} ${nl(b.baselineDates[0],b.baselineDates[1])}, ${md(b.baselineDates[2])}~${md(b.baselineDates[3])} ${nl(b.baselineDates[2],b.baselineDates[3])})`:`같은 날짜 일반 왕복 두 번 ${won(b.baseline)}`;
 
 // Korean Air has no pre-filled booking links, so each card spells out what to enter.
-function guideText(c,people){
+function guideText(c,people,times){
   const b=c.best,t=b.parts,A=c.code,B=c.cityB||A,a=`${name(A)} (${A})`,bb=`${name(B)} (${B})`,same=A===B;
   const kind=same?'왕복':'다구간 (출발지와 귀국지가 달라 다구간으로 검색)';
+  const by=(f,t)=>{const x=fly(times,f,t);return x?` · ${x}`:'';};
   return [`[${same?name(A):name(A)+' + '+name(B)} 변태발권 · 성인 ${people}명 · 일반석]`,'',
     `■ 표① 인천 출발 장기 왕복 (약 ${won(t.outer)})`,`  대한항공 > 항공권 예매 > ${kind}`,
     same?`  출발지: 서울/인천 (ICN) → 도착지: ${a}`:`  여정1: 서울/인천 (ICN) → ${a}`,
@@ -42,17 +46,19 @@ function guideText(c,people){
     same?`  출발지: ${a} → 도착지: 서울/인천 (ICN)`:`  여정1: ${a} → 서울/인천 (ICN)`,
     same?`  가는 날: ${kd(b.dates[1])} / 오는 날: ${kd(b.dates[2])}`:`  여정1 날짜: ${kd(b.dates[1])}\n  여정2: 서울/인천 (ICN) → ${bb}, 날짜: ${kd(b.dates[2])}`,
     '  확인: 해외 출발이라 현지 통화로 보이면 통화를 KRW로 바꿔 비교 (원화 결제는 한국 발행 카드만 가능)','',
-    '■ 실제 탑승 순서',`  1) ${kd(b.dates[0])} 인천→${name(A)} — 표① 첫 구간`,`     (${name(A)} ${nl(b.dates[0],b.dates[1])})`,`  2) ${kd(b.dates[1])} ${name(A)}→인천 — 표② 첫 구간`,`     (한국 ${b.stay}일 체류)`,
-    `  3) ${kd(b.dates[2])} 인천→${name(B)} — 표② 둘째 구간`,`     (${name(B)} ${nl(b.dates[2],b.dates[3])})`,`  4) ${kd(b.dates[3])} ${name(B)}→인천 — 표① 둘째 구간`,'',
+    '■ 실제 탑승 순서',`  1) ${kd(b.dates[0])} 인천→${name(A)} — 표① 첫 구간${by('ICN',A)}`,`     (${name(A)} ${nl(b.dates[0],b.dates[1])})`,`  2) ${kd(b.dates[1])} ${name(A)}→인천 — 표② 첫 구간${by(A,'ICN')}`,`     (한국 ${b.stay}일 체류)`,
+    `  3) ${kd(b.dates[2])} 인천→${name(B)} — 표② 둘째 구간${by('ICN',B)}`,`     (${name(B)} ${nl(b.dates[2],b.dates[3])})`,`  4) ${kd(b.dates[3])} ${name(B)}→인천 — 표① 둘째 구간${by(B,'ICN')}`,'',
     '■ 주의','  · 두 표는 각각 따로 예약합니다 (예약번호 2개).','  · 각 표는 순서대로 모두 타야 합니다. 앞 구간을 안 타면 뒤 구간이 자동 취소됩니다.',
     `  · ${baseText(b)} 대비 ${b.saving>0?won(b.saving)+' 절약':won(-b.saving)+' 더 비쌈'} (조회 ${when(c.observedAt)} 기준, 결제 전 재확인)`].join('\n');
 }
 
 // Explorer-style row; clicking it opens the tickets, booking guide and link underneath.
-function row(c,people,open,toggle){
+function row(c,people,open,toggle,times){
   const b=c.best,t=b.parts,A=c.code,B=c.cityB||A,same=A===B;
+  // Flight time to each destination under the itinerary (2026-12-14); left out until a search has read it.
+  const flights=(same?[A]:[A,B]).map(x=>{const f=fly(times,'ICN',x);return f&&`인천→${name(x)} ${f}`;}).filter(Boolean).join(' · ');
   const tr=el('tr',{className:'item'+(open?' open':''),tabIndex:0},
-    el('td',{className:'name'},el('span',{className:'icon'+(same?'':' pair')},same?'●':'⇄'),el('span',{},same?name(A):`${name(A)} → ${name(B)}`),el('small',{},same?' 같은 도시':' 다른 도시')),
+    el('td',{className:'name'},el('span',{className:'icon'+(same?'':' pair')},same?'●':'⇄'),el('span',{},same?name(A):`${name(A)} → ${name(B)}`),el('small',{},same?' 같은 도시':' 다른 도시'),flights?el('small',{className:'flight'},flights):null),
     el('td',{},`${md(b.dates[0])}~${md(b.dates[1])} ${nl(b.dates[0],b.dates[1])} · ${md(b.dates[2])}~${md(b.dates[3])} ${nl(b.dates[2],b.dates[3])}`),
     el('td',{className:'num'},b.stay+'일'),
     el('td',{className:'num strong'},won(b.hack)),
@@ -60,7 +66,7 @@ function row(c,people,open,toggle){
     el('td',{className:'num'},el('span',{className:'save'+(b.saving>0?'':' worse')},b.saving>0?`${won(b.saving)} (${Math.round(b.saving/b.baseline*100)}%)`:won(-b.saving)+' 비쌈')));
   tr.onclick=toggle;tr.onkeydown=e=>{if(e.key==='Enter')toggle();};
   if(!open)return [tr];
-  const pre=el('pre',{},guideText(c,people)),copy=el('button',{type:'button'},'예매 안내 복사');
+  const pre=el('pre',{},guideText(c,people,times)),copy=el('button',{type:'button'},'예매 안내 복사');
   copy.onclick=async e=>{e.stopPropagation();try{await navigator.clipboard.writeText(pre.textContent);copy.textContent='복사했습니다';}catch{copy.textContent='길게 눌러 선택해 복사하세요';}setTimeout(()=>copy.textContent='예매 안내 복사',2500);};
   const detail=el('tr',{className:'detail'},el('td',{colSpan:6},
     el('ul',{className:'tickets'},
@@ -162,7 +168,7 @@ function show(root,data){
       const h=el('tr',{className:'section'},el('td',{colSpan:6},`${closed?'▸':'▾'} ${g}`,el('small',{},` ${inGroup.length}건 · 최대 ${won(Math.max(...inGroup.map(c=>c.best.saving)))} 절약`)));
       h.onclick=()=>{closed?ui.closed.delete(g):ui.closed.add(g);render();};body.push(h);
       if(closed)continue;
-      for(const c of inGroup){const id=c.code+'>'+(c.cityB||c.code);body.push(...row(c,people,ui.open===id,()=>{ui.open=ui.open===id?null:id;render();}));}
+      for(const c of inGroup){const id=c.code+'>'+(c.cityB||c.code);body.push(...row(c,people,ui.open===id,()=>{ui.open=ui.open===id?null:id;render();},data.flightTimes));}
     }
     list.replaceChildren(el('div',{className:'table-wrap'},el('table',{className:'files'},el('thead',{},head),el('tbody',{},...body))));
   }

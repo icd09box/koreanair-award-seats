@@ -89,6 +89,7 @@ button,input,select{font:inherit;color:inherit}
 .files tr.item:hover,.files tr.item.open{background:var(--soft)}
 .files .name{display:flex;align-items:center;gap:8px}
 .files .name small{color:var(--muted)}
+.files .name{flex-wrap:wrap;row-gap:2px}.files .name small.flight{flex-basis:100%;padding-left:26px;font-size:12px}
 .files .icon{width:18px;height:18px;border-radius:4px;background:#e8f0ff;color:var(--blue);display:inline-grid;place-items:center;font-size:11px}
 .files .icon.pair{background:#e7f6ee;color:var(--green)}
 .files .strong{font-weight:700}.files .muted{color:var(--muted)}
