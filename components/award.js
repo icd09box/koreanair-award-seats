@@ -1,6 +1,6 @@
 // Mileage award seats: data/award.json (koreanair-award-alert) + data/fares.json (STAYOVER weekly approximate fares).
 // Won per mile = (one-way cash fare without taxes) ÷ required miles; taxes and fuel surcharge are paid on award tickets too.
-import {el,won,koreanAirLink} from './ui.js?v=20261214d';
+import {el,won,koreanAirLink} from './ui.js?v=20261214e';
 
 const CABIN={F:'일등석',P:'프레스티지',E:'일반석'};
 const AREA={AME:'미주',EUR:'유럽',OCN:'대양주',EAA:'일본·중국',SEA:'동남아',CIS:'몽골'};
@@ -90,7 +90,7 @@ export function mount(root,data,fares){
       // Best value first, as in the video's ranking; routes without a fare yet go last.
       .sort((a,b)=>Math.max(-1,...b.dates.map(x=>x.v.value??-1))-Math.max(-1,...a.dates.map(x=>x.v.value??-1)));
     count.replaceChildren(`${CABIN[ui.cabin]||ui.cabin} ${rows.length}개 노선 · 좌석 ${rows.reduce((n,x)=>n+x.dates.length,0)}일 · `,
-      el('span',{className:'legend'},el('span',{className:'d'},el('i',{className:'season'},'평'),'평수기'),el('span',{className:'d peak'},el('i',{className:'season'},'성'),'성수기'),' 성수기는 공제 마일이 약 1.5배'));
+      el('span',{className:'legend'},el('span',{className:'d'},'평수기'),el('span',{className:'d peak'},'성수기'),' 성수기는 공제 마일이 약 1.5배'));
     list.replaceChildren(...(rows.length?rows.map(({r,dates})=>{
       const vals=dates.map(x=>x.v.value).filter(Number.isFinite),chart=(ui.mode==='award'?AWARD:UPGRADE)[ui.cabin]?.[ZONE[r.area]||'LONG'];
       const range=vals.length?`1마일당 ${Math.round(Math.min(...vals))}~${Math.round(Math.max(...vals))}원`:'가치 계산 전';
@@ -106,7 +106,7 @@ export function mount(root,data,fares){
         el('div',{className:'dates'},...dates.map(({d,f,v})=>el('a',{className:'d'+(v.peak?' peak':''),target:'_blank',rel:'noopener',
           href:ui.mode==='upgrade'?koreanAirLink({trip:'OW',from:r.dep,to:r.arr,date:iso(d),cabin:ui.cabin==='F'?'business':'economy',upgrade:true}):koreanAirLink({type:'A',trip:'OW',from:r.dep,to:r.arr,date:iso(d),cabin:ui.cabin==='F'?'first':'business'}),
           title:[f.join(', '),v.peak?'성수기':'평수기',`${(v.miles||0).toLocaleString('ko-KR')}마일`,v.value?`현금 약 ${won(v.cash)} ÷ 마일 = ${v.value.toFixed(1)}원`:'현금가 없음',v.value?`원가 ${ui.cost}원 기준 ${v.cash>=v.miles*ui.cost?'이득':'손해'} 약 ${won(Math.abs(Math.round((v.cash-v.miles*ui.cost)/1000)*1000))}`:'',v.buy?`먼저 구매: 약 ${won(v.buy)}`:'','누르면 이 날짜로 예매 화면이 열립니다(로그인 필요)'].filter(Boolean).join(' · ')},
-          el('i',{className:'season'},v.peak?'성':'평'),`${d.slice(2,4)}.${d.slice(4,6)}.${d.slice(6)}`,v.value?el('em',{className:v.value<ui.cost?'loss':''},` ${Math.round(v.value)}원`):''))),
+          `${d.slice(2,4)}.${d.slice(4,6)}.${d.slice(6)}`,v.value?el('em',{className:v.value<ui.cost?'loss':''},` ${Math.round(v.value)}원`):''))),
         el('a',{className:'go',href:BOOK_URL,target:'_blank',rel:'noopener'},'예매 →'),
         cost&&el('div',{className:'cost'},`가장 이득인 ${best.d.slice(4,6)}/${best.d.slice(6)}: ${cost} (${ex.peak?'성수기':'평수기'}, 1마일당 약 ${Math.round(ex.value)}원 · 마일 원가 ${ui.cost}원 기준 ${ex.cash>=ex.miles*ui.cost?'이득':'손해'} 약 ${won(Math.abs(Math.round((ex.cash-ex.miles*ui.cost)/10000)*10000))})`));
     }):[el('p',{className:'empty'},seatCount(ui.cabin)?'조건에 맞는 남은 좌석이 없습니다.':`현재 남은 ${CABIN[ui.cabin]||ui.cabin} 좌석이 없습니다. 새로 열리면 카톡으로 알려드립니다.`)]));
