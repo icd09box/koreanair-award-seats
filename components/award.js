@@ -1,9 +1,9 @@
 // Mileage award seats: data/award.json (koreanair-award-alert) + data/fares.json (STAYOVER weekly approximate fares).
 // Won per mile = (one-way cash fare without taxes) ÷ required miles; taxes and fuel surcharge are paid on award tickets too.
-import {el,won,koreanAirLink} from './ui.js?v=20261214e';
+import {el,won,koreanAirLink} from './ui.js?v=20261214f';
 
 const CABIN={F:'일등석',P:'프레스티지',E:'일반석'};
-const AREA={AME:'미주',EUR:'유럽',OCN:'대양주',EAA:'일본·중국',SEA:'동남아',CIS:'몽골'};
+const AREA={AME:'미주',EUR:'유럽',OCN:'대양주',EAA:'일본·중국',SEA:'동남아·서남아',CIS:'몽골'};
 const BOOK_URL='https://www.koreanair.com/booking/search?bookingType=A';
 // Official SKYPASS charts, one-way from/to Korea, [off-peak, peak] (koreanair.com 공제 마일리지, checked 2026-10-04).
 const ZONE={AME:'LONG',EUR:'LONG',OCN:'LONG',EAA:'NEA',CIS:'NEA',SEA:'SEA'};
@@ -11,6 +11,8 @@ const AWARD={P:{NEA:[22500,32500],SEA:[35000,52500],SWA:[45000,67500],LONG:[6250
 const UPGRADE={P:{NEA:[10000,15000],SEA:[17500,25000],SWA:[20000,30000],LONG:[40000,60000]},F:{NEA:[12500,17500],SEA:[17500,25000],SWA:[20000,30000],LONG:[40000,60000]}};
 // Upgrade into P starts from an Economy Flex ticket, into F from a Prestige ticket.
 const FARE={award:{P:['prestige'],F:['first']},upgrade:{P:['prestige','economy-flex'],F:['first','prestige']}};
+// Listed under SEA in the route table but charged as 서남아 (India, Nepal) — added with SEA routes 2026-12-14.
+const SWA=new Set(['DEL','KTM']),zoneOf=r=>SWA.has(r.dep)||SWA.has(r.arr)?'SWA':ZONE[r.area]||'LONG';
 const AMERICAS=new Set('LAX SFO SEA LAS JFK IAD ORD ATL BOS DFW HNL YVR YYZ'.split(' '));
 
 const iso=d=>`${d.slice(0,4)}-${d.slice(4,6)}-${d.slice(6)}`;
@@ -26,7 +28,7 @@ function nearFare(map,date){
   return gap<=20*86400000?best:null;
 }
 function valueOf(fares,route,cabin,date,mode,peakTable=fares?.peak){
-  const zone=ZONE[route.area]||'LONG',peak=isPeak(peakTable,route.dep,date);
+  const zone=zoneOf(route),peak=isPeak(peakTable,route.dep,date);
   const miles=(mode==='award'?AWARD:UPGRADE)[cabin]?.[zone]?.[peak?1:0];
   const r=fares?.routes?.[route.dep+'-'+route.arr];
   // Award seats carry their own date's fare (koreanair-award-alert, refreshed weekly); otherwise the nearest STAYOVER fare.
@@ -92,7 +94,7 @@ export function mount(root,data,fares){
     count.replaceChildren(`${CABIN[ui.cabin]||ui.cabin} ${rows.length}개 노선 · 좌석 ${rows.reduce((n,x)=>n+x.dates.length,0)}일 · `,
       el('span',{className:'legend'},el('span',{className:'d'},'평수기'),el('span',{className:'d peak'},'성수기'),' 성수기는 공제 마일이 약 1.5배'));
     list.replaceChildren(...(rows.length?rows.map(({r,dates})=>{
-      const vals=dates.map(x=>x.v.value).filter(Number.isFinite),chart=(ui.mode==='award'?AWARD:UPGRADE)[ui.cabin]?.[ZONE[r.area]||'LONG'];
+      const vals=dates.map(x=>x.v.value).filter(Number.isFinite),chart=(ui.mode==='award'?AWARD:UPGRADE)[ui.cabin]?.[zoneOf(r)];
       const range=vals.length?`1마일당 ${Math.round(Math.min(...vals))}~${Math.round(Math.max(...vals))}원`:'가치 계산 전';
       // Cost line for the best-value seat: what you pay instead of the cash fare.
       const best=dates.filter(x=>x.v.value).sort((a,b)=>b.v.value-a.v.value)[0],ex=best?.v;
