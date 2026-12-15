@@ -1,5 +1,5 @@
 // 교차 왕복 survey: data/stayover.json from STAYOVER (cities[] same city both trips, pairs[] first trip code → second trip cityB).
-import {el,won,koreanAirLink} from './ui.js?v=20261214f';
+import {el,won,koreanAirLink} from './ui.js?v=20261215a';
 
 const NAMES={NRT:'도쿄 나리타',HND:'도쿄 하네다',KIX:'오사카',NGO:'나고야',FUK:'후쿠오카',CTS:'삿포로',OKA:'오키나와',KOJ:'가고시마',KMQ:'고마쓰',OKJ:'오카야마',KIJ:'니가타',AOJ:'아오모리',
   PEK:'베이징',PVG:'상하이',CAN:'광저우',SZX:'선전',TAO:'칭다오',SHE:'선양',DLC:'다롄',XMN:'샤먼',TSN:'톈진',XIY:'시안',WEH:'웨이하이',YNJ:'옌지',CKG:'충칭',NKG:'난징',TPE:'타이베이',KHH:'가오슝',HKG:'홍콩',MFM:'마카오',UBN:'울란바토르',
@@ -106,7 +106,7 @@ export function mount(root,index,extra){
 }
 
 function show(root,data){
-  const p=data.state?.progress||{},people=data.job?.settings?.people||1,regions=Object.keys(GROUPS).concat('기타');
+  const p=data.state?.progress||{},people=data.job?.settings?.people||1,regions=Object.keys(GROUPS).concat('기타').filter(r=>[...(data.cities||[]),...(data.pairs||[])].some(c=>region(c.code)===r||(c.cityB&&region(c.cityB)===r)));
   const flex=flexible(data),maxN=flex?Math.max(...data.plan.trips,...data.plan.trips2)-1:5,minN=flex?Math.min(...data.plan.trips,...data.plan.trips2)-1:5;
   const raw=localStorage.getItem('stayover.maxNights'),saved=raw===null||raw==='all'?NaN:Number(raw);
   const ui={view:'results',cheaper:true,regions:new Set(regions),term:'',kind:'all',max:Infinity,stay:'all',cap:flex&&saved>=minN&&saved<maxN?saved:null};
