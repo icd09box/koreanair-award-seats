@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T08:27:30.517Z",
+  "generatedAt": "2026-12-17T08:56:44.233Z",
   "state": {
-    "lastRunAt": "2026-12-17T08:27:30.517Z",
-    "lastStatus": "ok",
-    "lastMessage": "근교 24건 검색.",
+    "lastRunAt": "2026-12-17T08:56:44.233Z",
+    "lastStatus": "error",
+    "lastMessage": "구글 검색이 3회 연속 실패해 이번 회차를 멈췄습니다. 구글 화면 읽기 실패: 최저가(KRW)를 읽지 못했습니다",
     "blockedUntil": null
   },
   "rate": {
@@ -14,7 +14,7 @@
   },
   "ttlDays": 7,
   "yenFeePct": 0,
-  "totalFresh": 18,
+  "totalFresh": 19,
   "cities": [
     {
       "code": "TYO",
@@ -1499,7 +1499,7 @@
     {
       "code": "KKJ",
       "name": "기타큐슈",
-      "checked": 1,
+      "checked": 2,
       "priced": 0,
       "cheaper": 0,
       "best": null,
