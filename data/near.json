@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T10:52:19.051Z",
+  "generatedAt": "2026-12-18T11:50:53.226Z",
   "state": {
-    "lastRunAt": "2026-12-18T10:52:19.046Z",
+    "lastRunAt": "2026-12-18T11:50:53.223Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -14,7 +14,7 @@
   },
   "ttlDays": 7,
   "yenFeePct": 0,
-  "totalFresh": 79,
+  "totalFresh": 84,
   "cities": [
     {
       "code": "TYO",
@@ -280,9 +280,9 @@
       "name": "오사카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 9,
-      "priced": 9,
-      "cheaper": 4,
+      "checked": 10,
+      "priced": 10,
+      "cheaper": 5,
       "best": {
         "dates": [
           "2027-01-18",
@@ -472,65 +472,65 @@
         },
         {
           "dates": [
-            "2027-02-08",
-            "2027-02-10",
-            "2027-05-26",
-            "2027-05-28"
+            "2027-02-22",
+            "2027-02-24",
+            "2027-06-09",
+            "2027-06-11"
           ],
           "t": 3,
           "gap": 105,
-          "cross": 547804,
-          "ordinary": 557066,
-          "saving": 9262,
+          "cross": 461730,
+          "ordinary": 471964,
+          "saving": 10234,
           "inner": {
-            "krw": 308504,
-            "jpy": 36990,
-            "jpyKrw": 308556,
-            "pick": "KRW"
+            "krw": 209119,
+            "jpy": 24651,
+            "jpyKrw": 205629,
+            "pick": "JPY"
           },
           "parts": {
             "rtA": {
-              "price": 360224,
+              "price": 285764,
               "currency": "KRW",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20OSA%20on%202027-02-08%20through%202027-02-10&curr=KRW&hl=ko&gl=kr"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20OSA%20on%202027-02-22%20through%202027-02-24&curr=KRW&hl=ko&gl=kr"
             },
             "rtB": {
-              "price": 196842,
+              "price": 186200,
               "currency": "KRW",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20OSA%20on%202027-05-26%20through%202027-05-28&curr=KRW&hl=ko&gl=kr"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20OSA%20on%202027-06-09%20through%202027-06-11&curr=KRW&hl=ko&gl=kr"
             },
             "outer": {
-              "price": 239300,
+              "price": 256101,
               "currency": "KRW",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20OSA%20on%202027-02-08%20through%202027-05-28&curr=KRW&hl=ko&gl=kr"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20OSA%20on%202027-02-22%20through%202027-06-11&curr=KRW&hl=ko&gl=kr"
             },
             "inner": {
-              "price": 308504,
+              "price": 209119,
               "currency": "KRW",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20OSA%20to%20ICN%20on%202027-02-10%20through%202027-05-26&curr=KRW&hl=ko&gl=kr"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20OSA%20to%20ICN%20on%202027-02-24%20through%202027-06-09&curr=KRW&hl=ko&gl=kr"
             },
             "innerJpy": {
-              "price": 36990,
+              "price": 24651,
               "currency": "JPY",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20OSA%20to%20ICN%20on%202027-02-10%20through%202027-05-26&curr=JPY&hl=ko&gl=jp"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20OSA%20to%20ICN%20on%202027-02-24%20through%202027-06-09&curr=JPY&hl=ko&gl=jp"
             }
           },
-          "observedAt": "2026-12-18T05:27:40.939Z"
+          "observedAt": "2026-12-18T11:39:21.625Z"
         }
       ]
     },
@@ -539,8 +539,8 @@
       "name": "오사카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 8,
-      "priced": 8,
+      "checked": 10,
+      "priced": 10,
       "cheaper": 0,
       "best": {
         "dates": [
@@ -1057,72 +1057,134 @@
       "name": "후쿠오카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 7,
-      "priced": 2,
-      "cheaper": 2,
+      "checked": 9,
+      "priced": 4,
+      "cheaper": 3,
       "best": {
         "dates": [
-          "2027-02-01",
-          "2027-02-03",
-          "2027-05-19",
-          "2027-05-21"
+          "2027-02-15",
+          "2027-02-17",
+          "2027-06-02",
+          "2027-06-04"
         ],
         "t": 3,
         "gap": 105,
-        "cross": 929653,
-        "ordinary": 954540,
-        "saving": 24887,
+        "cross": 839802,
+        "ordinary": 910562,
+        "saving": 70760,
         "inner": {
-          "krw": 339000,
-          "jpy": 40677,
-          "jpyKrw": 339311,
+          "krw": 316200,
+          "jpy": 37948,
+          "jpyKrw": 316547,
           "pick": "KRW"
         },
         "parts": {
           "rtA": {
-            "price": 405798,
+            "price": 396491,
             "currency": "KRW",
             "airline": null,
             "separate": false,
             "status": "priced",
-            "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-02-01%20through%202027-02-03&curr=KRW&hl=ko&gl=kr"
+            "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-02-15%20through%202027-02-17&curr=KRW&hl=ko&gl=kr"
           },
           "rtB": {
-            "price": 548742,
+            "price": 514071,
             "currency": "KRW",
             "airline": null,
             "separate": false,
             "status": "priced",
-            "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-05-19%20through%202027-05-21&curr=KRW&hl=ko&gl=kr"
+            "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-06-02%20through%202027-06-04&curr=KRW&hl=ko&gl=kr"
           },
           "outer": {
-            "price": 590653,
+            "price": 523602,
             "currency": "KRW",
             "airline": null,
             "separate": false,
             "status": "priced",
-            "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-02-01%20through%202027-05-21&curr=KRW&hl=ko&gl=kr"
+            "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-02-15%20through%202027-06-04&curr=KRW&hl=ko&gl=kr"
           },
           "inner": {
-            "price": 339000,
+            "price": 316200,
             "currency": "KRW",
             "airline": null,
             "separate": false,
             "status": "priced",
-            "url": "https://www.google.com/travel/flights?q=Flights%20from%20FUK%20to%20CJJ%20on%202027-02-03%20through%202027-05-19&curr=KRW&hl=ko&gl=kr"
+            "url": "https://www.google.com/travel/flights?q=Flights%20from%20FUK%20to%20CJJ%20on%202027-02-17%20through%202027-06-02&curr=KRW&hl=ko&gl=kr"
           },
           "innerJpy": {
-            "price": 40677,
+            "price": 37948,
             "currency": "JPY",
             "airline": null,
             "separate": false,
             "status": "priced",
-            "url": "https://www.google.com/travel/flights?q=Flights%20from%20FUK%20to%20CJJ%20on%202027-02-03%20through%202027-05-19&curr=JPY&hl=ko&gl=jp"
+            "url": "https://www.google.com/travel/flights?q=Flights%20from%20FUK%20to%20CJJ%20on%202027-02-17%20through%202027-06-02&curr=JPY&hl=ko&gl=jp"
           }
         },
-        "observedAt": "2026-12-18T10:39:04.967Z"
+        "observedAt": "2026-12-18T11:32:30.579Z"
       },
       "top": [
+        {
+          "dates": [
+            "2027-02-15",
+            "2027-02-17",
+            "2027-06-02",
+            "2027-06-04"
+          ],
+          "t": 3,
+          "gap": 105,
+          "cross": 839802,
+          "ordinary": 910562,
+          "saving": 70760,
+          "inner": {
+            "krw": 316200,
+            "jpy": 37948,
+            "jpyKrw": 316547,
+            "pick": "KRW"
+          },
+          "parts": {
+            "rtA": {
+              "price": 396491,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-02-15%20through%202027-02-17&curr=KRW&hl=ko&gl=kr"
+            },
+            "rtB": {
+              "price": 514071,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-06-02%20through%202027-06-04&curr=KRW&hl=ko&gl=kr"
+            },
+            "outer": {
+              "price": 523602,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-02-15%20through%202027-06-04&curr=KRW&hl=ko&gl=kr"
+            },
+            "inner": {
+              "price": 316200,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20FUK%20to%20CJJ%20on%202027-02-17%20through%202027-06-02&curr=KRW&hl=ko&gl=kr"
+            },
+            "innerJpy": {
+              "price": 37948,
+              "currency": "JPY",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20FUK%20to%20CJJ%20on%202027-02-17%20through%202027-06-02&curr=JPY&hl=ko&gl=jp"
+            }
+          },
+          "observedAt": "2026-12-18T11:32:30.579Z"
+        },
         {
           "dates": [
             "2027-02-01",
