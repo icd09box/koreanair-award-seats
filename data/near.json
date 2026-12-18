@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T02:51:59.651Z",
+  "generatedAt": "2026-12-18T03:51:31.357Z",
   "state": {
-    "lastRunAt": "2026-12-18T02:51:59.649Z",
+    "lastRunAt": "2026-12-18T03:51:31.353Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -14,13 +14,13 @@
   },
   "ttlDays": 7,
   "yenFeePct": 0,
-  "totalFresh": 38,
+  "totalFresh": 43,
   "cities": [
     {
       "code": "TYO",
       "name": "도쿄",
-      "checked": 6,
-      "priced": 6,
+      "checked": 7,
+      "priced": 7,
       "cheaper": 3,
       "best": {
         "dates": [
@@ -276,8 +276,8 @@
     {
       "code": "OSA",
       "name": "오사카",
-      "checked": 6,
-      "priced": 6,
+      "checked": 7,
+      "priced": 7,
       "cheaper": 3,
       "best": {
         "dates": [
@@ -533,8 +533,8 @@
     {
       "code": "FUK",
       "name": "후쿠오카",
-      "checked": 6,
-      "priced": 6,
+      "checked": 7,
+      "priced": 7,
       "cheaper": 1,
       "best": {
         "dates": [
@@ -1047,9 +1047,9 @@
     {
       "code": "OKA",
       "name": "오키나와",
-      "checked": 5,
-      "priced": 5,
-      "cheaper": 3,
+      "checked": 6,
+      "priced": 6,
+      "cheaper": 4,
       "best": {
         "dates": [
           "2026-12-21",
@@ -1239,65 +1239,65 @@
         },
         {
           "dates": [
-            "2026-12-28",
-            "2026-12-30",
-            "2027-04-14",
-            "2027-04-16"
+            "2027-01-25",
+            "2027-01-27",
+            "2027-05-12",
+            "2027-05-14"
           ],
           "t": 3,
           "gap": 105,
-          "cross": 796796,
-          "ordinary": 798113,
-          "saving": 1317,
+          "cross": 825346,
+          "ordinary": 836239,
+          "saving": 10893,
           "inner": {
-            "krw": 417719,
-            "jpy": 50135,
-            "jpyKrw": 418206,
+            "krw": 448013,
+            "jpy": 53846,
+            "jpyKrw": 449162,
             "pick": "KRW"
           },
           "parts": {
             "rtA": {
-              "price": 434249,
+              "price": 389639,
               "currency": "KRW",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20OKA%20on%202026-12-28%20through%202026-12-30&curr=KRW&hl=ko&gl=kr"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20OKA%20on%202027-01-25%20through%202027-01-27&curr=KRW&hl=ko&gl=kr"
             },
             "rtB": {
-              "price": 363864,
+              "price": 446600,
               "currency": "KRW",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20OKA%20on%202027-04-14%20through%202027-04-16&curr=KRW&hl=ko&gl=kr"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20OKA%20on%202027-05-12%20through%202027-05-14&curr=KRW&hl=ko&gl=kr"
             },
             "outer": {
-              "price": 379077,
+              "price": 377333,
               "currency": "KRW",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20OKA%20on%202026-12-28%20through%202027-04-16&curr=KRW&hl=ko&gl=kr"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20OKA%20on%202027-01-25%20through%202027-05-14&curr=KRW&hl=ko&gl=kr"
             },
             "inner": {
-              "price": 417719,
+              "price": 448013,
               "currency": "KRW",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20OKA%20to%20ICN%20on%202026-12-30%20through%202027-04-14&curr=KRW&hl=ko&gl=kr"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20OKA%20to%20ICN%20on%202027-01-27%20through%202027-05-12&curr=KRW&hl=ko&gl=kr"
             },
             "innerJpy": {
-              "price": 50135,
+              "price": 53846,
               "currency": "JPY",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20OKA%20to%20ICN%20on%202026-12-30%20through%202027-04-14&curr=JPY&hl=ko&gl=jp"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20OKA%20to%20ICN%20on%202027-01-27%20through%202027-05-12&curr=JPY&hl=ko&gl=jp"
             }
           },
-          "observedAt": "2026-12-17T07:07:13.643Z"
+          "observedAt": "2026-12-18T03:18:49.227Z"
         }
       ]
     },
@@ -1561,7 +1561,7 @@
     {
       "code": "KKJ",
       "name": "기타큐슈",
-      "checked": 4,
+      "checked": 5,
       "priced": 0,
       "cheaper": 0,
       "best": null,
