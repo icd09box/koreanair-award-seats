@@ -2,7 +2,7 @@
 // App shell: hash tabs, each tab is a component module with mount(root, data) and its own data file.
 import * as award from './components/award.js?v=20261217a';
 import * as stayover from './components/stayover.js?v=20261217a';
-import * as near from './components/near.js?v=20261217a';
+import * as near from './components/near.js?v=20261218a';
 
 // data: required file first, then optional extras (missing extras are passed as null).
 const TABS={award:{component:award,data:['data/award.json','data/fares.json']},stayover:{component:stayover,data:['data/stayover-index.json','data/stayover-index-extra.json']},near:{component:near,data:['data/near.json']}};

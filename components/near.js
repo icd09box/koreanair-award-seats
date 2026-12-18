@@ -33,12 +33,14 @@ function innerText(b){
 }
 
 function rows(c,open,toggle){
-  const b=c.best;
-  if(!b)return [el('tr',{},el('td',{className:'name'},el('span',{className:'icon'},'●'),el('span',{},c.name)),
+  const b=c.best,home=c.fromName||'인천';
+  // Cheongju departures are their own rows (12/18); Seoul rows stay as they were.
+  const label=()=>[el('span',{className:'icon'},'●'),el('span',{},c.name),c.from&&c.from!=='ICN'?el('small',{},` ${home} 출발`):null];
+  if(!b)return [el('tr',{},el('td',{className:'name'},...label()),
     el('td',{colSpan:4,className:'muted'},c.checked?`확인한 조합 ${c.checked}개 모두 비교할 값이 없음 (항공편 없는 날짜 등)`:'조사 전'))];
   const [d0,d1,d2,d3]=b.dates,p=b.parts||{};
   const tr=el('tr',{className:'item'+(open?' open':''),tabIndex:0},
-    el('td',{className:'name'},el('span',{className:'icon'},'●'),el('span',{},c.name),el('small',{},` ${c.cheaper}/${c.priced} 조합 이득`)),
+    el('td',{className:'name'},...label(),el('small',{},` ${c.cheaper}/${c.priced} 조합 이득`)),
     el('td',{},`${trip(d0,d1)} · ${trip(d2,d3)}`),
     el('td',{className:'num strong'},won(b.cross)+(b.inner.pick==='JPY'?' (엔화)':'')),
     el('td',{className:'num muted'},won(b.ordinary)),
@@ -48,8 +50,8 @@ function rows(c,open,toggle){
   const others=(c.top||[]).slice(1);
   const detail=el('tr',{className:'detail'},el('td',{colSpan:5},
     el('ul',{className:'tickets'},
-      el('li',{},`① 인천→${c.name} ${md(d0)} / ${c.name}→인천 ${md(d3)} (인천 출발 긴 왕복) · ${won(p.outer?.price)}${carrier(p.outer)} `,look(p.outer)),
-      el('li',{},`② ${c.name}→인천 ${md(d1)} / 인천→${c.name} ${md(d2)} (${c.name} 출발 왕복) · ${innerText(b)}${carrier(b.inner.pick==='JPY'?p.innerJpy:p.inner)} `,look(p.inner,'원화로 보기'),' ',look(p.innerJpy,'엔화로 보기')),
+      el('li',{},`① ${home}→${c.name} ${md(d0)} / ${c.name}→${home} ${md(d3)} (${home} 출발 긴 왕복) · ${won(p.outer?.price)}${carrier(p.outer)} `,look(p.outer)),
+      el('li',{},`② ${c.name}→${home} ${md(d1)} / ${home}→${c.name} ${md(d2)} (${c.name} 출발 왕복) · ${innerText(b)}${carrier(b.inner.pick==='JPY'?p.innerJpy:p.inner)} `,look(p.inner,'원화로 보기'),' ',look(p.innerJpy,'엔화로 보기')),
       el('li',{className:'muted'},`일반: 첫 여행 왕복 ${won(p.rtA?.price)} + 두 번째 여행 왕복 ${won(p.rtB?.price)} = ${won(b.ordinary)} `,look(p.rtA,'첫 여행'),' ',look(p.rtB,'두 번째 여행')),
       el('li',{className:'muted'},`두 여행 사이 ${b.gap}일 · 조회 ${when(b.observedAt)}`)),
     others.length?el('ul',{className:'tickets'},el('li',{className:'muted'},'다른 후보'),
