@@ -115,3 +115,9 @@ a.d{text-decoration:none}a.d:hover{outline:1px solid var(--blue)}
 
 .month-bar{margin-top:16px}.month-bar select{font-size:15px;font-weight:700;padding:7px 10px}
 .month-bar small{color:var(--muted)}
+/* Partner-airline awards tab (2026-12-19) */
+.partners h2{font-size:16px;margin:26px 0 6px}.partners h3{font-size:14px;margin:16px 0 4px}
+.partners .small{font-size:13px;margin:2px 0 8px;line-height:1.5}.partners .chips{margin:8px 0 10px}
+.partners .rules{margin:6px 0 10px;padding-left:20px;font-size:13px;line-height:1.6}
+.partners-table td.wrap-cell{white-space:normal;min-width:260px}.partners-table th{cursor:default}
+.partners .muted{color:var(--muted)}.partners .table-wrap{overflow-x:auto}
