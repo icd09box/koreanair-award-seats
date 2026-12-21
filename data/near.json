@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T05:51:29.758Z",
+  "generatedAt": "2026-12-21T06:51:01.734Z",
   "state": {
-    "lastRunAt": "2026-12-21T05:51:29.749Z",
+    "lastRunAt": "2026-12-21T06:51:01.726Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -14,7 +14,7 @@
   },
   "ttlDays": 7,
   "yenFeePct": 0,
-  "totalFresh": 381,
+  "totalFresh": 386,
   "cities": [
     {
       "code": "TYO",
@@ -1057,8 +1057,8 @@
       "name": "후쿠오카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 41,
-      "priced": 28,
+      "checked": 42,
+      "priced": 29,
       "cheaper": 11,
       "best": {
         "dates": [
@@ -1316,9 +1316,9 @@
       "name": "삿포로",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 42,
-      "priced": 42,
-      "cheaper": 20,
+      "checked": 43,
+      "priced": 43,
+      "cheaper": 21,
       "best": {
         "dates": [
           "2026-12-24",
@@ -1446,6 +1446,68 @@
         },
         {
           "dates": [
+            "2027-04-08",
+            "2027-04-11",
+            "2027-07-18",
+            "2027-07-21"
+          ],
+          "t": 4,
+          "gap": 98,
+          "cross": 1022207,
+          "ordinary": 1064397,
+          "saving": 42190,
+          "inner": {
+            "krw": 538987,
+            "jpy": 64043,
+            "jpyKrw": 533382,
+            "pick": "JPY"
+          },
+          "parts": {
+            "rtA": {
+              "price": 440000,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20CTS%20on%202027-04-08%20through%202027-04-11&curr=KRW&hl=ko&gl=kr"
+            },
+            "rtB": {
+              "price": 624397,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20CTS%20on%202027-07-18%20through%202027-07-21&curr=KRW&hl=ko&gl=kr"
+            },
+            "outer": {
+              "price": 488825,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20CTS%20on%202027-04-08%20through%202027-07-21&curr=KRW&hl=ko&gl=kr"
+            },
+            "inner": {
+              "price": 538987,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CTS%20to%20ICN%20on%202027-04-11%20through%202027-07-18&curr=KRW&hl=ko&gl=kr"
+            },
+            "innerJpy": {
+              "price": 64043,
+              "currency": "JPY",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CTS%20to%20ICN%20on%202027-04-11%20through%202027-07-18&curr=JPY&hl=ko&gl=jp"
+            }
+          },
+          "observedAt": "2026-12-21T06:27:20.853Z"
+        },
+        {
+          "dates": [
             "2027-02-15",
             "2027-02-17",
             "2027-06-02",
@@ -1505,68 +1567,6 @@
             }
           },
           "observedAt": "2026-12-18T07:25:39.091Z"
-        },
-        {
-          "dates": [
-            "2027-01-18",
-            "2027-01-20",
-            "2027-05-05",
-            "2027-05-07"
-          ],
-          "t": 3,
-          "gap": 105,
-          "cross": 908767,
-          "ordinary": 939715,
-          "saving": 30948,
-          "inner": {
-            "krw": 462500,
-            "jpy": 56371,
-            "jpyKrw": 469486,
-            "pick": "KRW"
-          },
-          "parts": {
-            "rtA": {
-              "price": 476397,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20CTS%20on%202027-01-18%20through%202027-01-20&curr=KRW&hl=ko&gl=kr"
-            },
-            "rtB": {
-              "price": 463318,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20CTS%20on%202027-05-05%20through%202027-05-07&curr=KRW&hl=ko&gl=kr"
-            },
-            "outer": {
-              "price": 446267,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20CTS%20on%202027-01-18%20through%202027-05-07&curr=KRW&hl=ko&gl=kr"
-            },
-            "inner": {
-              "price": 462500,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CTS%20to%20ICN%20on%202027-01-20%20through%202027-05-05&curr=KRW&hl=ko&gl=kr"
-            },
-            "innerJpy": {
-              "price": 56371,
-              "currency": "JPY",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CTS%20to%20ICN%20on%202027-01-20%20through%202027-05-05&curr=JPY&hl=ko&gl=jp"
-            }
-          },
-          "observedAt": "2026-12-18T01:31:06.486Z"
         }
       ]
     },
@@ -1575,8 +1575,8 @@
       "name": "오키나와",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 42,
-      "priced": 42,
+      "checked": 43,
+      "priced": 43,
       "cheaper": 31,
       "best": {
         "dates": [
@@ -1834,8 +1834,8 @@
       "name": "다카마쓰",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 42,
-      "priced": 41,
+      "checked": 43,
+      "priced": 42,
       "cheaper": 2,
       "best": {
         "dates": [
@@ -2093,8 +2093,8 @@
       "name": "기타큐슈",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 42,
-      "priced": 34,
+      "checked": 43,
+      "priced": 35,
       "cheaper": 0,
       "best": {
         "dates": [
