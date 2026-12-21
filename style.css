@@ -121,3 +121,6 @@ a.d{text-decoration:none}a.d:hover{outline:1px solid var(--blue)}
 .partners .rules{margin:6px 0 10px;padding-left:20px;font-size:13px;line-height:1.6}
 .partners-table td.wrap-cell{white-space:normal;min-width:260px}.partners-table th{cursor:default}
 .partners .muted{color:var(--muted)}.partners .table-wrap{overflow-x:auto}
+.seat-city{border:1px solid var(--line);border-radius:8px;padding:8px 14px 4px;margin:10px 0;background:var(--card)}
+.seat-city h3{margin:4px 0 6px}.seat-city .seat-dir{font-size:12px;color:var(--muted);margin:6px 0 2px}
+.seat-city .chip.seat{cursor:default;font-size:12px;padding:2px 9px}.seat-city .chips{margin:2px 0 6px}.seat-city .guide{padding:6px 0;border-top:1px dashed var(--line)}
