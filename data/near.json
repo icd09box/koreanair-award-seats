@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T21:51:59.642Z",
+  "generatedAt": "2026-12-23T22:50:44.440Z",
   "state": {
-    "lastRunAt": "2026-12-23T21:51:59.630Z",
+    "lastRunAt": "2026-12-23T22:50:44.428Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -14,16 +14,16 @@
   },
   "ttlDays": 7,
   "yenFeePct": 0,
-  "totalFresh": 649,
+  "totalFresh": 657,
   "cities": [
     {
       "code": "TYO",
       "name": "도쿄",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 72,
-      "priced": 72,
-      "cheaper": 57,
+      "checked": 73,
+      "priced": 73,
+      "cheaper": 58,
       "best": {
         "dates": [
           "2027-05-13",
@@ -280,9 +280,9 @@
       "name": "오사카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 72,
-      "priced": 72,
-      "cheaper": 59,
+      "checked": 73,
+      "priced": 73,
+      "cheaper": 60,
       "best": {
         "dates": [
           "2027-05-06",
@@ -1057,8 +1057,8 @@
       "name": "후쿠오카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 72,
-      "priced": 59,
+      "checked": 73,
+      "priced": 60,
       "cheaper": 17,
       "best": {
         "dates": [
@@ -1316,9 +1316,9 @@
       "name": "삿포로",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 72,
-      "priced": 72,
-      "cheaper": 32,
+      "checked": 73,
+      "priced": 73,
+      "cheaper": 33,
       "best": {
         "dates": [
           "2027-05-06",
@@ -1575,9 +1575,9 @@
       "name": "오키나와",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 71,
-      "priced": 71,
-      "cheaper": 48,
+      "checked": 73,
+      "priced": 73,
+      "cheaper": 50,
       "best": {
         "dates": [
           "2027-04-04",
@@ -1834,8 +1834,8 @@
       "name": "다카마쓰",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 72,
-      "priced": 72,
+      "checked": 73,
+      "priced": 73,
       "cheaper": 7,
       "best": {
         "dates": [
@@ -2093,8 +2093,8 @@
       "name": "기타큐슈",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 72,
-      "priced": 65,
+      "checked": 73,
+      "priced": 66,
       "cheaper": 0,
       "best": {
         "dates": [
