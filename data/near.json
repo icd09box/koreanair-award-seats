@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T16:52:15.723Z",
+  "generatedAt": "2026-12-23T17:51:47.649Z",
   "state": {
-    "lastRunAt": "2026-12-23T16:52:15.711Z",
+    "lastRunAt": "2026-12-23T17:51:47.639Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -14,15 +14,15 @@
   },
   "ttlDays": 7,
   "yenFeePct": 0,
-  "totalFresh": 630,
+  "totalFresh": 635,
   "cities": [
     {
       "code": "TYO",
       "name": "도쿄",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 70,
-      "priced": 70,
+      "checked": 71,
+      "priced": 71,
       "cheaper": 56,
       "best": {
         "dates": [
@@ -280,9 +280,9 @@
       "name": "오사카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 70,
-      "priced": 70,
-      "cheaper": 57,
+      "checked": 71,
+      "priced": 71,
+      "cheaper": 58,
       "best": {
         "dates": [
           "2027-05-06",
@@ -539,8 +539,8 @@
       "name": "오사카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 70,
-      "priced": 69,
+      "checked": 71,
+      "priced": 70,
       "cheaper": 3,
       "best": {
         "dates": [
@@ -798,8 +798,8 @@
       "name": "후쿠오카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 70,
-      "priced": 70,
+      "checked": 71,
+      "priced": 71,
       "cheaper": 18,
       "best": {
         "dates": [
@@ -1057,8 +1057,8 @@
       "name": "후쿠오카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 70,
-      "priced": 57,
+      "checked": 71,
+      "priced": 58,
       "cheaper": 17,
       "best": {
         "dates": [
