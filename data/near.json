@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T06:21:38.478Z",
+  "generatedAt": "2026-12-23T07:52:02.133Z",
   "state": {
-    "lastRunAt": "2026-12-23T06:21:38.474Z",
-    "lastStatus": "error",
-    "lastMessage": "구글 검색이 3회 연속 실패해 이번 회차를 멈췄습니다. 구글 화면 읽기 실패: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20OSA%20on%202027-03-21%20through%202027-03-25&cu",
+    "lastRunAt": "2026-12-23T07:52:02.124Z",
+    "lastStatus": "ok",
+    "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
   },
   "rate": {
@@ -14,16 +14,16 @@
   },
   "ttlDays": 7,
   "yenFeePct": 0,
-  "totalFresh": 601,
+  "totalFresh": 605,
   "cities": [
     {
       "code": "TYO",
       "name": "도쿄",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 67,
-      "priced": 67,
-      "cheaper": 56,
+      "checked": 68,
+      "priced": 68,
+      "cheaper": 57,
       "best": {
         "dates": [
           "2027-05-13",
@@ -798,8 +798,8 @@
       "name": "후쿠오카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 67,
-      "priced": 67,
+      "checked": 68,
+      "priced": 68,
       "cheaper": 19,
       "best": {
         "dates": [
@@ -1057,8 +1057,8 @@
       "name": "후쿠오카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 66,
-      "priced": 53,
+      "checked": 67,
+      "priced": 54,
       "cheaper": 18,
       "best": {
         "dates": [
@@ -1316,9 +1316,9 @@
       "name": "삿포로",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 66,
-      "priced": 66,
-      "cheaper": 32,
+      "checked": 67,
+      "priced": 67,
+      "cheaper": 33,
       "best": {
         "dates": [
           "2026-12-24",
