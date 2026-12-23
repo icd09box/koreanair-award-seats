@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T07:52:02.133Z",
+  "generatedAt": "2026-12-23T08:30:02.685Z",
   "state": {
-    "lastRunAt": "2026-12-23T07:52:02.124Z",
-    "lastStatus": "ok",
-    "lastMessage": "근교 24건 검색.",
+    "lastRunAt": "2026-12-23T08:30:02.679Z",
+    "lastStatus": "error",
+    "lastMessage": "구글 검색이 3회 연속 실패해 이번 회차를 멈췄습니다. 구글 화면 읽기 실패: page.goto: net::ERR_NETWORK_CHANGED at https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20OKA%20on%202027-03-21%20through%202027-07-19&curr",
     "blockedUntil": null
   },
   "rate": {
@@ -14,7 +14,7 @@
   },
   "ttlDays": 7,
   "yenFeePct": 0,
-  "totalFresh": 605,
+  "totalFresh": 606,
   "cities": [
     {
       "code": "TYO",
@@ -280,9 +280,9 @@
       "name": "오사카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 67,
-      "priced": 67,
-      "cheaper": 58,
+      "checked": 68,
+      "priced": 68,
+      "cheaper": 59,
       "best": {
         "dates": [
           "2027-05-06",
