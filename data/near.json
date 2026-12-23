@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T10:52:48.076Z",
+  "generatedAt": "2026-12-23T11:50:49.788Z",
   "state": {
-    "lastRunAt": "2026-12-23T10:52:48.066Z",
+    "lastRunAt": "2026-12-23T11:50:49.777Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -14,15 +14,15 @@
   },
   "ttlDays": 7,
   "yenFeePct": 0,
-  "totalFresh": 615,
+  "totalFresh": 620,
   "cities": [
     {
       "code": "TYO",
       "name": "도쿄",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 69,
-      "priced": 69,
+      "checked": 70,
+      "priced": 70,
       "cheaper": 58,
       "best": {
         "dates": [
@@ -798,9 +798,9 @@
       "name": "후쿠오카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 68,
-      "priced": 68,
-      "cheaper": 19,
+      "checked": 69,
+      "priced": 69,
+      "cheaper": 20,
       "best": {
         "dates": [
           "2027-07-01",
@@ -1316,8 +1316,8 @@
       "name": "삿포로",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 68,
-      "priced": 68,
+      "checked": 69,
+      "priced": 69,
       "cheaper": 33,
       "best": {
         "dates": [
@@ -1834,8 +1834,8 @@
       "name": "다카마쓰",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 68,
-      "priced": 67,
+      "checked": 69,
+      "priced": 68,
       "cheaper": 8,
       "best": {
         "dates": [
@@ -2093,8 +2093,8 @@
       "name": "기타큐슈",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 68,
-      "priced": 60,
+      "checked": 69,
+      "priced": 61,
       "cheaper": 0,
       "best": {
         "dates": [
