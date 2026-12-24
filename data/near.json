@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T20:52:18.646Z",
+  "generatedAt": "2026-12-24T21:52:01.166Z",
   "state": {
-    "lastRunAt": "2026-12-24T20:52:18.633Z",
+    "lastRunAt": "2026-12-24T21:52:01.153Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -14,16 +14,16 @@
   },
   "ttlDays": 7,
   "yenFeePct": 0,
-  "totalFresh": 747,
+  "totalFresh": 751,
   "cities": [
     {
       "code": "TYO",
       "name": "도쿄",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 83,
-      "priced": 83,
-      "cheaper": 65,
+      "checked": 84,
+      "priced": 84,
+      "cheaper": 66,
       "best": {
         "dates": [
           "2027-05-13",
@@ -213,65 +213,65 @@
         },
         {
           "dates": [
-            "2027-06-28",
-            "2027-06-30",
-            "2027-10-13",
-            "2027-10-15"
+            "2027-01-13",
+            "2027-01-14",
+            "2027-04-15",
+            "2027-04-16"
           ],
-          "t": 3,
-          "gap": 105,
-          "cross": 528054,
-          "ordinary": 551570,
-          "saving": 23516,
+          "t": 2,
+          "gap": 91,
+          "cross": 665960,
+          "ordinary": 703139,
+          "saving": 37179,
           "inner": {
-            "krw": 259061,
-            "jpy": 30501,
-            "jpyKrw": 252417,
+            "krw": 298657,
+            "jpy": 36053,
+            "jpyKrw": 298364,
             "pick": "JPY"
           },
           "parts": {
             "rtA": {
-              "price": 273842,
+              "price": 363399,
               "currency": "KRW",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20TYO%20on%202027-06-28%20through%202027-06-30&curr=KRW&hl=ko&gl=kr"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20TYO%20on%202027-01-13%20through%202027-01-14&curr=KRW&hl=ko&gl=kr"
             },
             "rtB": {
-              "price": 277728,
+              "price": 339740,
               "currency": "KRW",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20TYO%20on%202027-10-13%20through%202027-10-15&curr=KRW&hl=ko&gl=kr"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20TYO%20on%202027-04-15%20through%202027-04-16&curr=KRW&hl=ko&gl=kr"
             },
             "outer": {
-              "price": 275637,
+              "price": 367596,
               "currency": "KRW",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20TYO%20on%202027-06-28%20through%202027-10-15&curr=KRW&hl=ko&gl=kr"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20TYO%20on%202027-01-13%20through%202027-04-16&curr=KRW&hl=ko&gl=kr"
             },
             "inner": {
-              "price": 259061,
+              "price": 298657,
               "currency": "KRW",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20TYO%20to%20ICN%20on%202027-06-30%20through%202027-10-13&curr=KRW&hl=ko&gl=kr"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20TYO%20to%20ICN%20on%202027-01-14%20through%202027-04-15&curr=KRW&hl=ko&gl=kr"
             },
             "innerJpy": {
-              "price": 30501,
+              "price": 36053,
               "currency": "JPY",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20TYO%20to%20ICN%20on%202027-06-30%20through%202027-10-13&curr=JPY&hl=ko&gl=jp"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20TYO%20to%20ICN%20on%202027-01-14%20through%202027-04-15&curr=JPY&hl=ko&gl=jp"
             }
           },
-          "observedAt": "2026-12-19T22:53:06.355Z"
+          "observedAt": "2026-12-24T21:38:06.683Z"
         }
       ]
     },
@@ -280,9 +280,9 @@
       "name": "오사카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 83,
-      "priced": 83,
-      "cheaper": 71,
+      "checked": 84,
+      "priced": 84,
+      "cheaper": 72,
       "best": {
         "dates": [
           "2027-06-06",
@@ -1834,9 +1834,9 @@
       "name": "다카마쓰",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 83,
-      "priced": 82,
-      "cheaper": 8,
+      "checked": 84,
+      "priced": 83,
+      "cheaper": 9,
       "best": {
         "dates": [
           "2027-01-11",
@@ -2093,8 +2093,8 @@
       "name": "기타큐슈",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 83,
-      "priced": 75,
+      "checked": 84,
+      "priced": 76,
       "cheaper": 0,
       "best": {
         "dates": [
