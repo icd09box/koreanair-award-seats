@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T03:52:35.216Z",
+  "generatedAt": "2026-12-25T04:50:44.598Z",
   "state": {
-    "lastRunAt": "2026-12-25T03:52:35.204Z",
+    "lastRunAt": "2026-12-25T04:50:44.586Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -14,7 +14,7 @@
   },
   "ttlDays": 7,
   "yenFeePct": 0,
-  "totalFresh": 756,
+  "totalFresh": 757,
   "cities": [
     {
       "code": "TYO",
@@ -23,7 +23,7 @@
       "fromName": "인천",
       "checked": 84,
       "priced": 84,
-      "cheaper": 67,
+      "cheaper": 66,
       "best": {
         "dates": [
           "2027-05-13",
@@ -280,9 +280,9 @@
       "name": "오사카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 84,
-      "priced": 84,
-      "cheaper": 74,
+      "checked": 85,
+      "priced": 85,
+      "cheaper": 75,
       "best": {
         "dates": [
           "2027-06-06",
@@ -1316,9 +1316,9 @@
       "name": "삿포로",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 85,
-      "priced": 85,
-      "cheaper": 42,
+      "checked": 84,
+      "priced": 84,
+      "cheaper": 41,
       "best": {
         "dates": [
           "2027-02-10",
@@ -1836,70 +1836,132 @@
       "fromName": "인천",
       "checked": 85,
       "priced": 84,
-      "cheaper": 10,
+      "cheaper": 11,
       "best": {
         "dates": [
-          "2027-02-03",
-          "2027-02-04",
-          "2027-05-06",
-          "2027-05-07"
+          "2027-02-10",
+          "2027-02-11",
+          "2027-05-13",
+          "2027-05-14"
         ],
         "t": 2,
         "gap": 91,
-        "cross": 781993,
-        "ordinary": 853976,
-        "saving": 71983,
+        "cross": 853769,
+        "ordinary": 960466,
+        "saving": 106697,
         "inner": {
-          "krw": 464333,
-          "jpy": 56206,
-          "jpyKrw": 465144,
+          "krw": 451191,
+          "jpy": 54543,
+          "jpyKrw": 451382,
           "pick": "KRW"
         },
         "parts": {
           "rtA": {
-            "price": 328800,
+            "price": 327600,
             "currency": "KRW",
-            "airline": "에어서울",
+            "airline": null,
             "separate": false,
             "status": "priced",
-            "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20TAK%20on%202027-02-03%20through%202027-02-04&curr=KRW&hl=ko&gl=kr"
+            "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20TAK%20on%202027-02-10%20through%202027-02-11&curr=KRW&hl=ko&gl=kr"
           },
           "rtB": {
-            "price": 525176,
+            "price": 632866,
             "currency": "KRW",
             "airline": null,
             "separate": false,
             "status": "priced",
-            "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20TAK%20on%202027-05-06%20through%202027-05-07&curr=KRW&hl=ko&gl=kr"
+            "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20TAK%20on%202027-05-13%20through%202027-05-14&curr=KRW&hl=ko&gl=kr"
           },
           "outer": {
-            "price": 317660,
+            "price": 402578,
             "currency": "KRW",
             "airline": null,
             "separate": false,
             "status": "priced",
-            "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20TAK%20on%202027-02-03%20through%202027-05-07&curr=KRW&hl=ko&gl=kr"
+            "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20TAK%20on%202027-02-10%20through%202027-05-14&curr=KRW&hl=ko&gl=kr"
           },
           "inner": {
-            "price": 464333,
+            "price": 451191,
             "currency": "KRW",
             "airline": null,
             "separate": false,
             "status": "priced",
-            "url": "https://www.google.com/travel/flights?q=Flights%20from%20TAK%20to%20ICN%20on%202027-02-04%20through%202027-05-06&curr=KRW&hl=ko&gl=kr"
+            "url": "https://www.google.com/travel/flights?q=Flights%20from%20TAK%20to%20ICN%20on%202027-02-11%20through%202027-05-13&curr=KRW&hl=ko&gl=kr"
           },
           "innerJpy": {
-            "price": 56206,
+            "price": 54543,
             "currency": "JPY",
             "airline": null,
             "separate": false,
             "status": "priced",
-            "url": "https://www.google.com/travel/flights?q=Flights%20from%20TAK%20to%20ICN%20on%202027-02-04%20through%202027-05-06&curr=JPY&hl=ko&gl=jp"
+            "url": "https://www.google.com/travel/flights?q=Flights%20from%20TAK%20to%20ICN%20on%202027-02-11%20through%202027-05-13&curr=JPY&hl=ko&gl=jp"
           }
         },
-        "observedAt": "2026-12-25T02:38:05.370Z"
+        "observedAt": "2026-12-25T04:33:18.268Z"
       },
       "top": [
+        {
+          "dates": [
+            "2027-02-10",
+            "2027-02-11",
+            "2027-05-13",
+            "2027-05-14"
+          ],
+          "t": 2,
+          "gap": 91,
+          "cross": 853769,
+          "ordinary": 960466,
+          "saving": 106697,
+          "inner": {
+            "krw": 451191,
+            "jpy": 54543,
+            "jpyKrw": 451382,
+            "pick": "KRW"
+          },
+          "parts": {
+            "rtA": {
+              "price": 327600,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20TAK%20on%202027-02-10%20through%202027-02-11&curr=KRW&hl=ko&gl=kr"
+            },
+            "rtB": {
+              "price": 632866,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20TAK%20on%202027-05-13%20through%202027-05-14&curr=KRW&hl=ko&gl=kr"
+            },
+            "outer": {
+              "price": 402578,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20TAK%20on%202027-02-10%20through%202027-05-14&curr=KRW&hl=ko&gl=kr"
+            },
+            "inner": {
+              "price": 451191,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20TAK%20to%20ICN%20on%202027-02-11%20through%202027-05-13&curr=KRW&hl=ko&gl=kr"
+            },
+            "innerJpy": {
+              "price": 54543,
+              "currency": "JPY",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20TAK%20to%20ICN%20on%202027-02-11%20through%202027-05-13&curr=JPY&hl=ko&gl=jp"
+            }
+          },
+          "observedAt": "2026-12-25T04:33:18.268Z"
+        },
         {
           "dates": [
             "2027-02-03",
@@ -2023,68 +2085,6 @@
             }
           },
           "observedAt": "2026-12-22T11:18:51.780Z"
-        },
-        {
-          "dates": [
-            "2027-01-17",
-            "2027-01-21",
-            "2027-05-13",
-            "2027-05-17"
-          ],
-          "t": 5,
-          "gap": 112,
-          "cross": 813981,
-          "ordinary": 857019,
-          "saving": 43038,
-          "inner": {
-            "krw": 404101,
-            "jpy": 48572,
-            "jpyKrw": 401967,
-            "pick": "JPY"
-          },
-          "parts": {
-            "rtA": {
-              "price": 338800,
-              "currency": "KRW",
-              "airline": "에어서울",
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20TAK%20on%202027-01-17%20through%202027-01-21&curr=KRW&hl=ko&gl=kr"
-            },
-            "rtB": {
-              "price": 518219,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20TAK%20on%202027-05-13%20through%202027-05-17&curr=KRW&hl=ko&gl=kr"
-            },
-            "outer": {
-              "price": 412014,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20TAK%20on%202027-01-17%20through%202027-05-17&curr=KRW&hl=ko&gl=kr"
-            },
-            "inner": {
-              "price": 404101,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20TAK%20to%20ICN%20on%202027-01-21%20through%202027-05-13&curr=KRW&hl=ko&gl=kr"
-            },
-            "innerJpy": {
-              "price": 48572,
-              "currency": "JPY",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20TAK%20to%20ICN%20on%202027-01-21%20through%202027-05-13&curr=JPY&hl=ko&gl=jp"
-            }
-          },
-          "observedAt": "2026-12-22T12:35:23.302Z"
         }
       ]
     },
@@ -2093,8 +2093,8 @@
       "name": "기타큐슈",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 84,
-      "priced": 79,
+      "checked": 85,
+      "priced": 80,
       "cheaper": 0,
       "best": {
         "dates": [
