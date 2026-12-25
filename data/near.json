@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T09:51:37.478Z",
+  "generatedAt": "2026-12-25T10:51:34.740Z",
   "state": {
-    "lastRunAt": "2026-12-25T09:51:37.467Z",
+    "lastRunAt": "2026-12-25T10:51:34.727Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -539,8 +539,8 @@
       "name": "오사카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 88,
-      "priced": 86,
+      "checked": 85,
+      "priced": 83,
       "cheaper": 3,
       "best": {
         "dates": [
@@ -798,8 +798,8 @@
       "name": "후쿠오카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 83,
-      "priced": 83,
+      "checked": 84,
+      "priced": 84,
       "cheaper": 20,
       "best": {
         "dates": [
@@ -1057,7 +1057,7 @@
       "name": "후쿠오카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 87,
+      "checked": 86,
       "priced": 74,
       "cheaper": 20,
       "best": {
@@ -1187,65 +1187,65 @@
         },
         {
           "dates": [
-            "2027-02-01",
-            "2027-02-03",
-            "2027-05-19",
-            "2027-05-21"
+            "2027-02-24",
+            "2027-02-25",
+            "2027-05-27",
+            "2027-05-28"
           ],
-          "t": 3,
-          "gap": 105,
-          "cross": 927284,
-          "ordinary": 954540,
-          "saving": 27256,
+          "t": 2,
+          "gap": 91,
+          "cross": 848095,
+          "ordinary": 900791,
+          "saving": 52696,
           "inner": {
-            "krw": 339000,
-            "jpy": 40677,
-            "jpyKrw": 336631,
+            "krw": 301483,
+            "jpy": 36337,
+            "jpyKrw": 300714,
             "pick": "JPY"
           },
           "parts": {
             "rtA": {
-              "price": 405798,
+              "price": 341825,
               "currency": "KRW",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-02-01%20through%202027-02-03&curr=KRW&hl=ko&gl=kr"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-02-24%20through%202027-02-25&curr=KRW&hl=ko&gl=kr"
             },
             "rtB": {
-              "price": 548742,
+              "price": 558966,
               "currency": "KRW",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-05-19%20through%202027-05-21&curr=KRW&hl=ko&gl=kr"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-05-27%20through%202027-05-28&curr=KRW&hl=ko&gl=kr"
             },
             "outer": {
-              "price": 590653,
+              "price": 547381,
               "currency": "KRW",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-02-01%20through%202027-05-21&curr=KRW&hl=ko&gl=kr"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-02-24%20through%202027-05-28&curr=KRW&hl=ko&gl=kr"
             },
             "inner": {
-              "price": 339000,
+              "price": 301483,
               "currency": "KRW",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20FUK%20to%20CJJ%20on%202027-02-03%20through%202027-05-19&curr=KRW&hl=ko&gl=kr"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20FUK%20to%20CJJ%20on%202027-02-25%20through%202027-05-27&curr=KRW&hl=ko&gl=kr"
             },
             "innerJpy": {
-              "price": 40677,
+              "price": 36337,
               "currency": "JPY",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20FUK%20to%20CJJ%20on%202027-02-03%20through%202027-05-19&curr=JPY&hl=ko&gl=jp"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20FUK%20to%20CJJ%20on%202027-02-25%20through%202027-05-27&curr=JPY&hl=ko&gl=jp"
             }
           },
-          "observedAt": "2026-12-18T10:39:04.967Z"
+          "observedAt": "2026-12-25T10:24:51.154Z"
         },
         {
           "dates": [
@@ -1316,9 +1316,9 @@
       "name": "삿포로",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 83,
-      "priced": 83,
-      "cheaper": 40,
+      "checked": 84,
+      "priced": 84,
+      "cheaper": 41,
       "best": {
         "dates": [
           "2027-02-10",
@@ -1575,9 +1575,9 @@
       "name": "오키나와",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 83,
-      "priced": 83,
-      "cheaper": 52,
+      "checked": 84,
+      "priced": 84,
+      "cheaper": 53,
       "best": {
         "dates": [
           "2027-04-04",
@@ -1834,8 +1834,8 @@
       "name": "다카마쓰",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 83,
-      "priced": 82,
+      "checked": 84,
+      "priced": 83,
       "cheaper": 11,
       "best": {
         "dates": [
