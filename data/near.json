@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T12:51:38.696Z",
+  "generatedAt": "2026-12-25T13:52:20.378Z",
   "state": {
-    "lastRunAt": "2026-12-25T12:51:38.686Z",
+    "lastRunAt": "2026-12-25T13:52:20.365Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -23,7 +23,7 @@
       "fromName": "인천",
       "checked": 84,
       "priced": 84,
-      "cheaper": 66,
+      "cheaper": 67,
       "best": {
         "dates": [
           "2027-05-13",
@@ -1057,9 +1057,9 @@
       "name": "후쿠오카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 84,
-      "priced": 72,
-      "cheaper": 18,
+      "checked": 85,
+      "priced": 73,
+      "cheaper": 19,
       "best": {
         "dates": [
           "2027-02-24",
@@ -1187,6 +1187,68 @@
         },
         {
           "dates": [
+            "2027-03-10",
+            "2027-03-11",
+            "2027-06-10",
+            "2027-06-11"
+          ],
+          "t": 2,
+          "gap": 91,
+          "cross": 824780,
+          "ordinary": 850057,
+          "saving": 25277,
+          "inner": {
+            "krw": 302986,
+            "jpy": 36517,
+            "jpyKrw": 302204,
+            "pick": "JPY"
+          },
+          "parts": {
+            "rtA": {
+              "price": 293651,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-03-10%20through%202027-03-11&curr=KRW&hl=ko&gl=kr"
+            },
+            "rtB": {
+              "price": 556406,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-06-10%20through%202027-06-11&curr=KRW&hl=ko&gl=kr"
+            },
+            "outer": {
+              "price": 522576,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-03-10%20through%202027-06-11&curr=KRW&hl=ko&gl=kr"
+            },
+            "inner": {
+              "price": 302986,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20FUK%20to%20CJJ%20on%202027-03-11%20through%202027-06-10&curr=KRW&hl=ko&gl=kr"
+            },
+            "innerJpy": {
+              "price": 36517,
+              "currency": "JPY",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20FUK%20to%20CJJ%20on%202027-03-11%20through%202027-06-10&curr=JPY&hl=ko&gl=jp"
+            }
+          },
+          "observedAt": "2026-12-25T13:52:20.365Z"
+        },
+        {
+          "dates": [
             "2027-02-17",
             "2027-02-18",
             "2027-05-20",
@@ -1246,68 +1308,6 @@
             }
           },
           "observedAt": "2026-12-25T09:30:23.121Z"
-        },
-        {
-          "dates": [
-            "2027-03-01",
-            "2027-03-03",
-            "2027-06-16",
-            "2027-06-18"
-          ],
-          "t": 3,
-          "gap": 105,
-          "cross": 811648,
-          "ordinary": 829732,
-          "saving": 18084,
-          "inner": {
-            "krw": 309400,
-            "jpy": 36787,
-            "jpyKrw": 304438,
-            "pick": "JPY"
-          },
-          "parts": {
-            "rtA": {
-              "price": 306800,
-              "currency": "KRW",
-              "airline": "Aero K Airlines",
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-03-01%20through%202027-03-03&curr=KRW&hl=ko&gl=kr"
-            },
-            "rtB": {
-              "price": 522932,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-06-16%20through%202027-06-18&curr=KRW&hl=ko&gl=kr"
-            },
-            "outer": {
-              "price": 507210,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-03-01%20through%202027-06-18&curr=KRW&hl=ko&gl=kr"
-            },
-            "inner": {
-              "price": 309400,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20FUK%20to%20CJJ%20on%202027-03-03%20through%202027-06-16&curr=KRW&hl=ko&gl=kr"
-            },
-            "innerJpy": {
-              "price": 36787,
-              "currency": "JPY",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20FUK%20to%20CJJ%20on%202027-03-03%20through%202027-06-16&curr=JPY&hl=ko&gl=jp"
-            }
-          },
-          "observedAt": "2026-12-18T15:21:28.614Z"
         }
       ]
     },
@@ -2093,8 +2093,8 @@
       "name": "기타큐슈",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 85,
-      "priced": 83,
+      "checked": 84,
+      "priced": 82,
       "cheaper": 0,
       "best": {
         "dates": [
