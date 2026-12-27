@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T16:52:20.008Z",
+  "generatedAt": "2026-12-27T17:51:57.567Z",
   "state": {
-    "lastRunAt": "2026-12-27T16:52:19.997Z",
+    "lastRunAt": "2026-12-27T17:51:57.556Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -280,9 +280,9 @@
       "name": "오사카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 84,
-      "priced": 84,
-      "cheaper": 77,
+      "checked": 85,
+      "priced": 85,
+      "cheaper": 78,
       "best": {
         "dates": [
           "2027-06-30",
@@ -539,8 +539,8 @@
       "name": "오사카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 88,
-      "priced": 85,
+      "checked": 85,
+      "priced": 82,
       "cheaper": 3,
       "best": {
         "dates": [
@@ -1057,9 +1057,9 @@
       "name": "후쿠오카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 88,
-      "priced": 80,
-      "cheaper": 25,
+      "checked": 86,
+      "priced": 78,
+      "cheaper": 23,
       "best": {
         "dates": [
           "2027-02-24",
@@ -1316,9 +1316,9 @@
       "name": "삿포로",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 84,
-      "priced": 84,
-      "cheaper": 44,
+      "checked": 85,
+      "priced": 85,
+      "cheaper": 45,
       "best": {
         "dates": [
           "2027-02-10",
@@ -1575,8 +1575,8 @@
       "name": "오키나와",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 84,
-      "priced": 84,
+      "checked": 85,
+      "priced": 85,
       "cheaper": 56,
       "best": {
         "dates": [
@@ -1834,8 +1834,8 @@
       "name": "다카마쓰",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 84,
-      "priced": 82,
+      "checked": 85,
+      "priced": 83,
       "cheaper": 14,
       "best": {
         "dates": [
@@ -2093,8 +2093,8 @@
       "name": "기타큐슈",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 84,
-      "priced": 81,
+      "checked": 85,
+      "priced": 82,
       "cheaper": 0,
       "best": {
         "dates": [
