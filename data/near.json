@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T21:51:40.039Z",
+  "generatedAt": "2026-12-27T22:52:30.583Z",
   "state": {
-    "lastRunAt": "2026-12-27T21:51:40.025Z",
+    "lastRunAt": "2026-12-27T22:52:30.569Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -1059,7 +1059,7 @@
       "fromName": "청주",
       "checked": 85,
       "priced": 79,
-      "cheaper": 24,
+      "cheaper": 23,
       "best": {
         "dates": [
           "2027-02-24",
