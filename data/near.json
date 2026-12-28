@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T22:53:26.804Z",
+  "generatedAt": "2026-12-28T23:51:39.553Z",
   "state": {
-    "lastRunAt": "2026-12-28T22:53:26.790Z",
+    "lastRunAt": "2026-12-28T23:51:39.540Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -23,7 +23,7 @@
       "fromName": "인천",
       "checked": 85,
       "priced": 85,
-      "cheaper": 63,
+      "cheaper": 64,
       "best": {
         "dates": [
           "2027-01-13",
@@ -800,7 +800,7 @@
       "fromName": "인천",
       "checked": 85,
       "priced": 85,
-      "cheaper": 15,
+      "cheaper": 16,
       "best": {
         "dates": [
           "2027-05-05",
