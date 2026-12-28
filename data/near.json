@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T04:50:58.879Z",
+  "generatedAt": "2026-12-28T05:51:45.287Z",
   "state": {
-    "lastRunAt": "2026-12-28T04:50:58.867Z",
+    "lastRunAt": "2026-12-28T05:51:45.276Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -14,7 +14,7 @@
   },
   "ttlDays": 7,
   "yenFeePct": 0,
-  "totalFresh": 765,
+  "totalFresh": 764,
   "cities": [
     {
       "code": "TYO",
@@ -798,8 +798,8 @@
       "name": "후쿠오카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 85,
-      "priced": 85,
+      "checked": 84,
+      "priced": 84,
       "cheaper": 20,
       "best": {
         "dates": [
