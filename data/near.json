@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T23:51:39.553Z",
+  "generatedAt": "2026-12-29T00:51:16.358Z",
   "state": {
-    "lastRunAt": "2026-12-28T23:51:39.540Z",
+    "lastRunAt": "2026-12-29T00:51:16.346Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -1318,7 +1318,7 @@
       "fromName": "인천",
       "checked": 85,
       "priced": 85,
-      "cheaper": 42,
+      "cheaper": 43,
       "best": {
         "dates": [
           "2027-05-01",
@@ -2285,65 +2285,65 @@
         },
         {
           "dates": [
-            "2027-05-16",
-            "2027-05-20",
-            "2027-09-09",
-            "2027-09-13"
+            "2027-06-05",
+            "2027-06-10",
+            "2027-10-07",
+            "2027-10-12"
           ],
-          "t": 5,
-          "gap": 112,
-          "cross": 834462,
-          "ordinary": 809568,
-          "saving": -24894,
+          "t": 6,
+          "gap": 119,
+          "cross": 733911,
+          "ordinary": 709948,
+          "saving": -23963,
           "inner": {
-            "krw": 435872,
-            "jpy": 52358,
-            "jpyKrw": 431362,
+            "krw": 330187,
+            "jpy": 38605,
+            "jpyKrw": 318055,
             "pick": "JPY"
           },
           "parts": {
             "rtA": {
-              "price": 240168,
+              "price": 267148,
               "currency": "KRW",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20KKJ%20on%202027-05-16%20through%202027-05-20&curr=KRW&hl=ko&gl=kr"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20KKJ%20on%202027-06-05%20through%202027-06-10&curr=KRW&hl=ko&gl=kr"
             },
             "rtB": {
-              "price": 569400,
+              "price": 442800,
               "currency": "KRW",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20KKJ%20on%202027-09-09%20through%202027-09-13&curr=KRW&hl=ko&gl=kr"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20KKJ%20on%202027-10-07%20through%202027-10-12&curr=KRW&hl=ko&gl=kr"
             },
             "outer": {
-              "price": 403100,
+              "price": 415856,
               "currency": "KRW",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20KKJ%20on%202027-05-16%20through%202027-09-13&curr=KRW&hl=ko&gl=kr"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20KKJ%20on%202027-06-05%20through%202027-10-12&curr=KRW&hl=ko&gl=kr"
             },
             "inner": {
-              "price": 435872,
+              "price": 330187,
               "currency": "KRW",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20KKJ%20to%20ICN%20on%202027-05-20%20through%202027-09-09&curr=KRW&hl=ko&gl=kr"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20KKJ%20to%20ICN%20on%202027-06-10%20through%202027-10-07&curr=KRW&hl=ko&gl=kr"
             },
             "innerJpy": {
-              "price": 52358,
+              "price": 38605,
               "currency": "JPY",
               "airline": null,
               "separate": false,
               "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20KKJ%20to%20ICN%20on%202027-05-20%20through%202027-09-09&curr=JPY&hl=ko&gl=jp"
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20KKJ%20to%20ICN%20on%202027-06-10%20through%202027-10-07&curr=JPY&hl=ko&gl=jp"
             }
           },
-          "observedAt": "2026-12-24T04:49:05.240Z"
+          "observedAt": "2026-12-29T00:46:39.055Z"
         }
       ]
     }
