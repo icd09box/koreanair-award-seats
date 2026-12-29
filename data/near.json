@@ -1,29 +1,29 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T13:51:35.657Z",
+  "generatedAt": "2026-12-29T15:52:41.582Z",
   "state": {
-    "lastRunAt": "2026-12-29T13:51:35.648Z",
+    "lastRunAt": "2026-12-29T15:52:41.570Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
   },
   "rate": {
-    "value": 8.2387,
-    "date": "2026-12-28",
-    "fetchedOn": "2026-12-29"
+    "value": 8.1777,
+    "date": "2026-12-29",
+    "fetchedOn": "2026-12-30"
   },
   "ttlDays": 7,
   "yenFeePct": 0,
-  "totalFresh": 762,
+  "totalFresh": 754,
   "cities": [
     {
       "code": "TYO",
       "name": "도쿄",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 85,
-      "priced": 84,
-      "cheaper": 65,
+      "checked": 83,
+      "priced": 82,
+      "cheaper": 77,
       "best": {
         "dates": [
           "2027-01-19",
@@ -33,13 +33,13 @@
         ],
         "t": 1,
         "gap": 105,
-        "cross": 859654,
+        "cross": 856117,
         "ordinary": 1085410,
-        "saving": 225756,
+        "saving": 229293,
         "inner": {
           "krw": 488295,
           "jpy": 57989,
-          "jpyKrw": 477754,
+          "jpyKrw": 474217,
           "pick": "JPY"
         },
         "parts": {
@@ -96,13 +96,13 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 859654,
+          "cross": 856117,
           "ordinary": 1085410,
-          "saving": 225756,
+          "saving": 229293,
           "inner": {
             "krw": 488295,
             "jpy": 57989,
-            "jpyKrw": 477754,
+            "jpyKrw": 474217,
             "pick": "JPY"
           },
           "parts": {
@@ -158,13 +158,13 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 638489,
+          "cross": 636034,
           "ordinary": 787150,
-          "saving": 148661,
+          "saving": 151116,
           "inner": {
             "krw": 332239,
             "jpy": 40239,
-            "jpyKrw": 331517,
+            "jpyKrw": 329062,
             "pick": "JPY"
           },
           "parts": {
@@ -220,13 +220,13 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 653061,
+          "cross": 651023,
           "ordinary": 790727,
-          "saving": 137666,
+          "saving": 139704,
           "inner": {
             "krw": 279003,
             "jpy": 33407,
-            "jpyKrw": 275230,
+            "jpyKrw": 273192,
             "pick": "JPY"
           },
           "parts": {
@@ -280,9 +280,9 @@
       "name": "오사카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 85,
-      "priced": 84,
-      "cheaper": 76,
+      "checked": 83,
+      "priced": 82,
+      "cheaper": 77,
       "best": {
         "dates": [
           "2027-01-19",
@@ -292,13 +292,13 @@
         ],
         "t": 1,
         "gap": 105,
-        "cross": 704336,
+        "cross": 701850,
         "ordinary": 903504,
-        "saving": 199168,
+        "saving": 201654,
         "inner": {
           "krw": 340048,
           "jpy": 40758,
-          "jpyKrw": 335793,
+          "jpyKrw": 333307,
           "pick": "JPY"
         },
         "parts": {
@@ -355,13 +355,13 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 704336,
+          "cross": 701850,
           "ordinary": 903504,
-          "saving": 199168,
+          "saving": 201654,
           "inner": {
             "krw": 340048,
             "jpy": 40758,
-            "jpyKrw": 335793,
+            "jpyKrw": 333307,
             "pick": "JPY"
           },
           "parts": {
@@ -417,13 +417,13 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 486146,
+          "cross": 484317,
           "ordinary": 544312,
-          "saving": 58166,
+          "saving": 59995,
           "inner": {
             "krw": 248775,
             "jpy": 29987,
-            "jpyKrw": 247054,
+            "jpyKrw": 245225,
             "pick": "JPY"
           },
           "parts": {
@@ -479,13 +479,13 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 485942,
+          "cross": 484383,
           "ordinary": 535518,
-          "saving": 49576,
+          "saving": 51135,
           "inner": {
             "krw": 211775,
             "jpy": 25553,
-            "jpyKrw": 210524,
+            "jpyKrw": 208965,
             "pick": "JPY"
           },
           "parts": {
@@ -539,9 +539,9 @@
       "name": "오사카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 85,
-      "priced": 80,
-      "cheaper": 0,
+      "checked": 84,
+      "priced": 79,
+      "cheaper": 1,
       "best": {
         "dates": [
           "2027-02-21",
@@ -551,13 +551,13 @@
         ],
         "t": 5,
         "gap": 112,
-        "cross": 712940,
+        "cross": 710159,
         "ordinary": 712400,
-        "saving": -540,
+        "saving": 2241,
         "inner": {
           "krw": 382922,
           "jpy": 45598,
-          "jpyKrw": 375668,
+          "jpyKrw": 372887,
           "pick": "JPY"
         },
         "parts": {
@@ -614,13 +614,13 @@
           ],
           "t": 5,
           "gap": 112,
-          "cross": 712940,
+          "cross": 710159,
           "ordinary": 712400,
-          "saving": -540,
+          "saving": 2241,
           "inner": {
             "krw": 382922,
             "jpy": 45598,
-            "jpyKrw": 375668,
+            "jpyKrw": 372887,
             "pick": "JPY"
           },
           "parts": {
@@ -676,13 +676,13 @@
           ],
           "t": 5,
           "gap": 112,
-          "cross": 993977,
+          "cross": 990453,
           "ordinary": 990230,
-          "saving": -3747,
+          "saving": -223,
           "inner": {
             "krw": 479581,
             "jpy": 57761,
-            "jpyKrw": 475876,
+            "jpyKrw": 472352,
             "pick": "JPY"
           },
           "parts": {
@@ -738,13 +738,13 @@
           ],
           "t": 2,
           "gap": 91,
-          "cross": 660374,
+          "cross": 658066,
           "ordinary": 652744,
-          "saving": -7630,
+          "saving": -5322,
           "inner": {
             "krw": 312861,
             "jpy": 37830,
-            "jpyKrw": 311670,
+            "jpyKrw": 309362,
             "pick": "JPY"
           },
           "parts": {
@@ -798,9 +798,9 @@
       "name": "후쿠오카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 85,
-      "priced": 84,
-      "cheaper": 17,
+      "checked": 84,
+      "priced": 83,
+      "cheaper": 20,
       "best": {
         "dates": [
           "2027-01-26",
@@ -816,7 +816,7 @@
         "inner": {
           "krw": 313700,
           "jpy": 38807,
-          "jpyKrw": 319719,
+          "jpyKrw": 317352,
           "pick": "KRW"
         },
         "parts": {
@@ -879,7 +879,7 @@
           "inner": {
             "krw": 313700,
             "jpy": 38807,
-            "jpyKrw": 319719,
+            "jpyKrw": 317352,
             "pick": "KRW"
           },
           "parts": {
@@ -928,6 +928,68 @@
         },
         {
           "dates": [
+            "2027-02-02",
+            "2027-02-02",
+            "2027-05-18",
+            "2027-05-18"
+          ],
+          "t": 1,
+          "gap": 105,
+          "cross": 624295,
+          "ordinary": 757863,
+          "saving": 133568,
+          "inner": {
+            "krw": 297500,
+            "jpy": 35008,
+            "jpyKrw": 286285,
+            "pick": "JPY"
+          },
+          "parts": {
+            "rtA": {
+              "price": 412687,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20FUK%20on%202027-02-02%20through%202027-02-02&curr=KRW&hl=ko&gl=kr"
+            },
+            "rtB": {
+              "price": 345176,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20FUK%20on%202027-05-18%20through%202027-05-18&curr=KRW&hl=ko&gl=kr"
+            },
+            "outer": {
+              "price": 338010,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20FUK%20on%202027-02-02%20through%202027-05-18&curr=KRW&hl=ko&gl=kr"
+            },
+            "inner": {
+              "price": 297500,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20FUK%20to%20ICN%20on%202027-02-02%20through%202027-05-18&curr=KRW&hl=ko&gl=kr"
+            },
+            "innerJpy": {
+              "price": 35008,
+              "currency": "JPY",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20FUK%20to%20ICN%20on%202027-02-02%20through%202027-05-18&curr=JPY&hl=ko&gl=jp"
+            }
+          },
+          "observedAt": "2026-12-29T15:32:40.860Z"
+        },
+        {
+          "dates": [
             "2027-01-19",
             "2027-01-19",
             "2027-05-04",
@@ -935,13 +997,13 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 803369,
+          "cross": 800618,
           "ordinary": 915581,
-          "saving": 112212,
+          "saving": 114963,
           "inner": {
             "krw": 377655,
             "jpy": 45103,
-            "jpyKrw": 371590,
+            "jpyKrw": 368839,
             "pick": "JPY"
           },
           "parts": {
@@ -987,68 +1049,6 @@
             }
           },
           "observedAt": "2026-12-29T09:51:23.622Z"
-        },
-        {
-          "dates": [
-            "2027-01-05",
-            "2027-01-05",
-            "2027-04-20",
-            "2027-04-20"
-          ],
-          "t": 1,
-          "gap": 105,
-          "cross": 614008,
-          "ordinary": 712512,
-          "saving": 98504,
-          "inner": {
-            "krw": 278700,
-            "jpy": 32985,
-            "jpyKrw": 271754,
-            "pick": "JPY"
-          },
-          "parts": {
-            "rtA": {
-              "price": 355500,
-              "currency": "KRW",
-              "airline": "진에어",
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20FUK%20on%202027-01-05%20through%202027-01-05&curr=KRW&hl=ko&gl=kr"
-            },
-            "rtB": {
-              "price": 357012,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20FUK%20on%202027-04-20%20through%202027-04-20&curr=KRW&hl=ko&gl=kr"
-            },
-            "outer": {
-              "price": 342254,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20FUK%20on%202027-01-05%20through%202027-04-20&curr=KRW&hl=ko&gl=kr"
-            },
-            "inner": {
-              "price": 278700,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20FUK%20to%20ICN%20on%202027-01-05%20through%202027-04-20&curr=KRW&hl=ko&gl=kr"
-            },
-            "innerJpy": {
-              "price": 32985,
-              "currency": "JPY",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20FUK%20to%20ICN%20on%202027-01-05%20through%202027-04-20&curr=JPY&hl=ko&gl=jp"
-            }
-          },
-          "observedAt": "2026-12-29T08:27:47.697Z"
         }
       ]
     },
@@ -1057,9 +1057,9 @@
       "name": "후쿠오카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 85,
+      "checked": 84,
       "priced": 77,
-      "cheaper": 24,
+      "cheaper": 26,
       "best": {
         "dates": [
           "2027-06-26",
@@ -1075,7 +1075,7 @@
         "inner": {
           "krw": 289900,
           "jpy": 35868,
-          "jpyKrw": 295506,
+          "jpyKrw": 293318,
           "pick": "KRW"
         },
         "parts": {
@@ -1138,7 +1138,7 @@
           "inner": {
             "krw": 289900,
             "jpy": 35868,
-            "jpyKrw": 295506,
+            "jpyKrw": 293318,
             "pick": "KRW"
           },
           "parts": {
@@ -1194,13 +1194,13 @@
           ],
           "t": 2,
           "gap": 91,
-          "cross": 846751,
+          "cross": 844534,
           "ordinary": 900791,
-          "saving": 54040,
+          "saving": 56257,
           "inner": {
             "krw": 301483,
             "jpy": 36337,
-            "jpyKrw": 299370,
+            "jpyKrw": 297153,
             "pick": "JPY"
           },
           "parts": {
@@ -1256,13 +1256,13 @@
           ],
           "t": 2,
           "gap": 91,
-          "cross": 798446,
+          "cross": 796252,
           "ordinary": 830703,
-          "saving": 32257,
+          "saving": 34451,
           "inner": {
             "krw": 298501,
             "jpy": 35975,
-            "jpyKrw": 296387,
+            "jpyKrw": 294193,
             "pick": "JPY"
           },
           "parts": {
@@ -1316,9 +1316,9 @@
       "name": "삿포로",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 84,
-      "priced": 83,
-      "cheaper": 45,
+      "checked": 83,
+      "priced": 82,
+      "cheaper": 50,
       "best": {
         "dates": [
           "2027-01-19",
@@ -1328,14 +1328,14 @@
         ],
         "t": 1,
         "gap": 105,
-        "cross": 1055282,
+        "cross": 1054287,
         "ordinary": 1176920,
-        "saving": 121638,
+        "saving": 122633,
         "inner": {
           "krw": 475800,
           "jpy": 58061,
-          "jpyKrw": 478347,
-          "pick": "KRW"
+          "jpyKrw": 474805,
+          "pick": "JPY"
         },
         "parts": {
           "rtA": {
@@ -1391,14 +1391,14 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 1055282,
+          "cross": 1054287,
           "ordinary": 1176920,
-          "saving": 121638,
+          "saving": 122633,
           "inner": {
             "krw": 475800,
             "jpy": 58061,
-            "jpyKrw": 478347,
-            "pick": "KRW"
+            "jpyKrw": 474805,
+            "pick": "JPY"
           },
           "parts": {
             "rtA": {
@@ -1453,13 +1453,13 @@
           ],
           "t": 6,
           "gap": 119,
-          "cross": 986544,
+          "cross": 983601,
           "ordinary": 1073821,
-          "saving": 87277,
+          "saving": 90220,
           "inner": {
             "krw": 397942,
             "jpy": 48250,
-            "jpyKrw": 397517,
+            "jpyKrw": 394574,
             "pick": "JPY"
           },
           "parts": {
@@ -1515,13 +1515,13 @@
           ],
           "t": 2,
           "gap": 91,
-          "cross": 919782,
+          "cross": 915875,
           "ordinary": 999193,
-          "saving": 79411,
+          "saving": 83318,
           "inner": {
             "krw": 529595,
             "jpy": 64037,
-            "jpyKrw": 527582,
+            "jpyKrw": 523675,
             "pick": "JPY"
           },
           "parts": {
@@ -1575,9 +1575,9 @@
       "name": "오키나와",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 84,
-      "priced": 83,
-      "cheaper": 58,
+      "checked": 85,
+      "priced": 84,
+      "cheaper": 64,
       "best": {
         "dates": [
           "2027-01-05",
@@ -1587,14 +1587,14 @@
         ],
         "t": 1,
         "gap": 105,
-        "cross": 706175,
+        "cross": 705818,
         "ordinary": 857064,
-        "saving": 150889,
+        "saving": 151246,
         "inner": {
           "krw": 322010,
           "jpy": 39333,
-          "jpyKrw": 324053,
-          "pick": "KRW"
+          "jpyKrw": 321653,
+          "pick": "JPY"
         },
         "parts": {
           "rtA": {
@@ -1650,14 +1650,14 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 706175,
+          "cross": 705818,
           "ordinary": 857064,
-          "saving": 150889,
+          "saving": 151246,
           "inner": {
             "krw": 322010,
             "jpy": 39333,
-            "jpyKrw": 324053,
-            "pick": "KRW"
+            "jpyKrw": 321653,
+            "pick": "JPY"
           },
           "parts": {
             "rtA": {
@@ -1712,14 +1712,14 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 983570,
+          "cross": 983097,
           "ordinary": 1129245,
-          "saving": 145675,
+          "saving": 146148,
           "inner": {
             "krw": 424070,
             "jpy": 51799,
-            "jpyKrw": 426756,
-            "pick": "KRW"
+            "jpyKrw": 423597,
+            "pick": "JPY"
           },
           "parts": {
             "rtA": {
@@ -1774,13 +1774,13 @@
           ],
           "t": 5,
           "gap": 112,
-          "cross": 841334,
+          "cross": 838355,
           "ordinary": 925809,
-          "saving": 84475,
+          "saving": 87454,
           "inner": {
             "krw": 404812,
             "jpy": 48840,
-            "jpyKrw": 402378,
+            "jpyKrw": 399399,
             "pick": "JPY"
           },
           "parts": {
@@ -1835,8 +1835,8 @@
       "from": "ICN",
       "fromName": "인천",
       "checked": 84,
-      "priced": 77,
-      "cheaper": 12,
+      "priced": 76,
+      "cheaper": 13,
       "best": {
         "dates": [
           "2027-02-10",
@@ -1846,13 +1846,13 @@
         ],
         "t": 2,
         "gap": 91,
-        "cross": 851941,
+        "cross": 848614,
         "ordinary": 960466,
-        "saving": 108525,
+        "saving": 111852,
         "inner": {
           "krw": 451191,
           "jpy": 54543,
-          "jpyKrw": 449363,
+          "jpyKrw": 446036,
           "pick": "JPY"
         },
         "parts": {
@@ -1909,13 +1909,13 @@
           ],
           "t": 2,
           "gap": 91,
-          "cross": 851941,
+          "cross": 848614,
           "ordinary": 960466,
-          "saving": 108525,
+          "saving": 111852,
           "inner": {
             "krw": 451191,
             "jpy": 54543,
-            "jpyKrw": 449363,
+            "jpyKrw": 446036,
             "pick": "JPY"
           },
           "parts": {
@@ -1971,13 +1971,13 @@
           ],
           "t": 6,
           "gap": 119,
-          "cross": 754496,
+          "cross": 751560,
           "ordinary": 844644,
-          "saving": 90148,
+          "saving": 93084,
           "inner": {
             "krw": 397146,
             "jpy": 48136,
-            "jpyKrw": 396578,
+            "jpyKrw": 393642,
             "pick": "JPY"
           },
           "parts": {
@@ -2033,13 +2033,13 @@
           ],
           "t": 2,
           "gap": 91,
-          "cross": 780724,
+          "cross": 777296,
           "ordinary": 853976,
-          "saving": 73252,
+          "saving": 76680,
           "inner": {
             "krw": 464333,
             "jpy": 56206,
-            "jpyKrw": 463064,
+            "jpyKrw": 459636,
             "pick": "JPY"
           },
           "parts": {
@@ -2093,8 +2093,8 @@
       "name": "기타큐슈",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 85,
-      "priced": 78,
+      "checked": 84,
+      "priced": 77,
       "cheaper": 0,
       "best": {
         "dates": [
@@ -2105,13 +2105,13 @@
         ],
         "t": 6,
         "gap": 119,
-        "cross": 987935,
+        "cross": 984661,
         "ordinary": 971076,
-        "saving": -16859,
+        "saving": -13585,
         "inner": {
           "krw": 442800,
           "jpy": 53670,
-          "jpyKrw": 442171,
+          "jpyKrw": 438897,
           "pick": "JPY"
         },
         "parts": {
@@ -2168,13 +2168,13 @@
           ],
           "t": 6,
           "gap": 119,
-          "cross": 987935,
+          "cross": 984661,
           "ordinary": 971076,
-          "saving": -16859,
+          "saving": -13585,
           "inner": {
             "krw": 442800,
             "jpy": 53670,
-            "jpyKrw": 442171,
+            "jpyKrw": 438897,
             "pick": "JPY"
           },
           "parts": {
@@ -2230,14 +2230,14 @@
           ],
           "t": 6,
           "gap": 119,
-          "cross": 596247,
+          "cross": 594778,
           "ordinary": 573661,
-          "saving": -22586,
+          "saving": -21117,
           "inner": {
             "krw": 304600,
             "jpy": 37068,
-            "jpyKrw": 305392,
-            "pick": "KRW"
+            "jpyKrw": 303131,
+            "pick": "JPY"
           },
           "parts": {
             "rtA": {
@@ -2292,13 +2292,13 @@
           ],
           "t": 6,
           "gap": 119,
-          "cross": 733911,
+          "cross": 731556,
           "ordinary": 709948,
-          "saving": -23963,
+          "saving": -21608,
           "inner": {
             "krw": 330187,
             "jpy": 38605,
-            "jpyKrw": 318055,
+            "jpyKrw": 315700,
             "pick": "JPY"
           },
           "parts": {
