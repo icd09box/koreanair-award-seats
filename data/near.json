@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T20:52:18.654Z",
+  "generatedAt": "2026-12-29T21:50:59.463Z",
   "state": {
-    "lastRunAt": "2026-12-29T20:52:18.642Z",
+    "lastRunAt": "2026-12-29T21:50:59.451Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -14,16 +14,16 @@
   },
   "ttlDays": 7,
   "yenFeePct": 0,
-  "totalFresh": 771,
+  "totalFresh": 773,
   "cities": [
     {
       "code": "TYO",
       "name": "도쿄",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 83,
-      "priced": 82,
-      "cheaper": 77,
+      "checked": 84,
+      "priced": 83,
+      "cheaper": 78,
       "best": {
         "dates": [
           "2027-01-19",
@@ -280,8 +280,8 @@
       "name": "오사카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 84,
-      "priced": 83,
+      "checked": 85,
+      "priced": 84,
       "cheaper": 78,
       "best": {
         "dates": [
@@ -540,7 +540,7 @@
       "from": "CJJ",
       "fromName": "청주",
       "checked": 91,
-      "priced": 79,
+      "priced": 77,
       "cheaper": 1,
       "best": {
         "dates": [
@@ -669,68 +669,6 @@
         },
         {
           "dates": [
-            "2027-01-03",
-            "2027-01-07",
-            "2027-04-29",
-            "2027-05-03"
-          ],
-          "t": 5,
-          "gap": 112,
-          "cross": 990453,
-          "ordinary": 990230,
-          "saving": -223,
-          "inner": {
-            "krw": 479581,
-            "jpy": 57761,
-            "jpyKrw": 472352,
-            "pick": "JPY"
-          },
-          "parts": {
-            "rtA": {
-              "price": 381530,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20OSA%20on%202027-01-03%20through%202027-01-07&curr=KRW&hl=ko&gl=kr"
-            },
-            "rtB": {
-              "price": 608700,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20OSA%20on%202027-04-29%20through%202027-05-03&curr=KRW&hl=ko&gl=kr"
-            },
-            "outer": {
-              "price": 518101,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20OSA%20on%202027-01-03%20through%202027-05-03&curr=KRW&hl=ko&gl=kr"
-            },
-            "inner": {
-              "price": 479581,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20OSA%20to%20CJJ%20on%202027-01-07%20through%202027-04-29&curr=KRW&hl=ko&gl=kr"
-            },
-            "innerJpy": {
-              "price": 57761,
-              "currency": "JPY",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20OSA%20to%20CJJ%20on%202027-01-07%20through%202027-04-29&curr=JPY&hl=ko&gl=jp"
-            }
-          },
-          "observedAt": "2026-12-22T21:32:28.525Z"
-        },
-        {
-          "dates": [
             "2027-01-06",
             "2027-01-07",
             "2027-04-08",
@@ -790,6 +728,68 @@
             }
           },
           "observedAt": "2026-12-25T06:50:58.481Z"
+        },
+        {
+          "dates": [
+            "2027-04-04",
+            "2027-04-08",
+            "2027-07-29",
+            "2027-08-02"
+          ],
+          "t": 5,
+          "gap": 112,
+          "cross": 653945,
+          "ordinary": 641200,
+          "saving": -12745,
+          "inner": {
+            "krw": 358000,
+            "jpy": 42010,
+            "jpyKrw": 343545,
+            "pick": "JPY"
+          },
+          "parts": {
+            "rtA": {
+              "price": 339200,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20OSA%20on%202027-04-04%20through%202027-04-08&curr=KRW&hl=ko&gl=kr"
+            },
+            "rtB": {
+              "price": 302000,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20OSA%20on%202027-07-29%20through%202027-08-02&curr=KRW&hl=ko&gl=kr"
+            },
+            "outer": {
+              "price": 310400,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20OSA%20on%202027-04-04%20through%202027-08-02&curr=KRW&hl=ko&gl=kr"
+            },
+            "inner": {
+              "price": 358000,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20OSA%20to%20CJJ%20on%202027-04-08%20through%202027-07-29&curr=KRW&hl=ko&gl=kr"
+            },
+            "innerJpy": {
+              "price": 42010,
+              "currency": "JPY",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20OSA%20to%20CJJ%20on%202027-04-08%20through%202027-07-29&curr=JPY&hl=ko&gl=jp"
+            }
+          },
+          "observedAt": "2026-12-23T12:34:56.575Z"
         }
       ]
     },
@@ -798,9 +798,9 @@
       "name": "후쿠오카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 84,
-      "priced": 83,
-      "cheaper": 23,
+      "checked": 85,
+      "priced": 84,
+      "cheaper": 24,
       "best": {
         "dates": [
           "2027-01-26",
@@ -1058,8 +1058,8 @@
       "from": "CJJ",
       "fromName": "청주",
       "checked": 92,
-      "priced": 77,
-      "cheaper": 26,
+      "priced": 76,
+      "cheaper": 25,
       "best": {
         "dates": [
           "2027-06-26",
@@ -2093,8 +2093,8 @@
       "name": "기타큐슈",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 85,
-      "priced": 74,
+      "checked": 84,
+      "priced": 72,
       "cheaper": 0,
       "best": {
         "dates": [
