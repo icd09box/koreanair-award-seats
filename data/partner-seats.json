@@ -1,62 +1,20 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-29T21:16:55.947Z",
+  "checkedAt": "2026-12-30T18:16:55.856Z",
   "source": {
     "name": "seats.aero",
     "url": "https://seats.aero/",
     "searchUrls": {
-      "out": "https://seats.aero/search?additional_days=true&additional_days_num=57&applicable_cabin=business&date=2026-12-31&destinations=AMS%2CCDG%2CLHR%2CFRA%2CFCO%2CMAD%2CBCN%2CMXP%2CPRG%2CVIE%2CZRH%2CIST%2CBUD%2CCPH%2CATL%2CDTW%2CMSP%2CSEA%2CSLC%2CLAX%2CSFO%2CJFK%2CBOS%2CORD%2CIAD%2CDFW%2CLAS%2CHNL%2CPDX%2CEWR%2CYVR%2CYYZ%2CMEX%2CSGN%2CCGK%2CDPS%2CSIN%2CKUL%2CBKK%2CJED%2CRUH%2CDXB%2CTLV%2CSYD%2CBNE%2CAKL%2CDEL&direct_only=true&min_seats=1&op_carriers=DL%2CAR%2CAM%2CUX%2CAF%2CCI%2CMU%2CGA%2CKQ%2CKL%2CME%2CSV%2CSK%2CRO%2CVN%2CVS%2CMF&origins=ICN&sources=",
-      "in": "https://seats.aero/search?additional_days=true&additional_days_num=57&applicable_cabin=business&date=2026-12-31&destinations=ICN&direct_only=true&min_seats=1&op_carriers=DL%2CAR%2CAM%2CUX%2CAF%2CCI%2CMU%2CGA%2CKQ%2CKL%2CME%2CSV%2CSK%2CRO%2CVN%2CVS%2CMF&origins=AMS%2CCDG%2CLHR%2CFRA%2CFCO%2CMAD%2CBCN%2CMXP%2CPRG%2CVIE%2CZRH%2CIST%2CBUD%2CCPH%2CATL%2CDTW%2CMSP%2CSEA%2CSLC%2CLAX%2CSFO%2CJFK%2CBOS%2CORD%2CIAD%2CDFW%2CLAS%2CHNL%2CPDX%2CEWR%2CYVR%2CYYZ%2CMEX%2CSGN%2CCGK%2CDPS%2CSIN%2CKUL%2CBKK%2CJED%2CRUH%2CDXB%2CTLV%2CSYD%2CBNE%2CAKL%2CDEL&sources="
+      "out": "https://seats.aero/search?additional_days=true&additional_days_num=57&applicable_cabin=business&date=2027-01-01&destinations=AMS%2CCDG%2CLHR%2CFRA%2CFCO%2CMAD%2CBCN%2CMXP%2CPRG%2CVIE%2CZRH%2CIST%2CBUD%2CCPH%2CATL%2CDTW%2CMSP%2CSEA%2CSLC%2CLAX%2CSFO%2CJFK%2CBOS%2CORD%2CIAD%2CDFW%2CLAS%2CHNL%2CPDX%2CEWR%2CYVR%2CYYZ%2CMEX%2CSGN%2CCGK%2CDPS%2CSIN%2CKUL%2CBKK%2CJED%2CRUH%2CDXB%2CTLV%2CSYD%2CBNE%2CAKL%2CDEL&direct_only=true&min_seats=1&op_carriers=DL%2CAR%2CAM%2CUX%2CAF%2CCI%2CMU%2CGA%2CKQ%2CKL%2CME%2CSV%2CSK%2CRO%2CVN%2CVS%2CMF&origins=ICN&sources=",
+      "in": "https://seats.aero/search?additional_days=true&additional_days_num=57&applicable_cabin=business&date=2027-01-01&destinations=ICN&direct_only=true&min_seats=1&op_carriers=DL%2CAR%2CAM%2CUX%2CAF%2CCI%2CMU%2CGA%2CKQ%2CKL%2CME%2CSV%2CSK%2CRO%2CVN%2CVS%2CMF&origins=AMS%2CCDG%2CLHR%2CFRA%2CFCO%2CMAD%2CBCN%2CMXP%2CPRG%2CVIE%2CZRH%2CIST%2CBUD%2CCPH%2CATL%2CDTW%2CMSP%2CSEA%2CSLC%2CLAX%2CSFO%2CJFK%2CBOS%2CORD%2CIAD%2CDFW%2CLAS%2CHNL%2CPDX%2CEWR%2CYVR%2CYYZ%2CMEX%2CSGN%2CCGK%2CDPS%2CSIN%2CKUL%2CBKK%2CJED%2CRUH%2CDXB%2CTLV%2CSYD%2CBNE%2CAKL%2CDEL&sources="
     }
   },
   "window": {
-    "from": "2026-12-31",
-    "to": "2027-02-26"
+    "from": "2027-01-01",
+    "to": "2027-02-27"
   },
   "cabin": "business",
   "flights": [
-    {
-      "dir": "out",
-      "date": "2026-12-31",
-      "from": "ICN",
-      "to": "CDG",
-      "flight": "AF267",
-      "carriers": [
-        "AF"
-      ],
-      "dep": "13:20",
-      "arr": "19:45",
-      "arrDate": "2026-12-31",
-      "minutes": 865,
-      "seats": 7,
-      "programs": [
-        "delta",
-        "virginatlantic"
-      ],
-      "ageMin": 627,
-      "aircraft": "Airbus A350-900"
-    },
-    {
-      "dir": "in",
-      "date": "2026-12-31",
-      "from": "LHR",
-      "to": "ICN",
-      "flight": "VS208",
-      "carriers": [
-        "VS"
-      ],
-      "dep": "14:30",
-      "arr": "11:40",
-      "arrDate": "2027-01-01",
-      "minutes": 730,
-      "seats": 9,
-      "programs": [
-        "delta",
-        "flyingblue"
-      ],
-      "ageMin": 195,
-      "aircraft": "Boeing 787-9"
-    },
     {
       "dir": "out",
       "date": "2027-01-01",
@@ -70,11 +28,11 @@
       "arr": "18:40",
       "arrDate": "2027-01-01",
       "minutes": 850,
-      "seats": 4,
+      "seats": 7,
       "programs": [
         "delta"
       ],
-      "ageMin": 310,
+      "ageMin": 587,
       "aircraft": "Boeing 787-9"
     },
     {
@@ -90,12 +48,12 @@
       "arr": "11:40",
       "arrDate": "2027-01-03",
       "minutes": 730,
-      "seats": 5,
+      "seats": 7,
       "programs": [
         "delta",
         "flyingblue"
       ],
-      "ageMin": 96,
+      "ageMin": 484,
       "aircraft": "Boeing 787-9"
     },
     {
@@ -111,12 +69,12 @@
       "arr": "11:40",
       "arrDate": "2027-01-05",
       "minutes": 730,
-      "seats": 2,
+      "seats": 3,
       "programs": [
         "delta",
         "flyingblue"
       ],
-      "ageMin": 623,
+      "ageMin": 512,
       "aircraft": "Boeing 787-9"
     },
     {
@@ -136,8 +94,29 @@
       "programs": [
         "flyingblue"
       ],
-      "ageMin": 6416,
+      "ageMin": 7676,
       "aircraft": "Airbus A330-900neo"
+    },
+    {
+      "dir": "in",
+      "date": "2027-01-06",
+      "from": "LHR",
+      "to": "ICN",
+      "flight": "VS208",
+      "carriers": [
+        "VS"
+      ],
+      "dep": "14:20",
+      "arr": "11:35",
+      "arrDate": "2027-01-07",
+      "minutes": 735,
+      "seats": 1,
+      "programs": [
+        "delta",
+        "flyingblue"
+      ],
+      "ageMin": 512,
+      "aircraft": "Boeing 787-9"
     },
     {
       "dir": "in",
@@ -158,8 +137,28 @@
         "virginatlantic",
         "delta"
       ],
-      "ageMin": 3438,
+      "ageMin": 495,
       "aircraft": "Airbus A321"
+    },
+    {
+      "dir": "out",
+      "date": "2027-01-07",
+      "from": "ICN",
+      "to": "LHR",
+      "flight": "VS209",
+      "carriers": [
+        "VS"
+      ],
+      "dep": "13:25",
+      "arr": "18:55",
+      "arrDate": "2027-01-07",
+      "minutes": 870,
+      "seats": 1,
+      "programs": [
+        "delta"
+      ],
+      "ageMin": 351,
+      "aircraft": "Boeing 787-9"
     },
     {
       "dir": "in",
@@ -179,29 +178,29 @@
         "delta",
         "virginatlantic"
       ],
-      "ageMin": 615,
+      "ageMin": 366,
       "aircraft": "Airbus A350-900"
     },
     {
       "dir": "out",
-      "date": "2027-01-10",
+      "date": "2027-01-11",
       "from": "ICN",
-      "to": "SGN",
-      "flight": "VN403",
+      "to": "CDG",
+      "flight": "AF267",
       "carriers": [
-        "VN"
+        "AF"
       ],
-      "dep": "17:55",
-      "arr": "21:20",
-      "arrDate": "2027-01-10",
-      "minutes": 325,
-      "seats": 1,
+      "dep": "13:20",
+      "arr": "19:45",
+      "arrDate": "2027-01-11",
+      "minutes": 865,
+      "seats": 4,
       "programs": [
-        "virginatlantic",
-        "delta"
+        "delta",
+        "virginatlantic"
       ],
-      "ageMin": 857,
-      "aircraft": "Airbus A321"
+      "ageMin": 504,
+      "aircraft": "Airbus A350-900"
     },
     {
       "dir": "in",
@@ -216,11 +215,11 @@
       "arr": "11:15",
       "arrDate": "2027-01-13",
       "minutes": 730,
-      "seats": 7,
+      "seats": 8,
       "programs": [
         "delta"
       ],
-      "ageMin": 615,
+      "ageMin": 365,
       "aircraft": "Airbus A350-900"
     },
     {
@@ -241,7 +240,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 3996,
+      "ageMin": 5256,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -257,34 +256,13 @@
       "arr": "19:45",
       "arrDate": "2027-01-13",
       "minutes": 865,
-      "seats": 1,
+      "seats": 3,
       "programs": [
         "delta",
         "virginatlantic"
       ],
-      "ageMin": 836,
+      "ageMin": 504,
       "aircraft": "Airbus A350-900"
-    },
-    {
-      "dir": "in",
-      "date": "2027-01-13",
-      "from": "AMS",
-      "to": "ICN",
-      "flight": "KL855",
-      "carriers": [
-        "KL"
-      ],
-      "dep": "21:00",
-      "arr": "16:55",
-      "arrDate": "2027-01-14",
-      "minutes": 715,
-      "seats": 6,
-      "programs": [
-        "delta",
-        "virginatlantic"
-      ],
-      "ageMin": 615,
-      "aircraft": "Boeing 787-9"
     },
     {
       "dir": "in",
@@ -304,7 +282,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 2302,
+      "ageMin": 3563,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -324,7 +302,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3303,
+      "ageMin": 4563,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -345,29 +323,8 @@
         "delta",
         "virginatlantic"
       ],
-      "ageMin": 2140,
+      "ageMin": 3400,
       "aircraft": "Airbus A350-900"
-    },
-    {
-      "dir": "in",
-      "date": "2027-01-14",
-      "from": "CGK",
-      "to": "ICN",
-      "flight": "GA878",
-      "carriers": [
-        "GA"
-      ],
-      "dep": "23:30",
-      "arr": "08:30",
-      "arrDate": "2027-01-15",
-      "minutes": 420,
-      "seats": 4,
-      "programs": [
-        "flyingblue",
-        "delta"
-      ],
-      "ageMin": 941,
-      "aircraft": "Airbus A330-300"
     },
     {
       "dir": "in",
@@ -387,7 +344,7 @@
         "delta",
         "virginatlantic"
       ],
-      "ageMin": 184,
+      "ageMin": 972,
       "aircraft": "Airbus A350-900"
     },
     {
@@ -403,12 +360,12 @@
       "arr": "08:30",
       "arrDate": "2027-01-16",
       "minutes": 420,
-      "seats": 4,
+      "seats": 3,
       "programs": [
         "flyingblue",
         "delta"
       ],
-      "ageMin": 3670,
+      "ageMin": 278,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -428,7 +385,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 1636,
+      "ageMin": 2896,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -449,7 +406,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 3670,
+      "ageMin": 278,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -469,7 +426,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3302,
+      "ageMin": 4562,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -490,8 +447,29 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 1634,
+      "ageMin": 2894,
       "aircraft": "Airbus A330-300"
+    },
+    {
+      "dir": "in",
+      "date": "2027-01-18",
+      "from": "LHR",
+      "to": "ICN",
+      "flight": "VS208",
+      "carriers": [
+        "VS"
+      ],
+      "dep": "14:30",
+      "arr": "11:40",
+      "arrDate": "2027-01-19",
+      "minutes": 730,
+      "seats": 2,
+      "programs": [
+        "delta",
+        "flyingblue"
+      ],
+      "ageMin": 211,
+      "aircraft": "Boeing 787-9"
     },
     {
       "dir": "in",
@@ -511,7 +489,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 3670,
+      "ageMin": 898,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -532,7 +510,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 1636,
+      "ageMin": 2896,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -553,7 +531,7 @@
         "delta",
         "virginatlantic"
       ],
-      "ageMin": 903,
+      "ageMin": 2163,
       "aircraft": "Airbus A350-900"
     },
     {
@@ -569,12 +547,12 @@
       "arr": "16:55",
       "arrDate": "2027-01-20",
       "minutes": 715,
-      "seats": 5,
+      "seats": 6,
       "programs": [
         "delta",
         "virginatlantic"
       ],
-      "ageMin": 2105,
+      "ageMin": 23,
       "aircraft": "Boeing 787-9"
     },
     {
@@ -595,7 +573,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 2302,
+      "ageMin": 3562,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -611,11 +589,12 @@
       "arr": "19:45",
       "arrDate": "2027-01-20",
       "minutes": 865,
-      "seats": 2,
+      "seats": 4,
       "programs": [
+        "delta",
         "virginatlantic"
       ],
-      "ageMin": 234,
+      "ageMin": 504,
       "aircraft": "Airbus A350-900"
     },
     {
@@ -636,7 +615,7 @@
         "delta",
         "virginatlantic"
       ],
-      "ageMin": 2103,
+      "ageMin": 1174,
       "aircraft": "Boeing 787-9"
     },
     {
@@ -657,7 +636,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 3997,
+      "ageMin": 5257,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -678,7 +657,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 1138,
+      "ageMin": 2398,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -699,7 +678,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 3996,
+      "ageMin": 5256,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -717,10 +696,11 @@
       "minutes": 325,
       "seats": 1,
       "programs": [
+        "flyingblue",
         "virginatlantic",
         "delta"
       ],
-      "ageMin": 1141,
+      "ageMin": 487,
       "aircraft": "Airbus A321"
     },
     {
@@ -740,7 +720,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3997,
+      "ageMin": 5257,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -758,10 +738,11 @@
       "minutes": 325,
       "seats": 1,
       "programs": [
+        "flyingblue",
         "virginatlantic",
         "delta"
       ],
-      "ageMin": 1214,
+      "ageMin": 487,
       "aircraft": "Airbus A321"
     },
     {
@@ -782,7 +763,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 3995,
+      "ageMin": 5255,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -803,7 +784,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 3301,
+      "ageMin": 4562,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -824,7 +805,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 1636,
+      "ageMin": 2896,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -844,7 +825,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 1634,
+      "ageMin": 2894,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -862,31 +843,12 @@
       "minutes": 325,
       "seats": 1,
       "programs": [
+        "flyingblue",
         "virginatlantic",
         "delta"
       ],
-      "ageMin": 315,
+      "ageMin": 43,
       "aircraft": "Airbus A321"
-    },
-    {
-      "dir": "in",
-      "date": "2027-01-26",
-      "from": "AMS",
-      "to": "ICN",
-      "flight": "KL855",
-      "carriers": [
-        "KL"
-      ],
-      "dep": "21:00",
-      "arr": "16:55",
-      "arrDate": "2027-01-27",
-      "minutes": 715,
-      "seats": 1,
-      "programs": [
-        "virginatlantic"
-      ],
-      "ageMin": 2103,
-      "aircraft": "Boeing 787-9"
     },
     {
       "dir": "out",
@@ -905,7 +867,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3304,
+      "ageMin": 4564,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -926,7 +888,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 1095,
+      "ageMin": 2355,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -946,7 +908,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 1636,
+      "ageMin": 2896,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -966,7 +928,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3995,
+      "ageMin": 5255,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -985,10 +947,9 @@
       "seats": 1,
       "programs": [
         "flyingblue",
-        "virginatlantic",
         "delta"
       ],
-      "ageMin": 1213,
+      "ageMin": 488,
       "aircraft": "Boeing 787"
     },
     {
@@ -1009,7 +970,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 1809,
+      "ageMin": 3069,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1031,7 +992,7 @@
         "virginatlantic",
         "delta"
       ],
-      "ageMin": 1213,
+      "ageMin": 488,
       "aircraft": "Airbus A321"
     },
     {
@@ -1052,7 +1013,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 3997,
+      "ageMin": 5257,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1073,7 +1034,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 3303,
+      "ageMin": 4563,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1095,7 +1056,7 @@
         "virginatlantic",
         "delta"
       ],
-      "ageMin": 1213,
+      "ageMin": 489,
       "aircraft": "Airbus A321"
     },
     {
@@ -1116,7 +1077,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 3995,
+      "ageMin": 5255,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1137,7 +1098,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 3302,
+      "ageMin": 4562,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1155,10 +1116,11 @@
       "minutes": 325,
       "seats": 1,
       "programs": [
+        "flyingblue",
         "virginatlantic",
         "delta"
       ],
-      "ageMin": 1214,
+      "ageMin": 489,
       "aircraft": "Airbus A321"
     },
     {
@@ -1178,7 +1140,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3995,
+      "ageMin": 5255,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1198,7 +1160,28 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 4400,
+      "ageMin": 5660,
+      "aircraft": "Airbus A350-900"
+    },
+    {
+      "dir": "in",
+      "date": "2027-02-01",
+      "from": "CDG",
+      "to": "ICN",
+      "flight": "AF264",
+      "carriers": [
+        "AF"
+      ],
+      "dep": "15:05",
+      "arr": "11:15",
+      "arrDate": "2027-02-02",
+      "minutes": 730,
+      "seats": 6,
+      "programs": [
+        "delta",
+        "virginatlantic"
+      ],
+      "ageMin": 2,
       "aircraft": "Airbus A350-900"
     },
     {
@@ -1216,10 +1199,11 @@
       "minutes": 325,
       "seats": 1,
       "programs": [
+        "flyingblue",
         "virginatlantic",
         "delta"
       ],
-      "ageMin": 1214,
+      "ageMin": 489,
       "aircraft": "Airbus A321"
     },
     {
@@ -1240,7 +1224,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 3995,
+      "ageMin": 5255,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1260,7 +1244,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 4402,
+      "ageMin": 5662,
       "aircraft": "Airbus A350-900"
     },
     {
@@ -1278,10 +1262,11 @@
       "minutes": 325,
       "seats": 1,
       "programs": [
+        "flyingblue",
         "virginatlantic",
         "delta"
       ],
-      "ageMin": 1210,
+      "ageMin": 487,
       "aircraft": "Airbus A321"
     },
     {
@@ -1302,7 +1287,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 690,
+      "ageMin": 1950,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1322,7 +1307,7 @@
       "programs": [
         "virginatlantic"
       ],
-      "ageMin": 262,
+      "ageMin": 1165,
       "aircraft": "Airbus A350-900"
     },
     {
@@ -1342,7 +1327,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3995,
+      "ageMin": 5255,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1362,7 +1347,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 6416,
+      "ageMin": 7676,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1383,7 +1368,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 3995,
+      "ageMin": 5256,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1399,13 +1384,13 @@
       "arr": "06:30",
       "arrDate": "2027-02-06",
       "minutes": 285,
-      "seats": 2,
+      "seats": 1,
       "programs": [
         "flyingblue",
         "virginatlantic",
         "delta"
       ],
-      "ageMin": 8290,
+      "ageMin": 496,
       "aircraft": "Boeing 787"
     },
     {
@@ -1426,7 +1411,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 3995,
+      "ageMin": 5255,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1448,7 +1433,7 @@
         "virginatlantic",
         "delta"
       ],
-      "ageMin": 6305,
+      "ageMin": 495,
       "aircraft": "Boeing 787"
     },
     {
@@ -1470,7 +1455,7 @@
         "virginatlantic",
         "delta"
       ],
-      "ageMin": 6305,
+      "ageMin": 495,
       "aircraft": "Airbus A321"
     },
     {
@@ -1491,7 +1476,7 @@
         "virginatlantic",
         "delta"
       ],
-      "ageMin": 425,
+      "ageMin": 629,
       "aircraft": "Airbus A321"
     },
     {
@@ -1511,28 +1496,8 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3996,
+      "ageMin": 5256,
       "aircraft": "Airbus A330-300"
-    },
-    {
-      "dir": "in",
-      "date": "2027-02-08",
-      "from": "SGN",
-      "to": "ICN",
-      "flight": "VN402",
-      "carriers": [
-        "VN"
-      ],
-      "dep": "09:25",
-      "arr": "16:25",
-      "arrDate": "2027-02-08",
-      "minutes": 300,
-      "seats": 1,
-      "programs": [
-        "flyingblue"
-      ],
-      "ageMin": 1855,
-      "aircraft": "Airbus A321"
     },
     {
       "dir": "out",
@@ -1549,10 +1514,11 @@
       "minutes": 320,
       "seats": 2,
       "programs": [
+        "flyingblue",
         "virginatlantic",
         "delta"
       ],
-      "ageMin": 1213,
+      "ageMin": 485,
       "aircraft": "Boeing 787"
     },
     {
@@ -1570,10 +1536,11 @@
       "minutes": 325,
       "seats": 1,
       "programs": [
+        "flyingblue",
         "virginatlantic",
         "delta"
       ],
-      "ageMin": 1213,
+      "ageMin": 485,
       "aircraft": "Airbus A321"
     },
     {
@@ -1593,7 +1560,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3997,
+      "ageMin": 5258,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1613,7 +1580,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3301,
+      "ageMin": 4561,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1631,10 +1598,11 @@
       "minutes": 325,
       "seats": 1,
       "programs": [
+        "flyingblue",
         "virginatlantic",
         "delta"
       ],
-      "ageMin": 1213,
+      "ageMin": 486,
       "aircraft": "Airbus A321"
     },
     {
@@ -1654,7 +1622,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3303,
+      "ageMin": 4563,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1675,28 +1643,8 @@
         "delta",
         "virginatlantic"
       ],
-      "ageMin": 1781,
+      "ageMin": 3041,
       "aircraft": "Airbus A350-900"
-    },
-    {
-      "dir": "out",
-      "date": "2027-02-10",
-      "from": "ICN",
-      "to": "AMS",
-      "flight": "KL856",
-      "carriers": [
-        "KL"
-      ],
-      "dep": "23:05",
-      "arr": "05:20",
-      "arrDate": "2027-02-11",
-      "minutes": 855,
-      "seats": 1,
-      "programs": [
-        "delta"
-      ],
-      "ageMin": 5110,
-      "aircraft": "Boeing 787-9"
     },
     {
       "dir": "out",
@@ -1715,7 +1663,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3301,
+      "ageMin": 4561,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1735,7 +1683,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3994,
+      "ageMin": 5254,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1757,7 +1705,7 @@
         "virginatlantic",
         "delta"
       ],
-      "ageMin": 346,
+      "ageMin": 478,
       "aircraft": "Airbus A321"
     },
     {
@@ -1777,7 +1725,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3303,
+      "ageMin": 4563,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1798,7 +1746,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 1636,
+      "ageMin": 2896,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1819,7 +1767,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 3303,
+      "ageMin": 4563,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1837,10 +1785,11 @@
       "minutes": 325,
       "seats": 1,
       "programs": [
+        "flyingblue",
         "virginatlantic",
         "delta"
       ],
-      "ageMin": 1339,
+      "ageMin": 488,
       "aircraft": "Airbus A321"
     },
     {
@@ -1861,7 +1810,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 3996,
+      "ageMin": 5256,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1882,7 +1831,7 @@
         "flyingblue",
         "delta"
       ],
-      "ageMin": 1636,
+      "ageMin": 2896,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1900,10 +1849,11 @@
       "minutes": 325,
       "seats": 1,
       "programs": [
+        "flyingblue",
         "virginatlantic",
         "delta"
       ],
-      "ageMin": 221,
+      "ageMin": 489,
       "aircraft": "Airbus A321"
     },
     {
@@ -1923,7 +1873,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3304,
+      "ageMin": 4564,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -1944,7 +1894,7 @@
         "delta",
         "virginatlantic"
       ],
-      "ageMin": 2196,
+      "ageMin": 365,
       "aircraft": "Airbus A350-900"
     },
     {
@@ -1962,9 +1912,10 @@
       "minutes": 325,
       "seats": 1,
       "programs": [
+        "flyingblue",
         "virginatlantic"
       ],
-      "ageMin": 1424,
+      "ageMin": 485,
       "aircraft": "Airbus A321"
     },
     {
@@ -1982,9 +1933,10 @@
       "minutes": 715,
       "seats": 2,
       "programs": [
+        "delta",
         "virginatlantic"
       ],
-      "ageMin": 2105,
+      "ageMin": 671,
       "aircraft": "Boeing 787-9"
     },
     {
@@ -2000,11 +1952,12 @@
       "arr": "05:20",
       "arrDate": "2027-02-18",
       "minutes": 855,
-      "seats": 3,
+      "seats": 2,
       "programs": [
+        "delta",
         "virginatlantic"
       ],
-      "ageMin": 2113,
+      "ageMin": 670,
       "aircraft": "Boeing 787-9"
     },
     {
@@ -2024,7 +1977,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3996,
+      "ageMin": 5256,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -2042,9 +1995,10 @@
       "minutes": 285,
       "seats": 1,
       "programs": [
+        "flyingblue",
         "virginatlantic"
       ],
-      "ageMin": 12313,
+      "ageMin": 497,
       "aircraft": "Boeing 787"
     },
     {
@@ -2064,7 +2018,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3301,
+      "ageMin": 4561,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -2084,28 +2038,8 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3997,
+      "ageMin": 5257,
       "aircraft": "Airbus A330-300"
-    },
-    {
-      "dir": "in",
-      "date": "2027-02-18",
-      "from": "SGN",
-      "to": "ICN",
-      "flight": "VN408",
-      "carriers": [
-        "VN"
-      ],
-      "dep": "23:45",
-      "arr": "06:30",
-      "arrDate": "2027-02-19",
-      "minutes": 285,
-      "seats": 1,
-      "programs": [
-        "virginatlantic"
-      ],
-      "ageMin": 12314,
-      "aircraft": "Boeing 787"
     },
     {
       "dir": "out",
@@ -2124,7 +2058,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 1636,
+      "ageMin": 2896,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -2144,7 +2078,7 @@
       "programs": [
         "virginatlantic"
       ],
-      "ageMin": 5558,
+      "ageMin": 629,
       "aircraft": "Airbus A321"
     },
     {
@@ -2164,7 +2098,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3995,
+      "ageMin": 5255,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -2184,7 +2118,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3303,
+      "ageMin": 4563,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -2204,8 +2138,29 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3997,
+      "ageMin": 5257,
       "aircraft": "Airbus A330-300"
+    },
+    {
+      "dir": "out",
+      "date": "2027-02-21",
+      "from": "ICN",
+      "to": "SGN",
+      "flight": "VN409",
+      "carriers": [
+        "VN"
+      ],
+      "dep": "10:35",
+      "arr": "13:55",
+      "arrDate": "2027-02-21",
+      "minutes": 320,
+      "seats": 3,
+      "programs": [
+        "flyingblue",
+        "virginatlantic"
+      ],
+      "ageMin": 486,
+      "aircraft": "Boeing 787"
     },
     {
       "dir": "out",
@@ -2224,8 +2179,29 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 1636,
+      "ageMin": 2896,
       "aircraft": "Airbus A330-300"
+    },
+    {
+      "dir": "out",
+      "date": "2027-02-21",
+      "from": "ICN",
+      "to": "SGN",
+      "flight": "VN403",
+      "carriers": [
+        "VN"
+      ],
+      "dep": "17:55",
+      "arr": "21:20",
+      "arrDate": "2027-02-21",
+      "minutes": 325,
+      "seats": 1,
+      "programs": [
+        "flyingblue",
+        "virginatlantic"
+      ],
+      "ageMin": 486,
+      "aircraft": "Airbus A321"
     },
     {
       "dir": "in",
@@ -2244,7 +2220,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3995,
+      "ageMin": 5255,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -2264,7 +2240,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3995,
+      "ageMin": 5255,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -2284,7 +2260,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3303,
+      "ageMin": 4563,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -2304,8 +2280,29 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 1494,
+      "ageMin": 2754,
       "aircraft": "Airbus A350-900"
+    },
+    {
+      "dir": "out",
+      "date": "2027-02-23",
+      "from": "ICN",
+      "to": "SGN",
+      "flight": "VN403",
+      "carriers": [
+        "VN"
+      ],
+      "dep": "17:55",
+      "arr": "21:20",
+      "arrDate": "2027-02-23",
+      "minutes": 325,
+      "seats": 1,
+      "programs": [
+        "flyingblue",
+        "virginatlantic"
+      ],
+      "ageMin": 487,
+      "aircraft": "Airbus A321"
     },
     {
       "dir": "in",
@@ -2324,7 +2321,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3995,
+      "ageMin": 5255,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -2344,7 +2341,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3304,
+      "ageMin": 4564,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -2364,8 +2361,29 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 2120,
+      "ageMin": 3380,
       "aircraft": "Airbus A350-900"
+    },
+    {
+      "dir": "out",
+      "date": "2027-02-24",
+      "from": "ICN",
+      "to": "SGN",
+      "flight": "VN403",
+      "carriers": [
+        "VN"
+      ],
+      "dep": "17:55",
+      "arr": "21:20",
+      "arrDate": "2027-02-24",
+      "minutes": 325,
+      "seats": 1,
+      "programs": [
+        "flyingblue",
+        "virginatlantic"
+      ],
+      "ageMin": 486,
+      "aircraft": "Airbus A321"
     },
     {
       "dir": "in",
@@ -2384,7 +2402,7 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3994,
+      "ageMin": 5254,
       "aircraft": "Airbus A330-300"
     },
     {
@@ -2404,8 +2422,28 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3303,
+      "ageMin": 4563,
       "aircraft": "Airbus A330-300"
+    },
+    {
+      "dir": "out",
+      "date": "2027-02-25",
+      "from": "ICN",
+      "to": "SGN",
+      "flight": "VN403",
+      "carriers": [
+        "VN"
+      ],
+      "dep": "17:55",
+      "arr": "21:20",
+      "arrDate": "2027-02-25",
+      "minutes": 325,
+      "seats": 1,
+      "programs": [
+        "virginatlantic"
+      ],
+      "ageMin": 628,
+      "aircraft": "Airbus A321"
     },
     {
       "dir": "in",
@@ -2424,12 +2462,75 @@
       "programs": [
         "delta"
       ],
-      "ageMin": 3997,
+      "ageMin": 5257,
       "aircraft": "Airbus A330-300"
+    },
+    {
+      "dir": "out",
+      "date": "2027-02-26",
+      "from": "ICN",
+      "to": "SGN",
+      "flight": "VN409",
+      "carriers": [
+        "VN"
+      ],
+      "dep": "10:35",
+      "arr": "13:55",
+      "arrDate": "2027-02-26",
+      "minutes": 320,
+      "seats": 1,
+      "programs": [
+        "flyingblue",
+        "virginatlantic"
+      ],
+      "ageMin": 487,
+      "aircraft": "Boeing 787"
+    },
+    {
+      "dir": "out",
+      "date": "2027-02-26",
+      "from": "ICN",
+      "to": "SGN",
+      "flight": "VN403",
+      "carriers": [
+        "VN"
+      ],
+      "dep": "17:55",
+      "arr": "21:20",
+      "arrDate": "2027-02-26",
+      "minutes": 325,
+      "seats": 1,
+      "programs": [
+        "flyingblue",
+        "virginatlantic"
+      ],
+      "ageMin": 487,
+      "aircraft": "Airbus A321"
+    },
+    {
+      "dir": "out",
+      "date": "2027-02-27",
+      "from": "ICN",
+      "to": "SGN",
+      "flight": "VN403",
+      "carriers": [
+        "VN"
+      ],
+      "dep": "17:55",
+      "arr": "21:20",
+      "arrDate": "2027-02-27",
+      "minutes": 325,
+      "seats": 1,
+      "programs": [
+        "flyingblue",
+        "virginatlantic"
+      ],
+      "ageMin": 489,
+      "aircraft": "Airbus A321"
     }
   ],
   "counts": {
-    "out": 57,
-    "in": 60
+    "out": 64,
+    "in": 57
   }
 }
