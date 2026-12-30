@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T00:52:15.362Z",
+  "generatedAt": "2026-12-30T01:52:27.555Z",
   "state": {
-    "lastRunAt": "2026-12-30T00:52:15.350Z",
+    "lastRunAt": "2026-12-30T01:52:27.543Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -14,16 +14,16 @@
   },
   "ttlDays": 7,
   "yenFeePct": 0,
-  "totalFresh": 779,
+  "totalFresh": 784,
   "cities": [
     {
       "code": "TYO",
       "name": "도쿄",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 86,
-      "priced": 85,
-      "cheaper": 80,
+      "checked": 87,
+      "priced": 86,
+      "cheaper": 81,
       "best": {
         "dates": [
           "2027-01-19",
@@ -280,9 +280,9 @@
       "name": "오사카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 86,
-      "priced": 85,
-      "cheaper": 79,
+      "checked": 87,
+      "priced": 86,
+      "cheaper": 80,
       "best": {
         "dates": [
           "2027-01-19",
@@ -539,7 +539,7 @@
       "name": "오사카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 86,
+      "checked": 87,
       "priced": 70,
       "cheaper": 0,
       "best": {
@@ -1058,7 +1058,7 @@
       "from": "CJJ",
       "fromName": "청주",
       "checked": 87,
-      "priced": 69,
+      "priced": 68,
       "cheaper": 22,
       "best": {
         "dates": [
@@ -1575,9 +1575,9 @@
       "name": "오키나와",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 87,
-      "priced": 86,
-      "cheaper": 69,
+      "checked": 86,
+      "priced": 85,
+      "cheaper": 68,
       "best": {
         "dates": [
           "2027-03-09",
@@ -1834,7 +1834,7 @@
       "name": "다카마쓰",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 87,
+      "checked": 88,
       "priced": 72,
       "cheaper": 12,
       "best": {
@@ -2093,7 +2093,7 @@
       "name": "기타큐슈",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 86,
+      "checked": 88,
       "priced": 72,
       "cheaper": 0,
       "best": {
