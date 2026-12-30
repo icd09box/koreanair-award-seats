@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T15:20:43.515Z",
+  "generatedAt": "2026-12-30T16:20:28.826Z",
   "state": {
-    "lastRunAt": "2026-12-30T15:20:43.509Z",
+    "lastRunAt": "2026-12-30T16:20:28.821Z",
     "lastStatus": "error",
     "lastMessage": "구글 검색이 3회 연속 실패해 이번 회차를 멈췄습니다. 구글 화면 읽기 실패: 최저가(KRW)를 읽지 못했습니다",
     "blockedUntil": null
@@ -1057,8 +1057,8 @@
       "name": "후쿠오카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 87,
-      "priced": 63,
+      "checked": 86,
+      "priced": 62,
       "cheaper": 19,
       "best": {
         "dates": [
@@ -1576,7 +1576,7 @@
       "from": "ICN",
       "fromName": "인천",
       "checked": 86,
-      "priced": 84,
+      "priced": 83,
       "cheaper": 64,
       "best": {
         "dates": [
@@ -1834,7 +1834,7 @@
       "name": "다카마쓰",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 86,
+      "checked": 87,
       "priced": 66,
       "cheaper": 12,
       "best": {
