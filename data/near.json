@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T04:51:58.556Z",
+  "generatedAt": "2026-12-30T05:20:29.101Z",
   "state": {
-    "lastRunAt": "2026-12-30T04:51:58.549Z",
-    "lastStatus": "ok",
-    "lastMessage": "근교 24건 검색.",
+    "lastRunAt": "2026-12-30T05:20:29.096Z",
+    "lastStatus": "error",
+    "lastMessage": "구글 검색이 3회 연속 실패해 이번 회차를 멈췄습니다. 구글 화면 읽기 실패: 최저가(KRW)를 읽지 못했습니다",
     "blockedUntil": null
   },
   "rate": {
@@ -14,16 +14,16 @@
   },
   "ttlDays": 7,
   "yenFeePct": 0,
-  "totalFresh": 792,
+  "totalFresh": 791,
   "cities": [
     {
       "code": "TYO",
       "name": "도쿄",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 88,
-      "priced": 87,
-      "cheaper": 82,
+      "checked": 87,
+      "priced": 86,
+      "cheaper": 81,
       "best": {
         "dates": [
           "2027-01-19",
