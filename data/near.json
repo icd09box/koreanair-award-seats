@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T03:51:41.076Z",
+  "generatedAt": "2026-12-30T04:51:58.556Z",
   "state": {
-    "lastRunAt": "2026-12-30T03:51:41.063Z",
+    "lastRunAt": "2026-12-30T04:51:58.549Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -14,7 +14,7 @@
   },
   "ttlDays": 7,
   "yenFeePct": 0,
-  "totalFresh": 788,
+  "totalFresh": 792,
   "cities": [
     {
       "code": "TYO",
@@ -410,6 +410,68 @@
         },
         {
           "dates": [
+            "2027-04-06",
+            "2027-04-06",
+            "2027-07-20",
+            "2027-07-20"
+          ],
+          "t": 1,
+          "gap": 105,
+          "cross": 477750,
+          "ordinary": 611350,
+          "saving": 133600,
+          "inner": {
+            "krw": 212321,
+            "jpy": 25490,
+            "jpyKrw": 208450,
+            "pick": "JPY"
+          },
+          "parts": {
+            "rtA": {
+              "price": 290000,
+              "currency": "KRW",
+              "airline": "진에어",
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20OSA%20on%202027-04-06%20through%202027-04-06&curr=KRW&hl=ko&gl=kr"
+            },
+            "rtB": {
+              "price": 321350,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20OSA%20on%202027-07-20%20through%202027-07-20&curr=KRW&hl=ko&gl=kr"
+            },
+            "outer": {
+              "price": 269300,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20OSA%20on%202027-04-06%20through%202027-07-20&curr=KRW&hl=ko&gl=kr"
+            },
+            "inner": {
+              "price": 212321,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20OSA%20to%20ICN%20on%202027-04-06%20through%202027-07-20&curr=KRW&hl=ko&gl=kr"
+            },
+            "innerJpy": {
+              "price": 25490,
+              "currency": "JPY",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20OSA%20to%20ICN%20on%202027-04-06%20through%202027-07-20&curr=JPY&hl=ko&gl=jp"
+            }
+          },
+          "observedAt": "2026-12-30T04:17:16.725Z"
+        },
+        {
+          "dates": [
             "2027-02-09",
             "2027-02-09",
             "2027-05-25",
@@ -469,68 +531,6 @@
             }
           },
           "observedAt": "2026-12-29T16:38:07.884Z"
-        },
-        {
-          "dates": [
-            "2027-02-16",
-            "2027-02-16",
-            "2027-06-01",
-            "2027-06-01"
-          ],
-          "t": 1,
-          "gap": 105,
-          "cross": 480434,
-          "ordinary": 564000,
-          "saving": 83566,
-          "inner": {
-            "krw": 247934,
-            "jpy": 30790,
-            "jpyKrw": 251791,
-            "pick": "KRW"
-          },
-          "parts": {
-            "rtA": {
-              "price": 358000,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20OSA%20on%202027-02-16%20through%202027-02-16&curr=KRW&hl=ko&gl=kr"
-            },
-            "rtB": {
-              "price": 206000,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20OSA%20on%202027-06-01%20through%202027-06-01&curr=KRW&hl=ko&gl=kr"
-            },
-            "outer": {
-              "price": 232500,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20OSA%20on%202027-02-16%20through%202027-06-01&curr=KRW&hl=ko&gl=kr"
-            },
-            "inner": {
-              "price": 247934,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20OSA%20to%20ICN%20on%202027-02-16%20through%202027-06-01&curr=KRW&hl=ko&gl=kr"
-            },
-            "innerJpy": {
-              "price": 30790,
-              "currency": "JPY",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20OSA%20to%20ICN%20on%202027-02-16%20through%202027-06-01&curr=JPY&hl=ko&gl=jp"
-            }
-          },
-          "observedAt": "2026-12-29T18:17:17.491Z"
         }
       ]
     },
@@ -539,8 +539,8 @@
       "name": "오사카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 87,
-      "priced": 69,
+      "checked": 88,
+      "priced": 68,
       "cheaper": 0,
       "best": {
         "dates": [
@@ -798,9 +798,9 @@
       "name": "후쿠오카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 87,
-      "priced": 86,
-      "cheaper": 27,
+      "checked": 88,
+      "priced": 87,
+      "cheaper": 28,
       "best": {
         "dates": [
           "2027-01-26",
@@ -1057,7 +1057,7 @@
       "name": "후쿠오카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 88,
+      "checked": 89,
       "priced": 67,
       "cheaper": 21,
       "best": {
@@ -1316,9 +1316,9 @@
       "name": "삿포로",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 87,
-      "priced": 86,
-      "cheaper": 56,
+      "checked": 88,
+      "priced": 87,
+      "cheaper": 57,
       "best": {
         "dates": [
           "2027-01-19",
@@ -1835,7 +1835,7 @@
       "from": "ICN",
       "fromName": "인천",
       "checked": 88,
-      "priced": 71,
+      "priced": 70,
       "cheaper": 12,
       "best": {
         "dates": [
@@ -2094,7 +2094,7 @@
       "from": "ICN",
       "fromName": "인천",
       "checked": 88,
-      "priced": 71,
+      "priced": 70,
       "cheaper": 0,
       "best": {
         "dates": [
