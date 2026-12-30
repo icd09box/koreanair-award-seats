@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T11:20:55.241Z",
+  "generatedAt": "2026-12-30T12:20:39.491Z",
   "state": {
-    "lastRunAt": "2026-12-30T11:20:55.236Z",
+    "lastRunAt": "2026-12-30T12:20:39.487Z",
     "lastStatus": "error",
     "lastMessage": "구글 검색이 3회 연속 실패해 이번 회차를 멈췄습니다. 구글 화면 읽기 실패: 최저가(KRW)를 읽지 못했습니다",
     "blockedUntil": null
@@ -14,15 +14,15 @@
   },
   "ttlDays": 7,
   "yenFeePct": 0,
-  "totalFresh": 791,
+  "totalFresh": 788,
   "cities": [
     {
       "code": "TYO",
       "name": "도쿄",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 88,
-      "priced": 85,
+      "checked": 87,
+      "priced": 84,
       "cheaper": 80,
       "best": {
         "dates": [
@@ -280,7 +280,7 @@
       "name": "오사카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 87,
+      "checked": 88,
       "priced": 85,
       "cheaper": 79,
       "best": {
@@ -798,9 +798,9 @@
       "name": "후쿠오카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 89,
-      "priced": 86,
-      "cheaper": 28,
+      "checked": 88,
+      "priced": 85,
+      "cheaper": 27,
       "best": {
         "dates": [
           "2027-01-26",
@@ -1057,7 +1057,7 @@
       "name": "후쿠오카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 87,
+      "checked": 88,
       "priced": 64,
       "cheaper": 20,
       "best": {
@@ -1316,8 +1316,8 @@
       "name": "삿포로",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 88,
-      "priced": 86,
+      "checked": 87,
+      "priced": 85,
       "cheaper": 57,
       "best": {
         "dates": [
@@ -1834,8 +1834,8 @@
       "name": "다카마쓰",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 88,
-      "priced": 68,
+      "checked": 87,
+      "priced": 67,
       "cheaper": 12,
       "best": {
         "dates": [
@@ -2093,8 +2093,8 @@
       "name": "기타큐슈",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 88,
-      "priced": 68,
+      "checked": 87,
+      "priced": 67,
       "cheaper": 0,
       "best": {
         "dates": [
