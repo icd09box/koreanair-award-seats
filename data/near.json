@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T12:50:42.274Z",
+  "generatedAt": "2026-12-31T13:51:14.301Z",
   "state": {
-    "lastRunAt": "2026-12-31T12:50:42.264Z",
+    "lastRunAt": "2026-12-31T13:51:14.289Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -21,9 +21,9 @@
       "name": "도쿄",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 90,
-      "priced": 87,
-      "cheaper": 77,
+      "checked": 91,
+      "priced": 88,
+      "cheaper": 78,
       "best": {
         "dates": [
           "2027-06-01",
@@ -539,8 +539,8 @@
       "name": "오사카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 87,
-      "priced": 55,
+      "checked": 86,
+      "priced": 54,
       "cheaper": 0,
       "best": {
         "dates": [
@@ -798,8 +798,8 @@
       "name": "후쿠오카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 92,
-      "priced": 89,
+      "checked": 91,
+      "priced": 88,
       "cheaper": 33,
       "best": {
         "dates": [
@@ -1057,8 +1057,8 @@
       "name": "후쿠오카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 87,
-      "priced": 54,
+      "checked": 86,
+      "priced": 53,
       "cheaper": 19,
       "best": {
         "dates": [
@@ -1316,8 +1316,8 @@
       "name": "삿포로",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 90,
-      "priced": 87,
+      "checked": 91,
+      "priced": 88,
       "cheaper": 60,
       "best": {
         "dates": [
@@ -1577,7 +1577,7 @@
       "fromName": "인천",
       "checked": 91,
       "priced": 88,
-      "cheaper": 71,
+      "cheaper": 70,
       "best": {
         "dates": [
           "2027-03-30",
@@ -1834,8 +1834,8 @@
       "name": "다카마쓰",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 90,
-      "priced": 59,
+      "checked": 91,
+      "priced": 60,
       "cheaper": 13,
       "best": {
         "dates": [
