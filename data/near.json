@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T03:52:31.144Z",
+  "generatedAt": "2026-12-31T04:52:13.948Z",
   "state": {
-    "lastRunAt": "2026-12-31T03:52:31.132Z",
+    "lastRunAt": "2026-12-31T04:52:13.938Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -14,7 +14,7 @@
   },
   "ttlDays": 7,
   "yenFeePct": 0,
-  "totalFresh": 798,
+  "totalFresh": 801,
   "cities": [
     {
       "code": "TYO",
@@ -280,9 +280,9 @@
       "name": "오사카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 88,
-      "priced": 85,
-      "cheaper": 78,
+      "checked": 89,
+      "priced": 86,
+      "cheaper": 79,
       "best": {
         "dates": [
           "2027-01-19",
@@ -539,7 +539,7 @@
       "name": "오사카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 88,
+      "checked": 89,
       "priced": 59,
       "cheaper": 0,
       "best": {
@@ -798,9 +798,9 @@
       "name": "후쿠오카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 88,
-      "priced": 85,
-      "cheaper": 31,
+      "checked": 89,
+      "priced": 86,
+      "cheaper": 32,
       "best": {
         "dates": [
           "2027-01-26",
@@ -1058,7 +1058,7 @@
       "from": "CJJ",
       "fromName": "청주",
       "checked": 89,
-      "priced": 59,
+      "priced": 58,
       "cheaper": 19,
       "best": {
         "dates": [
@@ -1318,7 +1318,7 @@
       "fromName": "인천",
       "checked": 89,
       "priced": 86,
-      "cheaper": 59,
+      "cheaper": 60,
       "best": {
         "dates": [
           "2027-04-20",
@@ -1577,7 +1577,7 @@
       "fromName": "인천",
       "checked": 89,
       "priced": 86,
-      "cheaper": 67,
+      "cheaper": 68,
       "best": {
         "dates": [
           "2027-03-30",
@@ -1835,7 +1835,7 @@
       "from": "ICN",
       "fromName": "인천",
       "checked": 89,
-      "priced": 61,
+      "priced": 60,
       "cheaper": 11,
       "best": {
         "dates": [
@@ -2094,7 +2094,7 @@
       "from": "ICN",
       "fromName": "인천",
       "checked": 89,
-      "priced": 61,
+      "priced": 60,
       "cheaper": 0,
       "best": {
         "dates": [
