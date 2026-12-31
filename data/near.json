@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T13:51:14.301Z",
+  "generatedAt": "2026-12-31T15:51:45.680Z",
   "state": {
-    "lastRunAt": "2026-12-31T13:51:14.289Z",
+    "lastRunAt": "2026-12-31T15:51:45.670Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
   },
   "rate": {
-    "value": 8.2041,
-    "date": "2026-12-30",
-    "fetchedOn": "2026-12-31"
+    "value": 8.1695,
+    "date": "2026-12-31",
+    "fetchedOn": "2027-01-01"
   },
   "ttlDays": 7,
   "yenFeePct": 0,
@@ -21,9 +21,9 @@
       "name": "도쿄",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 91,
-      "priced": 88,
-      "cheaper": 78,
+      "checked": 90,
+      "priced": 87,
+      "cheaper": 82,
       "best": {
         "dates": [
           "2027-06-01",
@@ -33,13 +33,13 @@
         ],
         "t": 1,
         "gap": 105,
-        "cross": 577229,
+        "cross": 575943,
         "ordinary": 1039600,
-        "saving": 462371,
+        "saving": 463657,
         "inner": {
           "krw": 307277,
           "jpy": 37168,
-          "jpyKrw": 304930,
+          "jpyKrw": 303644,
           "pick": "JPY"
         },
         "parts": {
@@ -96,13 +96,13 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 577229,
+          "cross": 575943,
           "ordinary": 1039600,
-          "saving": 462371,
+          "saving": 463657,
           "inner": {
             "krw": 307277,
             "jpy": 37168,
-            "jpyKrw": 304930,
+            "jpyKrw": 303644,
             "pick": "JPY"
           },
           "parts": {
@@ -158,13 +158,13 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 857648,
+          "cross": 855641,
           "ordinary": 1085410,
-          "saving": 227762,
+          "saving": 229769,
           "inner": {
             "krw": 488295,
             "jpy": 57989,
-            "jpyKrw": 475748,
+            "jpyKrw": 473741,
             "pick": "JPY"
           },
           "parts": {
@@ -220,13 +220,13 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 783089,
+          "cross": 781696,
           "ordinary": 988071,
-          "saving": 204982,
+          "saving": 206375,
           "inner": {
             "krw": 332306,
             "jpy": 40259,
-            "jpyKrw": 330289,
+            "jpyKrw": 328896,
             "pick": "JPY"
           },
           "parts": {
@@ -280,9 +280,9 @@
       "name": "오사카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 90,
-      "priced": 87,
-      "cheaper": 80,
+      "checked": 91,
+      "priced": 88,
+      "cheaper": 81,
       "best": {
         "dates": [
           "2027-01-19",
@@ -292,13 +292,13 @@
         ],
         "t": 1,
         "gap": 105,
-        "cross": 702926,
+        "cross": 701515,
         "ordinary": 903504,
-        "saving": 200578,
+        "saving": 201989,
         "inner": {
           "krw": 340048,
           "jpy": 40758,
-          "jpyKrw": 334383,
+          "jpyKrw": 332972,
           "pick": "JPY"
         },
         "parts": {
@@ -355,13 +355,13 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 702926,
+          "cross": 701515,
           "ordinary": 903504,
-          "saving": 200578,
+          "saving": 201989,
           "inner": {
             "krw": 340048,
             "jpy": 40758,
-            "jpyKrw": 334383,
+            "jpyKrw": 332972,
             "pick": "JPY"
           },
           "parts": {
@@ -417,13 +417,13 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 507158,
+          "cross": 505988,
           "ordinary": 688400,
-          "saving": 181242,
+          "saving": 182412,
           "inner": {
             "krw": 279284,
             "jpy": 33795,
-            "jpyKrw": 277258,
+            "jpyKrw": 276088,
             "pick": "JPY"
           },
           "parts": {
@@ -479,13 +479,13 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 643922,
+          "cross": 642607,
           "ordinary": 782990,
-          "saving": 139068,
+          "saving": 140383,
           "inner": {
             "krw": 315251,
             "jpy": 38009,
-            "jpyKrw": 311830,
+            "jpyKrw": 310515,
             "pick": "JPY"
           },
           "parts": {
@@ -539,8 +539,8 @@
       "name": "오사카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 86,
-      "priced": 54,
+      "checked": 85,
+      "priced": 53,
       "cheaper": 0,
       "best": {
         "dates": [
@@ -551,13 +551,13 @@
         ],
         "t": 2,
         "gap": 91,
-        "cross": 659065,
+        "cross": 657756,
         "ordinary": 652744,
-        "saving": -6321,
+        "saving": -5012,
         "inner": {
           "krw": 312861,
           "jpy": 37830,
-          "jpyKrw": 310361,
+          "jpyKrw": 309052,
           "pick": "JPY"
         },
         "parts": {
@@ -614,13 +614,13 @@
           ],
           "t": 2,
           "gap": 91,
-          "cross": 659065,
+          "cross": 657756,
           "ordinary": 652744,
-          "saving": -6321,
+          "saving": -5012,
           "inner": {
             "krw": 312861,
             "jpy": 37830,
-            "jpyKrw": 310361,
+            "jpyKrw": 309052,
             "pick": "JPY"
           },
           "parts": {
@@ -676,13 +676,13 @@
           ],
           "t": 2,
           "gap": 91,
-          "cross": 726372,
+          "cross": 724905,
           "ordinary": 711817,
-          "saving": -14555,
+          "saving": -13088,
           "inner": {
             "krw": 349293,
             "jpy": 42390,
-            "jpyKrw": 347772,
+            "jpyKrw": 346305,
             "pick": "JPY"
           },
           "parts": {
@@ -738,13 +738,13 @@
           ],
           "t": 6,
           "gap": 119,
-          "cross": 732279,
+          "cross": 730738,
           "ordinary": 717326,
-          "saving": -14953,
+          "saving": -13412,
           "inner": {
             "krw": 371026,
             "jpy": 44553,
-            "jpyKrw": 365517,
+            "jpyKrw": 363976,
             "pick": "JPY"
           },
           "parts": {
@@ -798,9 +798,9 @@
       "name": "후쿠오카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 91,
-      "priced": 88,
-      "cheaper": 33,
+      "checked": 92,
+      "priced": 89,
+      "cheaper": 35,
       "best": {
         "dates": [
           "2027-01-26",
@@ -816,7 +816,7 @@
         "inner": {
           "krw": 313700,
           "jpy": 38807,
-          "jpyKrw": 318377,
+          "jpyKrw": 317034,
           "pick": "KRW"
         },
         "parts": {
@@ -879,7 +879,7 @@
           "inner": {
             "krw": 313700,
             "jpy": 38807,
-            "jpyKrw": 318377,
+            "jpyKrw": 317034,
             "pick": "KRW"
           },
           "parts": {
@@ -935,13 +935,13 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 625219,
+          "cross": 624008,
           "ordinary": 757863,
-          "saving": 132644,
+          "saving": 133855,
           "inner": {
             "krw": 297500,
             "jpy": 35008,
-            "jpyKrw": 287209,
+            "jpyKrw": 285998,
             "pick": "JPY"
           },
           "parts": {
@@ -997,13 +997,13 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 620033,
+          "cross": 618739,
           "ordinary": 736800,
-          "saving": 116767,
+          "saving": 118061,
           "inner": {
             "krw": 308600,
             "jpy": 37400,
-            "jpyKrw": 306833,
+            "jpyKrw": 305539,
             "pick": "JPY"
           },
           "parts": {
@@ -1059,7 +1059,7 @@
       "fromName": "청주",
       "checked": 86,
       "priced": 53,
-      "cheaper": 19,
+      "cheaper": 20,
       "best": {
         "dates": [
           "2027-06-26",
@@ -1075,7 +1075,7 @@
         "inner": {
           "krw": 289900,
           "jpy": 35868,
-          "jpyKrw": 294265,
+          "jpyKrw": 293024,
           "pick": "KRW"
         },
         "parts": {
@@ -1138,7 +1138,7 @@
           "inner": {
             "krw": 289900,
             "jpy": 35868,
-            "jpyKrw": 294265,
+            "jpyKrw": 293024,
             "pick": "KRW"
           },
           "parts": {
@@ -1194,13 +1194,13 @@
           ],
           "t": 2,
           "gap": 91,
-          "cross": 845493,
+          "cross": 844236,
           "ordinary": 900791,
-          "saving": 55298,
+          "saving": 56555,
           "inner": {
             "krw": 301483,
             "jpy": 36337,
-            "jpyKrw": 298112,
+            "jpyKrw": 296855,
             "pick": "JPY"
           },
           "parts": {
@@ -1256,13 +1256,13 @@
           ],
           "t": 2,
           "gap": 91,
-          "cross": 797201,
+          "cross": 795957,
           "ordinary": 830703,
-          "saving": 33502,
+          "saving": 34746,
           "inner": {
             "krw": 298501,
             "jpy": 35975,
-            "jpyKrw": 295142,
+            "jpyKrw": 293898,
             "pick": "JPY"
           },
           "parts": {
@@ -1318,7 +1318,7 @@
       "fromName": "인천",
       "checked": 91,
       "priced": 88,
-      "cheaper": 60,
+      "cheaper": 62,
       "best": {
         "dates": [
           "2027-04-20",
@@ -1334,7 +1334,7 @@
         "inner": {
           "krw": 391348,
           "jpy": 48322,
-          "jpyKrw": 396439,
+          "jpyKrw": 394767,
           "pick": "KRW"
         },
         "parts": {
@@ -1397,7 +1397,7 @@
           "inner": {
             "krw": 391348,
             "jpy": 48322,
-            "jpyKrw": 396439,
+            "jpyKrw": 394767,
             "pick": "KRW"
           },
           "parts": {
@@ -1453,14 +1453,14 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 1116746,
+          "cross": 1114523,
           "ordinary": 1256085,
-          "saving": 139339,
+          "saving": 141562,
           "inner": {
             "krw": 564072,
             "jpy": 68774,
-            "jpyKrw": 564229,
-            "pick": "KRW"
+            "jpyKrw": 561849,
+            "pick": "JPY"
           },
           "parts": {
             "rtA": {
@@ -1515,13 +1515,13 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 932324,
+          "cross": 930224,
           "ordinary": 1055856,
-          "saving": 123532,
+          "saving": 125632,
           "inner": {
             "krw": 500989,
             "jpy": 60694,
-            "jpyKrw": 497940,
+            "jpyKrw": 495840,
             "pick": "JPY"
           },
           "parts": {
@@ -1577,7 +1577,7 @@
       "fromName": "인천",
       "checked": 91,
       "priced": 88,
-      "cheaper": 70,
+      "cheaper": 73,
       "best": {
         "dates": [
           "2027-03-30",
@@ -1587,13 +1587,13 @@
         ],
         "t": 1,
         "gap": 105,
-        "cross": 704595,
+        "cross": 703148,
         "ordinary": 910205,
-        "saving": 205610,
+        "saving": 207057,
         "inner": {
           "krw": 345451,
           "jpy": 41820,
-          "jpyKrw": 343095,
+          "jpyKrw": 341648,
           "pick": "JPY"
         },
         "parts": {
@@ -1650,13 +1650,13 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 704595,
+          "cross": 703148,
           "ordinary": 910205,
-          "saving": 205610,
+          "saving": 207057,
           "inner": {
             "krw": 345451,
             "jpy": 41820,
-            "jpyKrw": 343095,
+            "jpyKrw": 341648,
             "pick": "JPY"
           },
           "parts": {
@@ -1712,13 +1712,13 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 682484,
+          "cross": 681000,
           "ordinary": 880262,
-          "saving": 197778,
+          "saving": 199262,
           "inner": {
             "krw": 358814,
             "jpy": 42879,
-            "jpyKrw": 351784,
+            "jpyKrw": 350300,
             "pick": "JPY"
           },
           "parts": {
@@ -1774,13 +1774,13 @@
           ],
           "t": 1,
           "gap": 105,
-          "cross": 904746,
+          "cross": 902753,
           "ordinary": 1070667,
-          "saving": 165921,
+          "saving": 167914,
           "inner": {
             "krw": 473510,
             "jpy": 57578,
-            "jpyKrw": 472376,
+            "jpyKrw": 470383,
             "pick": "JPY"
           },
           "parts": {
@@ -1846,13 +1846,13 @@
         ],
         "t": 2,
         "gap": 91,
-        "cross": 850054,
+        "cross": 848167,
         "ordinary": 960466,
-        "saving": 110412,
+        "saving": 112299,
         "inner": {
           "krw": 451191,
           "jpy": 54543,
-          "jpyKrw": 447476,
+          "jpyKrw": 445589,
           "pick": "JPY"
         },
         "parts": {
@@ -1909,13 +1909,13 @@
           ],
           "t": 2,
           "gap": 91,
-          "cross": 850054,
+          "cross": 848167,
           "ordinary": 960466,
-          "saving": 110412,
+          "saving": 112299,
           "inner": {
             "krw": 451191,
             "jpy": 54543,
-            "jpyKrw": 447476,
+            "jpyKrw": 445589,
             "pick": "JPY"
           },
           "parts": {
@@ -1971,13 +1971,13 @@
           ],
           "t": 6,
           "gap": 119,
-          "cross": 752831,
+          "cross": 751165,
           "ordinary": 844644,
-          "saving": 91813,
+          "saving": 93479,
           "inner": {
             "krw": 397146,
             "jpy": 48136,
-            "jpyKrw": 394913,
+            "jpyKrw": 393247,
             "pick": "JPY"
           },
           "parts": {
@@ -2033,13 +2033,13 @@
           ],
           "t": 2,
           "gap": 91,
-          "cross": 778780,
+          "cross": 776835,
           "ordinary": 853976,
-          "saving": 75196,
+          "saving": 77141,
           "inner": {
             "krw": 464333,
             "jpy": 56206,
-            "jpyKrw": 461120,
+            "jpyKrw": 459175,
             "pick": "JPY"
           },
           "parts": {
@@ -2105,13 +2105,13 @@
         ],
         "t": 6,
         "gap": 119,
-        "cross": 986078,
+        "cross": 984221,
         "ordinary": 971076,
-        "saving": -15002,
+        "saving": -13145,
         "inner": {
           "krw": 442800,
           "jpy": 53670,
-          "jpyKrw": 440314,
+          "jpyKrw": 438457,
           "pick": "JPY"
         },
         "parts": {
@@ -2168,13 +2168,13 @@
           ],
           "t": 6,
           "gap": 119,
-          "cross": 986078,
+          "cross": 984221,
           "ordinary": 971076,
-          "saving": -15002,
+          "saving": -13145,
           "inner": {
             "krw": 442800,
             "jpy": 53670,
-            "jpyKrw": 440314,
+            "jpyKrw": 438457,
             "pick": "JPY"
           },
           "parts": {
@@ -2230,13 +2230,13 @@
           ],
           "t": 6,
           "gap": 119,
-          "cross": 595757,
+          "cross": 594474,
           "ordinary": 573661,
-          "saving": -22096,
+          "saving": -20813,
           "inner": {
             "krw": 304600,
             "jpy": 37068,
-            "jpyKrw": 304110,
+            "jpyKrw": 302827,
             "pick": "JPY"
           },
           "parts": {
@@ -2292,13 +2292,13 @@
           ],
           "t": 6,
           "gap": 119,
-          "cross": 732575,
+          "cross": 731240,
           "ordinary": 709948,
-          "saving": -22627,
+          "saving": -21292,
           "inner": {
             "krw": 330187,
             "jpy": 38605,
-            "jpyKrw": 316719,
+            "jpyKrw": 315384,
             "pick": "JPY"
           },
           "parts": {
