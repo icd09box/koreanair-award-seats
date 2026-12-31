@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T05:51:12.624Z",
+  "generatedAt": "2026-12-31T06:51:19.494Z",
   "state": {
-    "lastRunAt": "2026-12-31T05:51:12.613Z",
+    "lastRunAt": "2026-12-31T06:51:19.482Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -14,16 +14,16 @@
   },
   "ttlDays": 7,
   "yenFeePct": 0,
-  "totalFresh": 803,
+  "totalFresh": 806,
   "cities": [
     {
       "code": "TYO",
       "name": "도쿄",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 89,
-      "priced": 86,
-      "cheaper": 76,
+      "checked": 90,
+      "priced": 87,
+      "cheaper": 77,
       "best": {
         "dates": [
           "2027-06-01",
@@ -280,9 +280,9 @@
       "name": "오사카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 89,
-      "priced": 86,
-      "cheaper": 79,
+      "checked": 90,
+      "priced": 87,
+      "cheaper": 80,
       "best": {
         "dates": [
           "2027-01-19",
@@ -539,7 +539,7 @@
       "name": "오사카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 89,
+      "checked": 90,
       "priced": 58,
       "cheaper": 0,
       "best": {
@@ -798,9 +798,9 @@
       "name": "후쿠오카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 89,
-      "priced": 86,
-      "cheaper": 32,
+      "checked": 90,
+      "priced": 87,
+      "cheaper": 33,
       "best": {
         "dates": [
           "2027-01-26",
@@ -1058,7 +1058,7 @@
       "from": "CJJ",
       "fromName": "청주",
       "checked": 90,
-      "priced": 58,
+      "priced": 57,
       "cheaper": 19,
       "best": {
         "dates": [
@@ -1316,9 +1316,9 @@
       "name": "삿포로",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 90,
-      "priced": 87,
-      "cheaper": 61,
+      "checked": 89,
+      "priced": 86,
+      "cheaper": 60,
       "best": {
         "dates": [
           "2027-04-20",
@@ -1577,7 +1577,7 @@
       "fromName": "인천",
       "checked": 89,
       "priced": 86,
-      "cheaper": 68,
+      "cheaper": 69,
       "best": {
         "dates": [
           "2027-03-30",
@@ -1835,7 +1835,7 @@
       "from": "ICN",
       "fromName": "인천",
       "checked": 89,
-      "priced": 60,
+      "priced": 59,
       "cheaper": 11,
       "best": {
         "dates": [
@@ -2094,7 +2094,7 @@
       "from": "ICN",
       "fromName": "인천",
       "checked": 89,
-      "priced": 60,
+      "priced": 59,
       "cheaper": 0,
       "best": {
         "dates": [
