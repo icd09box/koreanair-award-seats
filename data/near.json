@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T23:51:44.717Z",
+  "generatedAt": "2027-01-01T00:50:59.306Z",
   "state": {
-    "lastRunAt": "2026-12-31T23:51:44.706Z",
+    "lastRunAt": "2027-01-01T00:50:59.296Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -21,8 +21,8 @@
       "name": "도쿄",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 90,
-      "priced": 87,
+      "checked": 89,
+      "priced": 86,
       "cheaper": 80,
       "best": {
         "dates": [
@@ -280,9 +280,9 @@
       "name": "오사카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 90,
-      "priced": 87,
-      "cheaper": 80,
+      "checked": 89,
+      "priced": 86,
+      "cheaper": 79,
       "best": {
         "dates": [
           "2027-01-19",
@@ -798,9 +798,9 @@
       "name": "후쿠오카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 90,
-      "priced": 87,
-      "cheaper": 34,
+      "checked": 89,
+      "priced": 86,
+      "cheaper": 33,
       "best": {
         "dates": [
           "2027-01-26",
@@ -1057,7 +1057,7 @@
       "name": "후쿠오카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 92,
+      "checked": 93,
       "priced": 52,
       "cheaper": 20,
       "best": {
@@ -1575,9 +1575,9 @@
       "name": "오키나와",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 89,
-      "priced": 86,
-      "cheaper": 71,
+      "checked": 90,
+      "priced": 87,
+      "cheaper": 72,
       "best": {
         "dates": [
           "2027-03-30",
@@ -1834,8 +1834,8 @@
       "name": "다카마쓰",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 89,
-      "priced": 59,
+      "checked": 90,
+      "priced": 60,
       "cheaper": 11,
       "best": {
         "dates": [
@@ -2098,67 +2098,129 @@
       "cheaper": 0,
       "best": {
         "dates": [
-          "2027-05-08",
-          "2027-05-13",
-          "2027-09-09",
-          "2027-09-14"
+          "2027-03-05",
+          "2027-03-07",
+          "2027-06-13",
+          "2027-06-15"
         ],
-        "t": 6,
-        "gap": 119,
-        "cross": 984221,
-        "ordinary": 971076,
-        "saving": -13145,
+        "t": 3,
+        "gap": 98,
+        "cross": 500144,
+        "ordinary": 499190,
+        "saving": -954,
         "inner": {
-          "krw": 442800,
-          "jpy": 53670,
-          "jpyKrw": 438457,
+          "krw": 281928,
+          "jpy": 33942,
+          "jpyKrw": 277289,
           "pick": "JPY"
         },
         "parts": {
           "rtA": {
-            "price": 397376,
+            "price": 281290,
             "currency": "KRW",
             "airline": null,
             "separate": false,
             "status": "priced",
-            "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20KKJ%20on%202027-05-08%20through%202027-05-13&curr=KRW&hl=ko&gl=kr"
+            "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20KKJ%20on%202027-03-05%20through%202027-03-07&curr=KRW&hl=ko&gl=kr"
           },
           "rtB": {
-            "price": 573700,
+            "price": 217900,
             "currency": "KRW",
             "airline": null,
             "separate": false,
             "status": "priced",
-            "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20KKJ%20on%202027-09-09%20through%202027-09-14&curr=KRW&hl=ko&gl=kr"
+            "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20KKJ%20on%202027-06-13%20through%202027-06-15&curr=KRW&hl=ko&gl=kr"
           },
           "outer": {
-            "price": 545764,
+            "price": 222855,
             "currency": "KRW",
             "airline": null,
             "separate": false,
             "status": "priced",
-            "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20KKJ%20on%202027-05-08%20through%202027-09-14&curr=KRW&hl=ko&gl=kr"
+            "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20KKJ%20on%202027-03-05%20through%202027-06-15&curr=KRW&hl=ko&gl=kr"
           },
           "inner": {
-            "price": 442800,
+            "price": 281928,
             "currency": "KRW",
             "airline": null,
             "separate": false,
             "status": "priced",
-            "url": "https://www.google.com/travel/flights?q=Flights%20from%20KKJ%20to%20ICN%20on%202027-05-13%20through%202027-09-09&curr=KRW&hl=ko&gl=kr"
+            "url": "https://www.google.com/travel/flights?q=Flights%20from%20KKJ%20to%20ICN%20on%202027-03-07%20through%202027-06-13&curr=KRW&hl=ko&gl=kr"
           },
           "innerJpy": {
-            "price": 53670,
+            "price": 33942,
             "currency": "JPY",
             "airline": null,
             "separate": false,
             "status": "priced",
-            "url": "https://www.google.com/travel/flights?q=Flights%20from%20KKJ%20to%20ICN%20on%202027-05-13%20through%202027-09-09&curr=JPY&hl=ko&gl=jp"
+            "url": "https://www.google.com/travel/flights?q=Flights%20from%20KKJ%20to%20ICN%20on%202027-03-07%20through%202027-06-13&curr=JPY&hl=ko&gl=jp"
           }
         },
-        "observedAt": "2026-12-28T15:23:02.872Z"
+        "observedAt": "2027-01-01T00:49:31.873Z"
       },
       "top": [
+        {
+          "dates": [
+            "2027-03-05",
+            "2027-03-07",
+            "2027-06-13",
+            "2027-06-15"
+          ],
+          "t": 3,
+          "gap": 98,
+          "cross": 500144,
+          "ordinary": 499190,
+          "saving": -954,
+          "inner": {
+            "krw": 281928,
+            "jpy": 33942,
+            "jpyKrw": 277289,
+            "pick": "JPY"
+          },
+          "parts": {
+            "rtA": {
+              "price": 281290,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20KKJ%20on%202027-03-05%20through%202027-03-07&curr=KRW&hl=ko&gl=kr"
+            },
+            "rtB": {
+              "price": 217900,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20KKJ%20on%202027-06-13%20through%202027-06-15&curr=KRW&hl=ko&gl=kr"
+            },
+            "outer": {
+              "price": 222855,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20KKJ%20on%202027-03-05%20through%202027-06-15&curr=KRW&hl=ko&gl=kr"
+            },
+            "inner": {
+              "price": 281928,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20KKJ%20to%20ICN%20on%202027-03-07%20through%202027-06-13&curr=KRW&hl=ko&gl=kr"
+            },
+            "innerJpy": {
+              "price": 33942,
+              "currency": "JPY",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20KKJ%20to%20ICN%20on%202027-03-07%20through%202027-06-13&curr=JPY&hl=ko&gl=jp"
+            }
+          },
+          "observedAt": "2027-01-01T00:49:31.873Z"
+        },
         {
           "dates": [
             "2027-05-08",
@@ -2282,68 +2344,6 @@
             }
           },
           "observedAt": "2026-12-31T16:43:07.343Z"
-        },
-        {
-          "dates": [
-            "2027-01-30",
-            "2027-02-04",
-            "2027-06-03",
-            "2027-06-08"
-          ],
-          "t": 6,
-          "gap": 119,
-          "cross": 594474,
-          "ordinary": 573661,
-          "saving": -20813,
-          "inner": {
-            "krw": 304600,
-            "jpy": 37068,
-            "jpyKrw": 302827,
-            "pick": "JPY"
-          },
-          "parts": {
-            "rtA": {
-              "price": 311317,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20KKJ%20on%202027-01-30%20through%202027-02-04&curr=KRW&hl=ko&gl=kr"
-            },
-            "rtB": {
-              "price": 262344,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20KKJ%20on%202027-06-03%20through%202027-06-08&curr=KRW&hl=ko&gl=kr"
-            },
-            "outer": {
-              "price": 291647,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20KKJ%20on%202027-01-30%20through%202027-06-08&curr=KRW&hl=ko&gl=kr"
-            },
-            "inner": {
-              "price": 304600,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20KKJ%20to%20ICN%20on%202027-02-04%20through%202027-06-03&curr=KRW&hl=ko&gl=kr"
-            },
-            "innerJpy": {
-              "price": 37068,
-              "currency": "JPY",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20KKJ%20to%20ICN%20on%202027-02-04%20through%202027-06-03&curr=JPY&hl=ko&gl=jp"
-            }
-          },
-          "observedAt": "2026-12-27T08:45:59.912Z"
         }
       ]
     }
