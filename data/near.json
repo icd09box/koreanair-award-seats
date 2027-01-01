@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T17:51:56.539Z",
+  "generatedAt": "2027-01-01T18:51:50.495Z",
   "state": {
-    "lastRunAt": "2027-01-01T17:51:56.528Z",
+    "lastRunAt": "2027-01-01T18:51:50.483Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -14,7 +14,7 @@
   },
   "ttlDays": 7,
   "yenFeePct": 0,
-  "totalFresh": 804,
+  "totalFresh": 806,
   "cities": [
     {
       "code": "TYO",
@@ -540,7 +540,7 @@
       "from": "CJJ",
       "fromName": "청주",
       "checked": 90,
-      "priced": 59,
+      "priced": 58,
       "cheaper": 1,
       "best": {
         "dates": [
@@ -800,7 +800,7 @@
       "fromName": "인천",
       "checked": 90,
       "priced": 87,
-      "cheaper": 33,
+      "cheaper": 34,
       "best": {
         "dates": [
           "2027-01-26",
@@ -1057,9 +1057,9 @@
       "name": "후쿠오카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 89,
+      "checked": 90,
       "priced": 50,
-      "cheaper": 11,
+      "cheaper": 10,
       "best": {
         "dates": [
           "2027-06-26",
@@ -1187,68 +1187,6 @@
         },
         {
           "dates": [
-            "2027-03-24",
-            "2027-03-25",
-            "2027-06-24",
-            "2027-06-25"
-          ],
-          "t": 2,
-          "gap": 91,
-          "cross": 833217,
-          "ordinary": 859259,
-          "saving": 26042,
-          "inner": {
-            "krw": 340300,
-            "jpy": 41103,
-            "jpyKrw": 335791,
-            "pick": "JPY"
-          },
-          "parts": {
-            "rtA": {
-              "price": 318400,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-03-24%20through%202027-03-25&curr=KRW&hl=ko&gl=kr"
-            },
-            "rtB": {
-              "price": 540859,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-06-24%20through%202027-06-25&curr=KRW&hl=ko&gl=kr"
-            },
-            "outer": {
-              "price": 497426,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-03-24%20through%202027-06-25&curr=KRW&hl=ko&gl=kr"
-            },
-            "inner": {
-              "price": 340300,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20FUK%20to%20CJJ%20on%202027-03-25%20through%202027-06-24&curr=KRW&hl=ko&gl=kr"
-            },
-            "innerJpy": {
-              "price": 41103,
-              "currency": "JPY",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20FUK%20to%20CJJ%20on%202027-03-25%20through%202027-06-24&curr=JPY&hl=ko&gl=jp"
-            }
-          },
-          "observedAt": "2026-12-25T18:34:01.938Z"
-        },
-        {
-          "dates": [
             "2027-02-13",
             "2027-02-18",
             "2027-06-17",
@@ -1308,6 +1246,68 @@
             }
           },
           "observedAt": "2026-12-27T15:42:14.414Z"
+        },
+        {
+          "dates": [
+            "2027-01-16",
+            "2027-01-21",
+            "2027-05-20",
+            "2027-05-25"
+          ],
+          "t": 6,
+          "gap": 119,
+          "cross": 740945,
+          "ordinary": 751421,
+          "saving": 10476,
+          "inner": {
+            "krw": 364954,
+            "jpy": 43911,
+            "jpyKrw": 358731,
+            "pick": "JPY"
+          },
+          "parts": {
+            "rtA": {
+              "price": 417321,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-01-16%20through%202027-01-21&curr=KRW&hl=ko&gl=kr"
+            },
+            "rtB": {
+              "price": 334100,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-05-20%20through%202027-05-25&curr=KRW&hl=ko&gl=kr"
+            },
+            "outer": {
+              "price": 382214,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20FUK%20on%202027-01-16%20through%202027-05-25&curr=KRW&hl=ko&gl=kr"
+            },
+            "inner": {
+              "price": 364954,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20FUK%20to%20CJJ%20on%202027-01-21%20through%202027-05-20&curr=KRW&hl=ko&gl=kr"
+            },
+            "innerJpy": {
+              "price": 43911,
+              "currency": "JPY",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20FUK%20to%20CJJ%20on%202027-01-21%20through%202027-05-20&curr=JPY&hl=ko&gl=jp"
+            }
+          },
+          "observedAt": "2026-12-27T13:24:58.646Z"
         }
       ]
     },
@@ -1316,9 +1316,9 @@
       "name": "삿포로",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 90,
-      "priced": 87,
-      "cheaper": 53,
+      "checked": 89,
+      "priced": 86,
+      "cheaper": 52,
       "best": {
         "dates": [
           "2027-04-20",
@@ -1575,8 +1575,8 @@
       "name": "오키나와",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 89,
-      "priced": 86,
+      "checked": 90,
+      "priced": 87,
       "cheaper": 67,
       "best": {
         "dates": [
@@ -2093,8 +2093,8 @@
       "name": "기타큐슈",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 88,
-      "priced": 58,
+      "checked": 89,
+      "priced": 59,
       "cheaper": 0,
       "best": {
         "dates": [
