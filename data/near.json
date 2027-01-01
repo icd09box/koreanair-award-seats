@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T06:52:50.866Z",
+  "generatedAt": "2027-01-01T07:52:13.593Z",
   "state": {
-    "lastRunAt": "2027-01-01T06:52:50.856Z",
+    "lastRunAt": "2027-01-01T07:52:13.581Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -539,8 +539,8 @@
       "name": "오사카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 95,
-      "priced": 64,
+      "checked": 94,
+      "priced": 63,
       "cheaper": 1,
       "best": {
         "dates": [
@@ -669,68 +669,6 @@
         },
         {
           "dates": [
-            "2027-01-13",
-            "2027-01-14",
-            "2027-04-15",
-            "2027-04-16"
-          ],
-          "t": 2,
-          "gap": 91,
-          "cross": 724905,
-          "ordinary": 711817,
-          "saving": -13088,
-          "inner": {
-            "krw": 349293,
-            "jpy": 42390,
-            "jpyKrw": 346305,
-            "pick": "JPY"
-          },
-          "parts": {
-            "rtA": {
-              "price": 417707,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20OSA%20on%202027-01-13%20through%202027-01-14&curr=KRW&hl=ko&gl=kr"
-            },
-            "rtB": {
-              "price": 294110,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20OSA%20on%202027-04-15%20through%202027-04-16&curr=KRW&hl=ko&gl=kr"
-            },
-            "outer": {
-              "price": 378600,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20OSA%20on%202027-01-13%20through%202027-04-16&curr=KRW&hl=ko&gl=kr"
-            },
-            "inner": {
-              "price": 349293,
-              "currency": "KRW",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20OSA%20to%20CJJ%20on%202027-01-14%20through%202027-04-15&curr=KRW&hl=ko&gl=kr"
-            },
-            "innerJpy": {
-              "price": 42390,
-              "currency": "JPY",
-              "airline": null,
-              "separate": false,
-              "status": "priced",
-              "url": "https://www.google.com/travel/flights?q=Flights%20from%20OSA%20to%20CJJ%20on%202027-01-14%20through%202027-04-15&curr=JPY&hl=ko&gl=jp"
-            }
-          },
-          "observedAt": "2026-12-25T07:29:38.846Z"
-        },
-        {
-          "dates": [
             "2027-01-16",
             "2027-01-21",
             "2027-05-20",
@@ -790,6 +728,68 @@
             }
           },
           "observedAt": "2026-12-27T13:17:14.431Z"
+        },
+        {
+          "dates": [
+            "2027-01-27",
+            "2027-01-28",
+            "2027-04-29",
+            "2027-04-30"
+          ],
+          "t": 2,
+          "gap": 91,
+          "cross": 755417,
+          "ordinary": 741877,
+          "saving": -13540,
+          "inner": {
+            "krw": 452692,
+            "jpy": 54522,
+            "jpyKrw": 445417,
+            "pick": "JPY"
+          },
+          "parts": {
+            "rtA": {
+              "price": 352600,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20OSA%20on%202027-01-27%20through%202027-01-28&curr=KRW&hl=ko&gl=kr"
+            },
+            "rtB": {
+              "price": 389277,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20OSA%20on%202027-04-29%20through%202027-04-30&curr=KRW&hl=ko&gl=kr"
+            },
+            "outer": {
+              "price": 310000,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20CJJ%20to%20OSA%20on%202027-01-27%20through%202027-04-30&curr=KRW&hl=ko&gl=kr"
+            },
+            "inner": {
+              "price": 452692,
+              "currency": "KRW",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20OSA%20to%20CJJ%20on%202027-01-28%20through%202027-04-29&curr=KRW&hl=ko&gl=kr"
+            },
+            "innerJpy": {
+              "price": 54522,
+              "currency": "JPY",
+              "airline": null,
+              "separate": false,
+              "status": "priced",
+              "url": "https://www.google.com/travel/flights?q=Flights%20from%20OSA%20to%20CJJ%20on%202027-01-28%20through%202027-04-29&curr=JPY&hl=ko&gl=jp"
+            }
+          },
+          "observedAt": "2026-12-25T08:22:50.269Z"
         }
       ]
     },
@@ -798,8 +798,8 @@
       "name": "후쿠오카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 89,
-      "priced": 86,
+      "checked": 90,
+      "priced": 87,
       "cheaper": 33,
       "best": {
         "dates": [
@@ -1057,9 +1057,9 @@
       "name": "후쿠오카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 96,
-      "priced": 55,
-      "cheaper": 20,
+      "checked": 95,
+      "priced": 54,
+      "cheaper": 19,
       "best": {
         "dates": [
           "2027-06-26",
@@ -1316,8 +1316,8 @@
       "name": "삿포로",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 89,
-      "priced": 86,
+      "checked": 90,
+      "priced": 87,
       "cheaper": 55,
       "best": {
         "dates": [
