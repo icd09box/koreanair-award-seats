@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T02:50:47.260Z",
+  "generatedAt": "2027-01-01T03:52:02.408Z",
   "state": {
-    "lastRunAt": "2027-01-01T02:50:47.248Z",
+    "lastRunAt": "2027-01-01T03:52:02.400Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -21,9 +21,9 @@
       "name": "도쿄",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 88,
-      "priced": 85,
-      "cheaper": 78,
+      "checked": 89,
+      "priced": 86,
+      "cheaper": 79,
       "best": {
         "dates": [
           "2027-06-01",
@@ -282,7 +282,7 @@
       "fromName": "인천",
       "checked": 89,
       "priced": 86,
-      "cheaper": 79,
+      "cheaper": 78,
       "best": {
         "dates": [
           "2027-01-19",
@@ -539,8 +539,8 @@
       "name": "오사카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 94,
-      "priced": 63,
+      "checked": 95,
+      "priced": 64,
       "cheaper": 1,
       "best": {
         "dates": [
@@ -1057,8 +1057,8 @@
       "name": "후쿠오카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 94,
-      "priced": 53,
+      "checked": 95,
+      "priced": 54,
       "cheaper": 20,
       "best": {
         "dates": [
@@ -1316,9 +1316,9 @@
       "name": "삿포로",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 89,
-      "priced": 86,
-      "cheaper": 57,
+      "checked": 88,
+      "priced": 85,
+      "cheaper": 56,
       "best": {
         "dates": [
           "2027-04-20",
@@ -1834,9 +1834,9 @@
       "name": "다카마쓰",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 90,
-      "priced": 60,
-      "cheaper": 10,
+      "checked": 89,
+      "priced": 59,
+      "cheaper": 9,
       "best": {
         "dates": [
           "2027-02-10",
@@ -2093,8 +2093,8 @@
       "name": "기타큐슈",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 91,
-      "priced": 61,
+      "checked": 90,
+      "priced": 60,
       "cheaper": 0,
       "best": {
         "dates": [
