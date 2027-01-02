@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T07:50:46.159Z",
+  "generatedAt": "2027-01-02T08:51:50.552Z",
   "state": {
-    "lastRunAt": "2027-01-02T07:50:46.148Z",
+    "lastRunAt": "2027-01-02T08:51:50.540Z",
     "lastStatus": "ok",
     "lastMessage": "근교 24건 검색.",
     "blockedUntil": null
@@ -14,16 +14,16 @@
   },
   "ttlDays": 7,
   "yenFeePct": 0,
-  "totalFresh": 808,
+  "totalFresh": 807,
   "cities": [
     {
       "code": "TYO",
       "name": "도쿄",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 90,
-      "priced": 87,
-      "cheaper": 75,
+      "checked": 89,
+      "priced": 86,
+      "cheaper": 74,
       "best": {
         "dates": [
           "2027-06-01",
@@ -280,9 +280,9 @@
       "name": "오사카",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 90,
-      "priced": 87,
-      "cheaper": 78,
+      "checked": 89,
+      "priced": 86,
+      "cheaper": 77,
       "best": {
         "dates": [
           "2027-01-19",
@@ -539,8 +539,8 @@
       "name": "오사카",
       "from": "CJJ",
       "fromName": "청주",
-      "checked": 90,
-      "priced": 58,
+      "checked": 89,
+      "priced": 57,
       "cheaper": 2,
       "best": {
         "dates": [
@@ -1316,8 +1316,8 @@
       "name": "삿포로",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 89,
-      "priced": 86,
+      "checked": 90,
+      "priced": 87,
       "cheaper": 47,
       "best": {
         "dates": [
@@ -1575,8 +1575,8 @@
       "name": "오키나와",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 89,
-      "priced": 86,
+      "checked": 90,
+      "priced": 87,
       "cheaper": 64,
       "best": {
         "dates": [
@@ -1834,8 +1834,8 @@
       "name": "다카마쓰",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 89,
-      "priced": 58,
+      "checked": 90,
+      "priced": 59,
       "cheaper": 7,
       "best": {
         "dates": [
@@ -2093,7 +2093,7 @@
       "name": "기타큐슈",
       "from": "ICN",
       "fromName": "인천",
-      "checked": 91,
+      "checked": 90,
       "priced": 59,
       "cheaper": 0,
       "best": {
